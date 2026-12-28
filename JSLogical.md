@@ -2,10 +2,10 @@
 date: 2026-12-28T12:30:00+07:00
 title: "JavaScript Logical Operators"
 group: "JavaScript"
-sorts: 1
+sorts: 79
 terms: "programing"
 owner: Sinta Nurjannah
-description: "Panduan mengenai operator logika di JavaScript (AND &&, OR ||, dan NOT !) untuk menggabungkan atau membalikkan kondisi boolean."
+description: "A guide to logical operators in JavaScript (AND &&, OR ||, and NOT !) to combine or invert boolean conditions."
 ---
 
 ## General
