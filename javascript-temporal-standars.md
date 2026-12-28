@@ -2,7 +2,7 @@
 date: 2026-12-27T00:59:00+07:00
 title: "Temporal Standards"
 group: "javascript"
-sorts: 1
+sorts: 215
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi Temporal Standards di JavaScript beserta lima contoh penerapan kode dan output-nya."
