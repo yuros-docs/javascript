@@ -4,7 +4,7 @@ title: "JavaScript Scope Code Challenge"
 group: "JavaScript"
 sorts: 147
 terms: "programming"
-owner: "Lulu Nafhisa Lauda"
+owner: "Lulu Nafisha Lauda"
 description: "A practical code challenge guide covering JavaScript Scope rules, including global scope, function scope, and block scope with let, const, and var."
 ---
 
