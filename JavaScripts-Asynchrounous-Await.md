@@ -2,7 +2,7 @@
 date: 2026-12-27T01:02:00+07:00
 title: "JavaScript async and await"
 group: "javascript"
-sorts: 1
+sorts: 244
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi JavaScript async and await beserta lima contoh penerapan kode dan output-nya."
