@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 147
 terms: "programming"
 owner: "Lulu Nafhisa Lauda"
-description: "Latihan kode untuk memahami aturan Scope pada JavaScript, meliputi global scope, function scope, dan block scope pada var, let, serta const."
+description: "A practical code challenge guide covering JavaScript Scope rules, including global scope, function scope, and block scope with let, const, and var."
 ---
 
 ## General
