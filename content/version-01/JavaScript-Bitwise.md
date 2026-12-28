@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 106
 terms: "programming"
 owner: "Lulu Nafhisa Lauda"
-description: "Penjelasan mengenai operator Bitwise pada JavaScript, termasuk cara kerja manipulasi bilangan biner 32-bit dan contoh penggunaannya."
+description: "A complete guide on JavaScript Bitwise operators, explaining how 32-bit binary manipulation works with practical examples."
 ---
 
 ## General
