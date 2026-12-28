@@ -2,7 +2,7 @@
 date: 2026-12-28T23:01:00+07:00
 title: "JavaScript String Reference"
 group: "JavaScript"
-sorts: 1
+sorts: 161
 terms: "programming"
 owner: "Lulu Nafhisa Lauda"
 description: "A complete reference guide for JavaScript String properties and methods, including examples of how to inspect, search, and manipulate text strings."
