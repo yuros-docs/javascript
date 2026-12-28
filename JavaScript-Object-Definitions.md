@@ -2,7 +2,7 @@
 date: 2026-12-27T01:01:00+07:00
 title: "JavaScript Object Definitions"
 group: "javascript"
-sorts: 1
+sorts: 229
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi JavaScript Object Definitions beserta contoh penerapan kode dan output-nya."
