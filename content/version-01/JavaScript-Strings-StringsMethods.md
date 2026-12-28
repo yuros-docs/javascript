@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 160
 terms: "programming"
 owner: "Lulu Nafhisa Lauda"
-description: "Penjelasan mengenai metode String pada JavaScript untuk mengolah teks, mulai dari mengambil bagian teks, menggabungkan, menghapus spasi, hingga memecah dan mengulang string."
+description: "A complete guide on JavaScript String Methods, including extracting, modifying, trimming, padding, and splitting text strings with practical examples."
 ---
 
 ## General
