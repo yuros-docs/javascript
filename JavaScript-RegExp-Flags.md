@@ -2,7 +2,7 @@
 date: 2026-12-27T00:56:00+07:00
 title: "JavaScript RegExp Flags"
 group: "javascript"
-sorts: 1
+sorts: 92
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi JavaScript RegExp Flags beserta contoh penerapan kode dan output-nya."
