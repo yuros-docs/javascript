@@ -4,7 +4,7 @@ title: "JavaScript String Methods"
 group: "JavaScript"
 sorts: 160
 terms: "programming"
-owner: "Lulu Nafhisa Lauda"
+owner: "Lulu Nafisha Lauda"
 description: "A complete guide on JavaScript String Methods, including extracting, modifying, trimming, padding, and splitting text strings with practical examples."
 ---
 
