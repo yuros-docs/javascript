@@ -4,7 +4,7 @@ title: "JavaScript Bitwise"
 group: "JavaScript"
 sorts: 106
 terms: "programming"
-owner: "Lulu Nafhisa Lauda"
+owner: "Lulu Nafisha Lauda"
 description: "A complete guide on JavaScript Bitwise operators, explaining how 32-bit binary manipulation works with practical examples."
 ---
 
