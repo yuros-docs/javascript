@@ -4,8 +4,8 @@ title: "JavaScript Iterations Code Challenge"
 group: "JavaScript"
 sorts: 83
 terms: "programming"
-owner: "Lulu Nafhisa Lauda"
-description: "Latihan kode untuk mempelajari perulangan pada JavaScript, mulai dari for, while, for...of, forEach(), hingga penggunaan break dan continue."
+owner: "Lulu Nafisha Lauda"
+description: "A practical code challenge guide covering JavaScript Iterations, including for loops, while loops, for...of, forEach, and loop control statements."
 ---
 
 ## General
