@@ -5,7 +5,7 @@ group: "JS Typed Arrays"
 sorts: 309
 terms: "programing"
 owner: Azmia El Fakhira Averus
-description:"Explanation of JavaScript DataView for reading and writing multiple numeric types in an ArrayBuffer, byte offsets, endianness, and mixed layouts based on W3Schools."
+description: "Explanation of JavaScript DataView for reading and writing multiple numeric types in an ArrayBuffer, byte offsets, endianness, and mixed layouts based on W3Schools."
 ---
 
 ## General
@@ -85,4 +85,4 @@ console.log(dv.getInt32(0, false).toString(16), dv.getInt32(0, true).toString(16
 - Berguna untuk *parsing* berkas biner, WebSocket/WebRTC biner, WebAssembly, serta struktur ala C/C++.
 
 ## Reference
-- W3Schools. (n.d.). JavaScript DataView. W3Schools. https://www.w3schools.com/js/js_typed_dataview.asp
+- W3Schools. (n.d.). JavaScript DataView. W3Schools. (https://www.w3schools.com/js/js_dataview.asp)
