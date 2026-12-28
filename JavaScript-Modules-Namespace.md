@@ -2,7 +2,7 @@
 date: 2026-12-27T01:35:00+07:00
 title: "JS Module Namespace"
 group: "javascript"
-sorts: 1
+sorts: 256
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi JS Module Namespace beserta contoh penerapan kode dan output-nya."
