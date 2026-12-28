@@ -2,10 +2,10 @@
 date: 2026-12-28T11:00:00+07:00
 title: "JavaScript Ternary Operator"
 group: "JavaScript"
-sorts: 1
+sorts: 81
 terms: "programing"
 owner: Sinta Nurjannah
-description: "Panduan lengkap dan sederhana mengenai penggunaan operator ternary (conditional operator) di JavaScript untuk menulis percabangan if-else dalam satu baris."
+description: "A complete and simple guide on using the ternary operator (conditional operator) in JavaScript to write if-else statements in one line."
 ---
 
 ## General
