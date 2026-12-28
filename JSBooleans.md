@@ -2,10 +2,10 @@
 date: 2026-12-28T11:55:00+07:00
 title: "JavaScript Booleans"
 group: "JavaScript"
-sorts: 1
+sorts: 76
 terms: "programing"
 owner: Sinta Nurjannah
-description: "Penjelasan mengenai tipe data Boolean di JavaScript (true dan false), konsep truthy/falsy, serta penggunaannya dalam perbandingan logika."
+description: "An explanation of the Boolean data type in JavaScript (true and false), the concept of truthy/falsy, and its use in logical comparisons.."
 ---
 
 ## General
