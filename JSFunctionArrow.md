@@ -2,10 +2,10 @@
 date: 2026-12-28T13:20:00+07:00
 title: "JavaScript Arrow Function"
 group: "JavaScript"
-sorts: 1
+sorts: 43
 terms: "programing"
 owner: Sinta Nurjannah
-description: "Panduan ringkas dan sederhana mengenai arrow function di JavaScript (ES6), termasuk sintaks singkat, implicit return, dan perilaku this."
+description: "A concise and simple guide to arrow functions in JavaScript (ES6), including shorthand syntax, implicit returns, and this behavior."
 ---
 
 ## General
