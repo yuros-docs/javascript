@@ -2,10 +2,10 @@
 date: 2026-12-28T14:00:00+07:00
 title: "JavaScript Objects Code Challenge"
 group: "JavaScript"
-sorts: 1
+sorts: 111
 terms: "programing"
 owner: Sinta Nurjannah 
-description: "Panduan ringkas dan sederhana untuk latihan tantangan objek (Objects Code Challenge) di JavaScript beserta contoh kode dan output."
+description: "A concise and simple guide to the Objects Code Challenge exercises in JavaScript with code examples and output."
 ---
 
 ## General
