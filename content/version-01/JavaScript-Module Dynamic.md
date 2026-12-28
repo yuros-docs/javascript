@@ -88,4 +88,4 @@ document.getElementById("btn-export")?.addEventListener("click", async () => {
 - Jalur relatif (`./...`) bergantung pada resolusi modul di lingkungan *browser* atau *bundler* yang dipakai.
 
 ## Reference
-- W3Schools. (n.d.). JavaScript modules. W3Schools. https://www.w3schools.com/js/js_modules_dynamic.asp
+- W3Schools. (n.d.). JavaScript modules. W3Schools. (https://www.w3schools.com/js/js_modules_dynamic.asp)
