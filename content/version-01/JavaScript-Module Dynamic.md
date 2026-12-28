@@ -5,7 +5,7 @@ group: "JS Modules"
 sorts: 270
 terms: "programing"
 owner: Azmia El Fakhira Averus
-description: “An explanation of JavaScript Dynamic Modules / Dynamic Import (lazy loading, code splitting, conditional loading, and async/await) based on W3Schools.”
+description: "JavaScript DataView for reading and writing binary data based on W3Schools."
 ---
 
 ## General
