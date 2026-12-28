@@ -2,7 +2,7 @@
 date: 2026-12-27T01:37:00+07:00
 title: "JavaScript Typed Arrays Code Challenge"
 group: "javascript"
-sorts: 1
+sorts: 262
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi JavaScript Typed Arrays Code Challenge beserta contoh penerapan kode dan output-nya."
