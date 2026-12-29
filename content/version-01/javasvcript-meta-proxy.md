@@ -3,7 +3,7 @@ date: 2026-12-28T23:00:00+07:00
 title: "JavaScript Proxy"
 group: "JavaScript"
 sorts: 266
-terms: "Programing"
+terms: "Programming"
 owner: Nayla Izzati
 description: "An introduction to JavaScript Proxy objects, including how to create proxy and control operations on objects."
 ---
@@ -28,14 +28,17 @@ JavaScript Proxy adalah objek yang digunakan untuk membungkus objek lain dan men
 
 ## Example
 ###  code snipet 1
+```javascript
     const myObject = {name: "Jan"};
     const proxy = new Proxy(myObject, {
         get(target, prop) {
         return target[prop];
         }
-    }
+    });
+```
 
 ###  code snipet 2
+```javascript
     const user = { name: "Jan", age: 40 };
     const proxy = new Proxy(user, {
         get(target, property) {
@@ -52,8 +55,10 @@ JavaScript Proxy adalah objek yang digunakan untuk membungkus objek lain dan men
     proxy.age = 42;
     let text1 = proxy.name;
     let text2 = proxy.age;
+```
 
 ###  code snipet 3
+```javascript
     const product = {price: 50000};
     const proxy = new Proxy(product, {
         set(target, prop, value) {
@@ -63,22 +68,43 @@ JavaScript Proxy adalah objek yang digunakan untuk membungkus objek lain dan men
     });
     proxy.price = 75000;
     console.log(proxy.price);
+```
 
 ###  code snipet 4
+```javascript
     const book = {title: "Laskar Pelangi"};
     const proxy = new Proxy(book, {});
     console.log(proxy.title);
+```
+
+###  code snipet 5
+```javascript
+    const student = { name: "Nayla", age: 20 };
+    const proxy = new Proxy(student, {
+        has(target, property) {
+            return property in target;
+        }
+    });
+
+    console.log("name" in proxy);
+    console.log("grade" in proxy);
+```
 
 ## Security and Privacy
-Debugging reference tidak berkaitan dengan keamananan dan privasi secara langsung
+Javascript proxy tidak berkaitan dengan keamananan dan privasi secara langsung
 
 ## Technical Summary
 JavaScript Proxy adalah fitur yang digunakan untuk membukus objek lain dan mengatur operasi yang dilakukan terhadap objek tersebut. Proxy berkerja dengan menggunakan tartet sebagai objek asli dan handler sebagai tempat untuk menentukan cara ioerasi.
 
-## Spesifications
+## Specifications
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
-## Compability
-JavaScript Proxy tidak memiliki kompabilitas dengan teknologi lain
+## Compabtility
+JavaScript Proxy memiliki kompabilitas dengan teknologi lain
+| Teknologi | Keterangan |
+|---|---|
+| HTML DOM | JavaScript Proxy dapat digunakan untuk mengontrol akses dan perubahan properti objek yang berkaitan dengan elemen HTML DOM. |
+| Node.js | JavaScript Proxy dapat digunakan untuk mengatur dan mengontrol operasi pada objek dalam aplikasi berbasis Node.js. |
+
 ## Reference
 W3Schools. (n.d.). JavaScript Proxy. Retrieved 28 December 2026, from https://www.w3schools.com/js/js_meta_proxy.asp
