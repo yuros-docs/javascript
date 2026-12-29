@@ -1,8 +1,8 @@
 ---
-date: "2026-12-28T06:35:00+07:00"
+date: 2026-12-28T06:35:00+07:00
 title: "JavaScript Math Object"
 group: "JavaScript"
-sorts: "101"
+sorts: 101
 terms: "Programing"
 owner: "Nayla Izzati"
 description: "JavaScript Math object including mathematical constants, properties, and methods for performing mathematical operations."
