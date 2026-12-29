@@ -88,7 +88,7 @@ for (const kunci in profil) {
 - Pernyataan `debugger` memicu jeda eksekusi bila *debugger* tersedia.
 
 ## Spesifications
-- Bahasa: JavaScript / ECMAScript (catatan referensi: *Revised July 2025*)[cite: 9].
+- Bahasa: JavaScript / ECMAScript (catatan referensi: *Revised July 2025*).
 - Cakupan: Deklarasi, kontrol alur, iterasi, modul, error handling, dan *resource management*.
 
 ## Compability
@@ -96,4 +96,4 @@ for (const kunci in profil) {
 - Fitur yang lebih baru (seperti `using`, `await using`, dan `import attributes`) bergantung pada dukungan versi JavaScript yang digunakan.
 
 ## Reference
-- W3Schools. (n.d.). JavaScript statements reference. W3Schools. https://www.w3schools.com/jsref/jsref_statements.asp
+- W3Schools. (n.d.). JavaScript statements reference. W3Schools. [https://www.w3schools.com/jsref/jsref_statements.asp]
