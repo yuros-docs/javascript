@@ -4,7 +4,7 @@ title: "JSONP"
 group: "JavaScript"
 sorts:  327
 terms: "Programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "The concept of JSONP, how JSONP works to retrieve data from a different domain, the use of the <script> tag, callback functions, and the dynamic implementation of JSONP to receive data from a server."
 ---
 
