@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T21:37:13+07:00
 title: "JavaScript History"
 group: "JavaScript"
 sorts: 194
