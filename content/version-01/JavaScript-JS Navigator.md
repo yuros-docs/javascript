@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 17:16+07:00
+date: 2026-12-27T17:16:00+07:00
 title: "JS Navigator"
 group: "JS Window API"
 sorts: 218
@@ -76,4 +76,4 @@ console.log(infoDiagnostik);
 - Didukung di browser modern untuk properti aktif (`cookieEnabled`, `language`, `onLine`), sedangkan `appCodeName`, `product`, `appVersion`, dan `javaEnabled()` bersifat deprecated/tidak konsisten.
 
 ## Reference
-- W3Schools. (n.d.). JavaScript window navigator. W3Schools. https://www.w3schools.com/js/js_window_navigator.asp
+- W3Schools. (n.d.). JavaScript window navigator. W3Schools. [https://www.w3schools.com/js/js_window_navigator.asp]
