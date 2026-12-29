@@ -391,7 +391,13 @@ Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compability 
-Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia. 
+| Browser | Kompatibilitas |
+| ------- | -------------- |
+| Chrome | Kompatibel | 
+| Firefox | Kompatibel | 
+| Edge | Kompatibel | 
+| Safari | Kompatibel |
+| Opera | Kompatibel | 
 
 ## Reference
 W3Schools. (n.d.). _JavaScript AJAX XML file_. Retrieved December 27, 2026, from https://www.w3schools.com/js/js_ajax_xmlfile.asp
