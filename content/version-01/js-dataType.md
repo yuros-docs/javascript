@@ -4,7 +4,7 @@ title: "JavaScript Datatypes"
 group: "JavaScript"
 sorts: 11
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "An Introduction to Data Types in JavaScript, Including Examples of Their Use"
 ---
 
