@@ -1,7 +1,7 @@
 ---
-date: 2026-12-27 21:01:00 +0700
-tittle: "JavaScript Sets"
-Group: "JavaScript"
+date: 2026-12-27T21:01:00+07:00
+title: "JavaScript Sets"
+group: "JavaScript"
 sorts: 158
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
@@ -163,13 +163,13 @@ console.log(anggotaUnik);
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 JavaAcript Set merupakan fitur **ES6 (ECMAScript 2015)** yang sudah didukung penuh oleh browser.|
 | Browser |	Versi	| Waktu Dukungan |
 | ------- | ----- | -------------- |
