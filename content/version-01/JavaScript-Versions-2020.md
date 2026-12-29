@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 16:36:00 +0700
 tittle: "JavaScript Version 2020"
 Group: "JavaScript"
 sorts: 186
