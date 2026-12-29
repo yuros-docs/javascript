@@ -1,11 +1,13 @@
-| **date**        | 2026-12-29 07:36:00 +0700                                                                  |
-|-----------------|--------------------------------------------------------------------------------------------|
-| **title**       | JS DOM Navigation                                                                          |
-| **group**       | JS Advanced                                                                                |
-| **sorts**       | 242                                                                                        |
-| **terms**       | programming                                                                                |
-| **owner**       | Kayla Muthmainnah                                                                          |
-| **description** | Trasnlate and documentation on navigating between nodes in the HTML DOM  using JavaScript  |
+---
+date: 2026-12-29T07:36:00+07:00
+title: "JS DOM Navigation"
+group: "JS Advanced"
+sorts: 242
+terms: "programming"
+owner: "Kayla Muthmainnah"
+description: "Translation and documentation on navigating between nodes in the HTML DOM using JavaScript"
+---
+
 
 ## General
 
@@ -32,49 +34,59 @@ Node-node dalam pohon DOM (node tree) memiliki hubungan hierarkis: parent, child
 
 ## Example
 
-###  code snipet 1
+### code snippet 1
 
-Mengambil teks dari elemen <h1 id="id01"> menggunakan firstChild.nodeValue:
+Mengambil teks dari elemen `<h1 id="id01">` menggunakan `firstChild.nodeValue`:
 
+```javascript
 document.getElementById("id02").innerHTML =
   document.getElementById("id01").firstChild.nodeValue;
+```
 
-### code snipet 2
+### code snippet 2
 
-Menggunakan childNodes[0].nodeValue:
+Menggunakan `childNodes[0].nodeValue`:
 
+```javascript
 document.getElementById("id02").innerHTML =
   document.getElementById("id01").childNodes[0].nodeValue;
+```
 
-### code snipet 3
+### code snippet 3
 
-Mengakses seluruh isi <body> dokumen:
+Mengakses seluruh isi `<body>` dokumen:
 
+```javascript
 document.getElementById("demo").innerHTML = document.body.innerHTML;
+```
 
-### code snipet 4
+### code snippet 4
 
-Mengakses seluruh dokumen root (document.documentElement):
+Mengakses seluruh dokumen root (`document.documentElement`):
 
+```javascript
 document.getElementById("demo").innerHTML = document.documentElement.innerHTML;
+```
 
-### code snipet 5
+### code snippet 5
 
-Memeriksa nama tag node dengan nodeName:
+Memeriksa nama tag node dengan `nodeName`:
 
+```javascript
 document.getElementById("id02").innerHTML =
-  document.getElementById("id01").nodeName; 
-
+  document.getElementById("id01").nodeName;
+```
+ 
 ## Security and Privacy
 Browser menjalankan manipulasi DOM di perangkat pengguna.
 
 ## Technical Summary
 - Node vs Element: Browser dapat membaca spasi atau line break di HTML sebagai text node, sehingga firstChild kadang mengembalikan node berisi whitespace. Untuk mengambil elemen anak pertama, gunakan firstElementChild.
 
-## Spesification
+## Specification
 - API: W3C HTML DOM
 
-## Compability
+## Compatibility
 
 | Teknologi / Browser  | Status Kompatibilitas|	Keterangan             |
 |----------------------|----------------------|------------------------|
