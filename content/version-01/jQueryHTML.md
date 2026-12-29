@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-27
 title: "jQuery HTML Elements"
 group: "JavaScript"
-sorts: 1
+sorts: 325
 terms: "programing"
 owner: Nayla Farah Nursetyowati
 description: "Membaca dan mengubah teks serta HTML elemen dengan jQuery dan JavaScript standar."
