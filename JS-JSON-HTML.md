@@ -1,16 +1,18 @@
-| **date**       | 2026-12-29 06:04:00 +0700
-|----------------|-----------------------------------------------------------------------------------------------------------------------------| 
-| **title**      | JSON HTML                                                                                                                   |
-| **group**      | JS Web API                                                                                                                  |
-| **sorts**      | 200                                                                                                                         |
-| **terms**      | programming                                                                                                                 |
-| **owner**      | Kayla Muthmainnah                                                                                                           |
-| **description**| Translation and Documentation on how to display JSON Data in HTML Elements such as tables or dropdown menus using JavaScript|
+---
+date: 2026-12-29 06:04:00 +0700
+title: JSON HTML
+group: JS Web API
+sorts: 200
+terms: programming
+owner: Kayla Muthmainnah
+description: Translation and Documentation on how to display JSON Data in HTML Elements such as tables or dropdown menus using JavaScript
+---
+
 
 ## General
 JSON sangat mudah diubah menjadi objek JavaScript menggunakan JSON.parse(). Setelah menjadi objek atau array JavaScript, data tersebut dapat diulang (loop) dan disisipkan ke dalam elemen HTML (misalnya <table> atau <select>) menggunakan innerHTML.
 
-## Atribute
+## Attribute
 
 | Properti / Metode        | Deskripsi
 |--------------------------|-----------------------------------------------------------| 
@@ -20,52 +22,62 @@ JSON sangat mudah diubah menjadi objek JavaScript menggunakan JSON.parse(). Sete
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Membuat tabel HTML dari data JSON:
 
+```javascript
 let text = "<table border='1'>";
 for (let x in myObj) {
   text += "<tr><td>" + myObj[x].name + "</td></tr>";
 }
 text += "</table>";
 document.getElementById("demo").innerHTML = text;
+```
 
-### code snipet 2
+### code snippet 2
 
-Membuat daftar dropdown (<select>) dari data JSON:
+Membuat daftar dropdown (`<select>`) dari data JSON:
 
+```javascript
 let text = "<select>";
 for (let x in myObj) {
   text += "<option>" + myObj[x].name + "</option>";
 }
 text += "</select>";
 document.getElementById("demo").innerHTML = text;
+```
 
-### code snipet 3
+### code snippet 3
 
-Mengambil data JSON dari server menggunakan fetch():
+Mengambil data JSON dari server menggunakan `fetch()`:
 
+```javascript
 fetch("data.json")
   .then(response => response.json())
   .then(data => {
     document.getElementById("demo").innerHTML = data.name;
   });
+```
 
-### code snipet 4
+### code snippet 4
 
-Menampilkan satu properti dari objek hasil JSON.parse():
+Menampilkan satu properti dari objek hasil `JSON.parse()`:
 
+```javascript
 const obj = JSON.parse('{"name":"John", "age":30}');
 document.getElementById("demo").innerHTML = obj.name;
+```
 
-### code snipet 5
+### code snippet 5
 
-Membuat daftar <ul> dari array objek JSON:
+Membuat daftar `<ul>` dari array objek JSON:
 
+```javascript
 let list = "<ul>";
 items.forEach(item => { list += `<li>${item}</li>`; });
 list += "</ul>";
+```
 
 ## Security and Privacy
 Jangan masukkan data JSON mentah dari pengguna ke innerHTML tanpa sanitasi, karena cara itu membuka celah XSS (Cross-Site Scripting). Untuk menampilkan teks biasa, gunakan textContent.
@@ -73,17 +85,17 @@ Jangan masukkan data JSON mentah dari pengguna ke innerHTML tanpa sanitasi, kare
 ## Technical Summary
 - Alur Umum: Ambil JSON → JSON.parse() → Looping data → Render ke DOM HTML.
 
-## Spesifications
+## Specifications
 - Format Data: JSON (RFC 8259)
 - API: HTML DOM
 
-## Compability
+## Compatibility
 
 | Teknologi / Browser |	Status Kompatibilitas |	Keterangan                         |
 |---------------------|-----------------------|------------------------------------|
 | Semua Browser Modern|	Kompatibel penuh      |	Mendukung JSON.parse() dan DOM API |
 
-Reference
+## Reference
 W3Schools. (2026). JavaScript JSON HTML. W3Schools. https://www.w3schools.com/js/js_json_html.asp
 
 
