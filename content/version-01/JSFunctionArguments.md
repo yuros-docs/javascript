@@ -3,33 +3,33 @@ date: 2026-12-29T09:00:00+07:00
 title: "JavaScript Function Arguments"
 group: "JavaScript Functions"
 sorts: 42
-terms: "progaming"
+terms: "programming"
 owner: Mutiara Rengganis
-description: "Penjelasan argumen fungsi JavaScript beserta contoh kode dan output"
+description: "Pembahasan mengenai argumen pada fungsi JavaScript, disertai contoh kode dan hasilnya"
 ---
 
 ## General
 
-Dalam JavaScript, **parameter** adalah nama yang ditulis saat fungsi didefinisikan, sedangkan **argumen** adalah nilai nyata yang dikirim saat fungsi dipanggil. Argumen dipasangkan dengan parameter berdasarkan urutannya.
+Pada JavaScript, **parameter** merupakan nama yang dicantumkan ketika sebuah fungsi dibuat, sementara **argumen** merupakan nilai sebenarnya yang diberikan ketika fungsi tersebut dijalankan. Setiap argumen mengisi parameter sesuai dengan posisinya.
 
-Kesalahan yang umum terjadi adalah menyamakan parameter dengan argumen, tertukar urutan, dan lupa mengantisipasi argumen yang tidak dikirim.
+Beberapa kekeliruan yang sering muncul ialah menganggap parameter sama dengan argumen, salah menempatkan urutan nilai, serta tidak menyiapkan penanganan untuk argumen yang tidak diberikan.
 
 ## Attribute
 
 | Istilah | Keterangan |
 |---|---|
-| Parameter | Nama penampung pada definisi fungsi |
-| Argumen | Nilai yang dikirim saat pemanggilan |
-| `arguments` | Objek berisi semua argumen pada fungsi biasa |
-| `arguments.length` | Jumlah argumen yang dikirim |
-| Default parameter | Nilai cadangan jika argumen kosong atau `undefined` |
-| Rest parameter (`...`) | Mengumpulkan sisa argumen menjadi array |
+| Parameter | Nama wadah nilai yang ditulis pada definisi fungsi |
+| Argumen | Nilai yang diberikan ketika fungsi dipanggil |
+| `arguments` | Objek pada fungsi biasa yang memuat seluruh argumen |
+| `arguments.length` | Banyaknya argumen yang diberikan |
+| Default parameter | Nilai pengganti ketika argumen tidak diberikan atau bernilai `undefined` |
+| Rest parameter (`...`) | Menghimpun argumen yang tersisa ke dalam array |
 
 ## Example
 
 ### Code Snippet 1: Parameter dan argumen
 
-`panjang` dan `lebar` adalah parameter, sedangkan `4` dan `5` adalah argumen.
+Pada contoh ini, `panjang` dan `lebar` berperan sebagai parameter, sedangkan angka `4` dan `5` merupakan argumennya.
 
 ```javascript
 function luas(panjang, lebar) {
@@ -46,7 +46,7 @@ Output:
 
 ### Code Snippet 2: Objek `arguments`
 
-Objek bawaan ini menampung semua argumen yang dikirim, walaupun fungsi tidak mendeklarasikan parameter. Bentuknya mirip array, tetapi bukan array asli. Objek ini tidak tersedia di arrow function.
+`arguments` adalah objek bawaan yang menyimpan seluruh nilai yang diberikan kepada fungsi, bahkan jika fungsi tersebut tidak memiliki parameter. Walaupun menyerupai array, objek ini bukan array sebenarnya dan tidak dimiliki oleh arrow function.
 
 ```javascript
 function nilaiTertinggi() {
@@ -74,7 +74,7 @@ Output:
 
 ### Code Snippet 3: Urutan argumen
 
-Argumen mengisi parameter sesuai posisinya.
+Posisi argumen menentukan parameter mana yang akan menerima nilainya.
 
 ```javascript
 function kurang(a, b) {
@@ -93,7 +93,7 @@ Output:
 
 ### Code Snippet 4: Argumen berupa variabel
 
-Isi variabel dapat dikirim sebagai argumen.
+Nilai yang tersimpan dalam variabel juga dapat digunakan sebagai argumen.
 
 ```javascript
 function kali(a, b) {
@@ -112,7 +112,7 @@ Output:
 
 ### Code Snippet 5: Tidak ada pemeriksaan tipe dan jumlah
 
-JavaScript tidak memeriksa tipe data maupun jumlah argumen. Argumen berlebih diabaikan oleh parameter, tetapi tetap tercatat di `arguments`.
+Tipe data dan banyaknya argumen tidak diperiksa secara otomatis oleh JavaScript. Nilai yang melebihi jumlah parameter tidak ditampung oleh parameter mana pun, tetapi masih tersimpan dalam `arguments`.
 
 ```javascript
 function tambah(a, b) {
@@ -134,7 +134,7 @@ Output:
 
 ### Code Snippet 6: Argumen yang salah
 
-Tipe data yang tidak sesuai dapat menghasilkan jawaban yang salah.
+Memberikan tipe data yang keliru dapat membuat hasil perhitungan menjadi tidak benar.
 
 ```javascript
 function keCelsius(f) {
@@ -153,7 +153,7 @@ NaN
 
 ### Code Snippet 7: Argumen yang kurang
 
-Parameter yang tidak mendapat argumen bernilai `undefined`.
+Apabila suatu parameter tidak memperoleh argumen, nilainya adalah `undefined`.
 
 ```javascript
 function kali(a, b) {
@@ -172,7 +172,7 @@ NaN
 
 ### Code Snippet 8: Nilai pengganti dan default parameter
 
-Cara lama memeriksa `undefined` secara manual. Sejak ES2015, nilai default dapat ditulis langsung pada parameter.
+Dahulu, pengecekan `undefined` dilakukan secara manual di dalam fungsi. Mulai ES2015, nilai bawaan bisa langsung ditetapkan pada daftar parameter.
 
 ```javascript
 function caraLama(x, y) {
@@ -197,7 +197,7 @@ Output:
 
 ### Code Snippet 9: Rest parameter
 
-Tanda `...` mengumpulkan argumen dalam jumlah bebas menjadi array asli.
+Dengan sintaks `...`, argumen yang jumlahnya tidak ditentukan dapat dihimpun menjadi sebuah array sebenarnya.
 
 ```javascript
 function jumlahkan(...angka) {
@@ -216,7 +216,7 @@ Output:
 
 ### Code Snippet 10: Pengiriman berdasarkan nilai (pass by value)
 
-Fungsi menerima salinan nilai. Mengganti nilai parameter tidak mengubah variabel di luar.
+Yang diterima fungsi hanyalah salinan nilai, sehingga pengubahan parameter tidak memengaruhi variabel asal di luar fungsi.
 
 ```javascript
 let skor = 50;
@@ -237,7 +237,7 @@ Output:
 
 ### Code Snippet 11: Objek sebagai argumen
 
-Yang disalin adalah referensi objek. Perubahan properti terlihat di luar fungsi, tetapi mengganti seluruh objek tidak.
+Ketika objek diberikan sebagai argumen, fungsi memperoleh salinan referensinya. Akibatnya, perubahan pada properti ikut terlihat di luar, sedangkan penggantian objek secara keseluruhan tidak berpengaruh pada objek asal.
 
 ```javascript
 const buku = { judul: "Katalog", stok: 1 };
@@ -260,29 +260,29 @@ Katalog 5
 
 ## Security and Privacy
 
-- Validasi tipe dan rentang argumen, terutama jika nilainya berasal dari pengguna.
-- Hindari mengubah objek yang diterima jika data aslinya harus tetap utuh. Buat salinannya terlebih dahulu.
-- Jangan mencetak argumen berisi kata sandi, token, atau data pribadi ke console atau log.
-- Validasi di browser dapat dilewati, jadi server tetap harus memeriksa ulang data.
+- Periksa tipe serta batas nilai argumen, khususnya untuk masukan dari pengguna.
+- Jika data asal tidak boleh berubah, salin objeknya terlebih dahulu sebelum melakukan modifikasi.
+- Argumen yang memuat kata sandi, token, atau informasi pribadi tidak boleh ditampilkan di console maupun dicatat dalam log.
+- Pemeriksaan di sisi browser masih bisa diakali, sehingga server wajib memvalidasi data kembali.
 
 ## Technical Summary
 
-- JavaScript tidak memeriksa tipe maupun jumlah argumen.
-- Argumen yang kurang menjadi `undefined`.
-- Semua argumen dikirim berdasarkan nilai. Untuk objek, nilai tersebut berupa referensi.
-- Untuk kode baru, rest parameter umumnya lebih praktis daripada `arguments`.
+- Tipe dan banyaknya argumen tidak diperiksa otomatis oleh JavaScript.
+- Parameter tanpa argumen dan tanpa nilai default akan bernilai `undefined`.
+- Seluruh argumen diteruskan berdasarkan nilai; khusus objek, nilai yang disalin adalah referensinya.
+- Dalam penulisan kode baru, rest parameter biasanya lebih nyaman dipakai dibandingkan `arguments`.
 
 ## Specifications
 
 | Fitur | Spesifikasi |
 |---|---|
-| Parameter, argumen, objek `arguments` | ECMAScript sejak edisi awal |
+| Parameter, argumen, objek `arguments` | Tersedia sejak edisi pertama ECMAScript |
 | Default parameter | ECMAScript 2015 (ES6) |
 | Rest parameter | ECMAScript 2015 (ES6) |
 
 ## Compatibility
 
-Versi minimum yang mendukung:
+Berikut versi paling awal yang mendukung setiap fitur:
 
 | Teknologi | `arguments` | Default parameter | Rest parameter |
 |---|---|---|---|
