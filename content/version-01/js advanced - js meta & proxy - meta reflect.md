@@ -2,10 +2,10 @@
 date: 2026-12-28T11:37:00+07:00
 title: "JavaScript Reflect"
 group: "JavaScript"
-sorts: 6
+sorts: 10
 terms: "programming"
 owner: "Firsya Faridah"
-description: "An introduction to the Reflect object for low-level operations on JavaScript objects."
+description: "Pengenalan objek Reflect untuk operasi tingkat rendah pada objek JavaScript."
 ---
 
 ## General
@@ -195,7 +195,7 @@ true
 
 Saldo negatif ditolak.
 
-### Code snippet 5: Menjumlahkan dengan apply
+### Code snippet 5: Mencari nilai terbesar dengan apply
 
 ```javascript
 const angka = [4, 9, 2];
@@ -208,7 +208,7 @@ Output:
 9
 ```
 
-Isi array dikirim sebagai argumen.
+Isi array dikirim sebagai argumen ke `Math.max`, yang mengembalikan nilai terbesar.
 
 ## Security and Privacy
 
@@ -225,12 +225,15 @@ Bagian dari standar ECMAScript sejak ES2015.
 
 ## Compability
 
-- **Chrome, Edge**: Didukung
-- **Firefox**: Didukung
-- **Safari**: Didukung
-- **Node.js**: Didukung
-- **Internet Explorer**: Tidak didukung
+| Lingkungan | Versi minimum |
+|---|---|
+| Chrome | 49 |
+| Edge | 12 |
+| Firefox | 42 |
+| Safari | 10 |
+| Node.js | 6.0 |
+| Internet Explorer | Tidak didukung |
 
 ## Reference
 
-- W3Schools. (n.d.). *JavaScript Reflect*. Retrieved December 28, 2026, from https://www.w3schools.com/js/js_meta_reflect.asp
+- W3Schools. (n.d.). *JavaScript Reflect*. https://www.w3schools.com/js/js_meta_reflect.asp
