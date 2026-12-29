@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 179
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "An overview of key ECMAScript 3 (1999) features including regular expressions, try...catch error handling, switch statements, and do...while loops."
+description: "Gambaran umum mengenai fitur-fitur utama ECMAScript 3 (1999), termasuk ekspresi reguler (regular expressions), penanganan kesalahan *try...catch*, pernyataan *switch*, serta perulangan *do...while*."
 ---
 ## General
 ECMAScript 3 (ES3) terbit tahun 1999 dan oleh halaman sumber disebut revisi pertama JavaScript. Fitur yang dibahas:
