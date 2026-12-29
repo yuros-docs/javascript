@@ -1,14 +1,14 @@
 ---
 date: 2026-12-27 18:35:00 +0700
-tittle: "JavaScript JSON Syntax"
-Group: "JavaScript"
+title: "JavaScript JSON Syntax"
+group: "JavaScript"
 sorts: 204
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
 description: "Explanation of JSON Syntax"
 ---
 
-## Genegeral 
+## General 
 ### A. JSON Syntax
 Aturan penulisan sederhana JSON untuk menggambarka data terstruktur. Satu dokumen berisi satu nilai JSON, dapat berupa:
 1. Object
@@ -20,28 +20,28 @@ Aturan penulisan sederhana JSON untuk menggambarka data terstruktur. Satu dokume
 
 ### B. JSON Object Literals
 JSON Object ditulis di dalam kurung kurawal { } dan berisi properti berupa pasangan nama (key) dan nilai (value). Nama dan nilainya dipisahkan dengan titik dua (:), sedangkan antarpasangan dipisahkan dengan koma. Nama propertinya juga wajib diapit tanda kutip ganda.
-```
+```javascript
 {
   "name": "Tara",
   "age": 18,
   "car": null
 }
 ```
-`"name"` adalah nama properti dengan nilai `"Tara"`. `"age"` nama properti dengan nilai `"18"`. `"car"` nama properti dengan nilai `null`.
+`"name"` adalah nama properti dengan nilai `"Tara"`. `"age"` nama properti dengan nilai `18`. `"car"` nama properti dengan nilai `null`.
 | Jenis nilai | Contoh |
 | ----------- | ------ |
 | String | `"Tara"` |
 | Number | `20` |
 | Boolean | `true` |
 | Null | `null` | 
-| Object | `{"name":"Tara"} |
+| Object | `{"name":"Tara"}` |
 | Array | [1, 2, 3] |
 
 JSON pada dasarnya hanyalah format teks, bukan objek JavaScript. Setelah teks JSON berbentuk objek dikonversi dan disimpan ke dalam variabel, barulah ia menjadi objek JavaScript.
 
 ### C. JSON Array Literals
 Kumpulan nilai yang ditulis menggunakan kurung siku [], array dapat berisi nol atau lebih nilai yang tiap nilai dipisahkan tanda koma. 
-```
+```javascript
 ["Le Mineral", "Aqua", "Cleo"]
 [
   "Daging ayam",
@@ -61,11 +61,11 @@ Sintaks JSON terinspirasi dari penulisan objek javaScript, dengan JSON yang memi
 5. String harus menggunakan tanda kutip ganda.
 
 ### E. Hal Tidak Diperbolehkan di JSON
-Terdapat beberapa fitur yang tidak diperbolehkan di JSON walau di JavaScript diperbolehkan. Seperti nama program tanpa tanda kutip, string menggunakan kutip satu, koma setelah elemen terakhir, komentar. Penulisan JSON harus mengikuti aturan khusus agar dapat di baca. 
+Terdapat beberapa fitur yang tidak diperbolehkan di JSON walau di JavaScript diperbolehkan. Seperti nama propert tanpa tanda kutip, string menggunakan kutip satu, koma setelah elemen terakhir, komentar. Penulisan JSON harus mengikuti aturan khusus agar dapat dibaca. 
 
 ### F. JSON Property Names
 Nama properti JSON harus berupa String dan ditulis menggunakan tanda kutip ganda, jika tidak maka tidak akan terbaca. 
-```
+```javascript
 {
   "name": "Kalila"
 }
@@ -73,7 +73,7 @@ Nama properti JSON harus berupa String dan ditulis menggunakan tanda kutip ganda
 
 ### G. JSON Strings
 String menggunakan tanda kutip ganda.
-```
+```javascript
 {
   "city": "Amsterdam"
 }
@@ -82,10 +82,10 @@ Penggunaan tanda kutip satu tidak diperbolehkan untuk menulis Strings
 
 ### H. Spasi Kosong
 Whitespace adalah karakter kosong, misalnya spasi, tab, dan baris baru. Di JSON, whitespace yang berada di luar String tidak mengubah isi atau nilai data. Jadi, kita bebas memakai spasi dan baris baru supaya susunan JSON lebih enak dibaca.
-```
+```javascript
 {"name":"Karelio", "age":26}
 ```
-```
+```javascript
 {
   "name": "Karelio",
   "age": 26
@@ -94,7 +94,7 @@ Whitespace adalah karakter kosong, misalnya spasi, tab, dan baris baru. Di JSON,
 
 ### I. Koma di Akhir
 Pada JSON, koma tidak boleh diletakkan setelah properti terakhir pada Objek maupun nilai akhir Array. Berfungsi hanya untuk memisahkan satu properti atau nilai dengan yang berikutnya. 
-```
+```javascript
 {
   "name": "Amara",
   "age": 15
@@ -103,7 +103,7 @@ Pada JSON, koma tidak boleh diletakkan setelah properti terakhir pada Objek maup
 
 ### J. Komentar Tidak Diperbolehkan
 Komentar tidak bisa ditulis di dalam JSON. Kalau di JavaScript kita bisa memakai // atau /* ... */, di JSON kedua bentuk komentar tersebut tidak diperbolehkan. Contoh penulisan yang salah:
-```
+```javascript
 {
   // Nama pelanggan
   "name": "John"
@@ -128,7 +128,7 @@ Komentar tidak bisa ditulis di dalam JSON. Kalau di JavaScript kita bisa memakai
 
 ## Example
 ### Contoh 1. Data Anggota GYM
-```
+```javascript
 const text = `{
   "nama": "Attar",
   "umur": 28,
@@ -144,7 +144,7 @@ console.log(anggota.member);
 **1 Tahun**
 
 ### Contoh 2. Daftar Menu Hidangan
-```
+```javascript
 const text = `[
   "Rendang",
   "Telur dadar",
@@ -157,7 +157,7 @@ console.log(menu);
 **["Rendang", "Telur dadar", "Ikan tongkol", "Tunjang"]**
 
 ### Contoh 3. Menyimpan Jenis Nilai JSON
-```
+```javascript
 const text = `{
   "nama": "Ella",
   "umur": 22,
@@ -179,7 +179,7 @@ console.log(data.hobi);
 **["Membaca", "Tidur"]**
 
 ### Contoh 4. Nyimpan Data dengan Whitespace
-```
+```javascript
 const text = `{
   "judul": "Before May",
   "penulis": "KIL",
@@ -188,10 +188,10 @@ const text = `{
 const buku = JSON.parse(text);
 console.log(buku);
 ```
-**{judul: "Before May". penulis: "KIL", tahun: 2022}**
+**{judul: "Before May", penulis: "KIL", tahun: 2022}**
 
 ### Contoh 5. Data Peminjaman Buku
-```
+```javascript
 const text = `{
   "nama": "Ersya",
   "judul": "Pesta Halloween",
@@ -212,11 +212,11 @@ console.log("Denda: " + peminjaman.denda);
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
-Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
+Bagian Specifications tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
 Sintaks JSON terinspirasi dari JavaScript, bedanya memiliki aturan penulisan yang lebih ketat dan harus mengikuti format penulisan yang telah ditentukan.
