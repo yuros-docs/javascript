@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T08:32:00+07:00
 title: "JavaScript Object Reference"
 group: "JS Objects"
 sorts: 282
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "An explanation of object references in JavaScript, covering pass-by-reference behavior, shallow copies, and deep cloning techniques."
 ---
