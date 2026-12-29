@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "JS NaN"
 group: "javascript"
 sorts: 13
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "An explanation of the special NaN (Not a Number) value in JavaScript, causes of its occurrence, and how to validate it with isNaN() and Number.isNaN()."
 ---
 
@@ -141,5 +142,5 @@ Representasi `NaN` mengikuti standar **IEEE 754 Double-Precision Floating-Point 
 
 ## Reference
 
-- Mozilla Developer Network. (2024). *NaN — JavaScript | MDN*. MDN Web Docs. https://mozilla.org
+- Ecma International. (2024). *Value Properties of the Global Object: NaN — ECMAScript 2024 Language Specification (ECMA-262)*. Ecma International. https://tc39.es
 - Refsnes Data. (2024). *JavaScript NaN*. W3Schools. https://w3schools.com
