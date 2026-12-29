@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T18:59:00+07:00
 title: "JavaScript Async Reference"
 group: "JavaScript"
 sorts: 
