@@ -3,7 +3,7 @@ date: 2026-12-29T01:50:00+07:00
 title: "JavaScript Typed Array Reference"
 group: "JavaScript"
 sorts: 6
-terms: "Programing"
+terms: "Programming"
 owner: "Nayla Izzati"
 description: "The JavaScript reference contains array types and array methods.xecution"
 ---
@@ -75,32 +75,46 @@ Halaman ini digunakan sebagai acuan untuk mengetahui rentang nilai, tipe data, s
 
 ## Example
 ###  code snipet 1
+```javascript
     const arr = new Uint8Array([10, 20, 30]);
     console.log(arr.at(1));
+    
 output: 20
+```
 
 ###  code snipet 2
+```javascript
     const arr = new Uint8Array(3);
     arr.fill(5);
     console.log(arr);
+    
 output: Uint8Array(3) [5, 5, 5]
-
+```
 ###  code snipet 3
+```javascript
     const arr = new Uint8Array([10, 20, 30]);
     console.log(arr.includes(20));
+
 output: true
+```
 
 ###  code snipet 4
+```javascript
     fconst arr = new Uint8Array([1, 2, 3]);
     arr.reverse();
     console.log(arr);
+
 output: Uint8Array(3) [3, 2, 1] 
+```
 
 ###  code snipet 5
+```javascript
     const arr = new Uint8Array([30, 10, 20]);
     arr.sort();
     console.log(arr);
+
 output: Uint8Array(3) [10, 20, 30]
+```
 
 ## Security and Privacy
 JavaScript Typed Array Reference tidak berkaitan dengan keamananan dan privasi secara langsung
@@ -109,11 +123,18 @@ JavaScript Typed Array Reference tidak berkaitan dengan keamananan dan privasi s
 JavaScript Typed Array Reference menyediakan informasi teknis mengenai jenis Typed Arrays, rentang nilai, ukuran penyimpanan, dan tipe data. 
 Selain itu, halaman ini memuat daftar metode dan properti yang dapat digunakan untuk mengelola elemen Typed Array.
 
-## Spesifications
+## Specifications
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
-## Compability
-JavaScript Typed Array Reference tidak memiliki kompabilitas dengan teknologi lain
+## Compatibility
+JavaScript Typed Array Reference memiliki kompabilitas dengan teknologi lain, yaitu:
+
+## Compatibility
+JavaScript Typed Arrays memiliki kompatibilitas dengan teknologi lain.
+| Teknologi | Keterangan |
+|---|---|
+| WebGL | Typed Arrays digunakan untuk mengelola data biner yang dibutuhkan dalam pemrosesan grafis. |
+| Web Workers | Typed Arrays dapat digunakan untuk berbagi dan memproses data biner dalam komunikasi antar-thread. |
 
 ## Reference
 W3Schools. (2025). Typed array reference. Retrieved December 29, 2026, from https://www.w3schools.com/js/js_typed_reference.asp
