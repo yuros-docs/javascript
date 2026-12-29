@@ -138,7 +138,27 @@ Output:
 ```
 19
 ```
+## Security and Privacy
+JavaScript Statements perlu ditulis dengan benar agar program berjalan sesuai tujuan.
 ## Technical Summary
 JavaScript Statements merupakan instruksi yang dijalankan secara berurutan dalam sebuah program. Materi ini mencakup statement sederhana, penggunaan banyak statement, semicolon, spasi, dan code blocks.
+## Spesifications
+- Programming Language: JavaScript.
+- Statements: Perintah yang digunakan untuk menjalankan instruksi dalam program.
+- Variables: Menggunakan `let` untuk menyimpan data.
+- Semicolon: Menggunakan tanda `;` untuk mengakhiri pernyataan.
+- Whitespace: Spasi dan baris kosong untuk membuat kode lebih mudah dibaca.
+- Code Blocks: Menggunakan `{ }` untuk mengelompokkan beberapa perintah.
+- Output: Menggunakan `console.log()` untuk menampilkan hasil program.
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| JavaScript | Mendukung penggunaan statements, variabel, semicolon, dan code blocks. |
+| Google Chrome | Mendukung eksekusi JavaScript Statements. |
+| Mozilla Firefox | Dapat menjalankan perintah JavaScript sesuai standar yang didukung. |
+| Microsoft Edge | Mendukung penggunaan sintaks JavaScript dalam program. |
+| Safari | Dapat menjalankan JavaScript Statements. |
+| Node.js | Mendukung penggunaan JavaScript Statements di luar lingkungan browser. |
+| Web Browser | Dapat menjalankan JavaScript melalui browser yang mendukung bahasa tersebut. |
 ## Reference
 W3Schools. (n.d.). _JavaScript statements_. [W3schools.](https://www.w3schools.com/js/js_statements.asp)
