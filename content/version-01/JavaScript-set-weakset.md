@@ -1,8 +1,8 @@
 ---
-date: 2026-12-29T20:23:00+07:00
+date: 2026-12-30T06:58:00+07:00
 title: "WeakSet di JavaScript (JavaScript WeakSet)"
 group: "JavaScript"
-sorts: 1
+sorts: 2
 terms: "Programming"
 owner: "Maulana Malik Ibrahim"
 description: "Learning about WeakSet in JavaScript, including weak references, the add(), delete(), and has() methods, iteration limitations, and its use in tracking objects."
