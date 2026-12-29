@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 17:05:00 +0700
 tittle: "JavaScript Old Technologies AJAX XML File"
 Group: "JavaScript"
 sorts: 321
