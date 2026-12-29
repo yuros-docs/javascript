@@ -19,6 +19,7 @@ Kerjakan empat langkah berikut di dalam elemen <script>:
 text "Call 555-1234 or 555-9876 today."
 
 ## Example
+### Contoh 1. 
 ```javascript
 <!DOCTYPE html>
 <html>
@@ -48,13 +49,65 @@ document.getElementById("demo").innerHTML =
 </body>
 </html>
 ```
+**Output**
 
-### Output
-```javascript
 666-2227, 666-2022
+
 true
+
 Call ###-#### or ###-#### today.
+
+### Contoh 2. 
+```javascript
+let email = "maraw@gmail.com";
+let pola = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+let hasil = pola.test(email);
+
+console.log(hasil);
 ```
+**Output** 
+
+true
+
+### Contoh 3. 
+```javacript
+let teks = "Saya membeli 3 buku dan 2 pensil.";
+let hasil = teks.match(/[0-9]+/g);
+
+console.log(hasil);
+```
+**Output**
+
+["3", "2"]
+
+### Contoh 4. 
+```javascript
+let teks = "belajar javascript regexp";
+let hasil = teks.replace(/\s/g, "-");
+
+console.log(hasil);
+```
+**Output** 
+
+belajar-javascript-regexp
+
+### Contoh 5. 
+```javascript
+let nomor = "123-4567";
+let pola = /^\d{3}-\d{4}$/;
+
+if (pola.test(nomor)) {
+    console.log("Format nomor valid");
+} else {
+    console.log("Format nomor tidak valid");
+}
+```
+**Output**
+
+Format nomor valid
+
+
 ## Security and Privacy
 Bagian security and privacy tidak ada dalam halaman
 
@@ -65,7 +118,13 @@ Bagian technical summary tidak ada dalam halaman
 Bagian spesifications tidak ada dalam hamanan
 
 ## Compability
-Bagian compability tidak ada dalam halaman
+| Browser | Kompatibilitas |
+| ------- | -------------- | 
+| Chrome | Didukung | 
+| Firefox | Didukung |
+| Edge | Didukung |
+| Safari | Didukung |
+| Opera | Didukung |
 
 ## Reference
 W3Schools. (n.d.). JavaScript RegExp challenges. Retrieved December 28, 2026, from https://www.w3schools.com/js/js_challenges_regexp.asp
