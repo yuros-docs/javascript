@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: "JavaScript Function Arguments"
 group: "JavaScript Functions"
 sorts: 42
-terms: "programming"
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan argumen fungsi JavaScript beserta contoh kode dan output"
 ---
