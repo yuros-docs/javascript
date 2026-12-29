@@ -2,9 +2,9 @@
 date: 2026-12-27T09:00:00+07:00
 title: "JS Plotly"
 group: "JavaScript"
-sorts: 263
+sorts: "263"
 terms: "programing"
-owner: Divania Choirunnisa
+owner: "Divania Choirunnisa"
 description: "documentation about Plotly.js for visualizing data using charts"
 ---
 
@@ -254,18 +254,18 @@ Plotly.newPlot("myPlot", data, layout);
 
 ## Attribute
 Beberapa atribut dalam `Plotly.js` untuk mengatur tampilan grafik:
-**Atribut** | **Fungsi**
-------------|-----------
-`x` | Menentukan data di sumbu x.
-`y` | Menentukan data di sumbu y.
-`type` | Menentukan jenis grafik.
-`orientation` | Menentukan arah grafik (horizontal atau vertikal).
-`marker` | Mengatur warna dan ukuran penanda grafik.
-`mode` | Menentukan bentuk tampilan data, misal garis, titik, atau keduanya.
-`labels` | Menentukan label pada Grafik Pie.
-`values` | Menentukan nilai pada Grafik Pie.
-`hole` | Membuat dan menentukan ukuran lobang di Grafik Donat.
-`layout` | Mengatur tampilan grafik, seperti judul dan sumbu.
+| **Atribut** | **Fungsi** |
+| -----------|------------ |
+| `x` | Menentukan data di sumbu x. |
+| `y` | Menentukan data di sumbu y. |
+|`type` | Menentukan jenis grafik. |
+| `orientation` | Menentukan arah grafik (horizontal atau vertikal). |
+| `marker` | Mengatur warna dan ukuran penanda grafik. |
+| `mode` | Menentukan bentuk tampilan data, misal garis, titik, atau keduanya. |
+| `labels` | Menentukan label pada Grafik Pie. |
+| `values` | Menentukan nilai pada Grafik Pie. |
+| `hole` | Membuat dan menentukan ukuran lobang di Grafik Donat. |
+| `layout` | Mengatur tampilan grafik, seperti judul dan sumbu. |
 
 ## Example
 Berikut beberapa contoh `Plotly.js` dalam menampilkan data dengan bentuk Grafik:
@@ -395,12 +395,12 @@ Penting untuk memperhatikan data yang akan ditampilkan untuk menghindari peretas
 - Fungsi: Visualisasi data dengan grafik.
 
 ## Compability
-**Teknologi** | **Kompatibilitas**
---------------|-------------------
-HTML | Sebagai wadah untuk menampilkan grafik.
-JavaScript | Membuat dan mengatur grafik.
-Plotly.js | Library JavaScript untuk memvisualisasikan data.
-Web Browser | Grafik ditampilkan melalui browser yang mendukung JavaScript.
+| **Teknologi** | **Kompatibilitas** |
+|---------------|--------------------|
+| HTML | Sebagai wadah untuk menampilkan grafik. |
+| JavaScript | Membuat dan mengatur grafik. |
+| Plotly.js | Library JavaScript untuk memvisualisasikan data. |
+| Web Browser | Grafik ditampilkan melalui browser yang mendukung JavaScript. |
 
 ## Reference
 -W3Schools. (n.d.). *Plotly.js*. https://www.w3schools.com/js/js_graphics_plotly.asp.
