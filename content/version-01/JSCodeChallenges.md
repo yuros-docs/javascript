@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 2026-12-29
 title: "JavaScript Code Challenges"
 group: "JavaScript"
-sorts: 2
-terms: "programing"
+sorts: 23
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan code challenge JavaScript beserta contoh soal, kode, dan output-nya"
 ---
