@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T14:00:00+07:00
+date: 2026-12-29T14:10:00+07:00
 title: JavaScript Date Methods
 group: javascript
 sorts: 26
-terms: programing
+terms: programming
 owner: Ammadhita Aurelia Putri
 description: An explanation of JavaScript Date methods and properties for retrieving, modifying, and displaying date and time information.
 ---
