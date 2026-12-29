@@ -107,9 +107,50 @@ w.onmessage = function(event) {
 w.terminate();
 w = undefined;
 ```
-## Compatibility
-Dukungan Web Workers dapat diperiksa melalui objek Worker pada browser. Jika `typeof(Worker) !== "undefined"`, berarti browser mendukung Web Workers. Jika tidak, browser belum mendukung fitur tersebut.
+## Security and Privacy
+JavaScript Web Workers API memiliki beberapa aspek keamanan dan privasi yang perlu diperhatikan dalam penggunaannya.
+
+- Script Security: File JavaScript yang dijalankan melalui Web Worker harus berasal dari sumber yang tepercaya.
+- Same-Origin Policy: URL script Web Worker umumnya harus berasal dari origin yang sama dengan halaman pembuatnya, kecuali penggunaan URL khusus seperti `blob:`.
+- Content Security Policy (CSP): Direktif `worker-src` dapat digunakan untuk membatasi sumber script yang boleh dijalankan sebagai Web Worker.
+- Data Communication: Pertukaran data antara halaman utama dan Web Worker dilakukan melalui mekanisme pesan menggunakan `postMessage()`.
+- Data Protection: Data yang dikirim melalui mekanisme pesan umumnya disalin melalui structured cloning, bukan dibagikan sebagai objek yang sama.
+
+Pengembang perlu menghindari penggunaan URL script dari sumber yang tidak tepercaya karena dapat menimbulkan risiko keamanan, termasuk Cross-Site Scripting (XSS).
 ## Technical Summary
 JavaScript Web Workers API memungkinkan kode JavaScript berjalan di latar belakang tanpa mengganggu aktivitas halaman web. Fitur ini menggunakan `new Worker()` untuk membuat Worker Object, `postMessage()` untuk mengirim pesan, `onmessage` untuk menerima pesan, dan `terminate()` untuk menghentikan Worker.
+## Spesifications
+Spesifikasi teknologi yang digunakan meliputi:
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| Google Chrome | Mendukung Web Workers. |
+| Mozilla Firefox | Mendukung Web Workers. |
+| Microsoft Edge | Mendukung Web Workers. |
+| Safari | Mendukung Web Workers. |
+| Opera | Mendukung Web Workers. |
+| JavaScript | Menggunakan JavaScript untuk menjalankan kode di background thread. |
+| HTML5 | Web Workers merupakan bagian dari teknologi web modern. |
+| Web Browser | Dukungan dapat diperiksa menggunakan objek `Worker`. |
+
+- Programming Language: JavaScript.
+- Web API: Web Workers API.
+- Interface: `Worker`.
+- Worker Constructor: `new Worker()`.
+- Message Communication: Menggunakan `postMessage()` dan `onmessage`.
+- Worker Termination: Menggunakan `terminate()`.
+- Execution Context: Berjalan pada background thread yang terpisah dari main thread.
+- DOM Access: Tidak dapat mengakses DOM secara langsung.
+- Data Transfer: Menggunakan structured cloning untuk pertukaran data.
+- Standard: HTML Living Standard.
+
 ## Reference
 W3schools. (n.d.). _JS web worker API._ [W3schools.](https://www.w3schools.com/js/js_api_web_workers.asp) 
+
+Mozilla. (n.d.). _Web Workers API_. [MDN Web Docs.](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API)
+
+Mozilla. (n.d.). _Using Web Workers_. [MDN Web Docs.](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers)
+
+Mozilla. (n.d.). _Worker: Worker() constructor_. [MDN Web Docs.](https://developer.mozilla.org/en-US/docs/Web/API/Worker/Worker)
+
+WHATWG. (n.d.). _HTML Living Standard_. [WHATWG.](https://html.spec.whatwg.org/)
