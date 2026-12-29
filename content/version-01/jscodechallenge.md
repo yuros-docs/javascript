@@ -2,10 +2,10 @@
 date: 2026-12-24T09:00:00+07:00
 title: "Code Challenge"
 group: "JavaScript"
-sorts: 153
-terms: "JS Sets"
+sorts: "153"
+terms: "programming"
 owner: Divania Choirunnisa
-description: "content description"
+description: "code challeng to practice your understanding about JavaScript Sets"
 ---
 ## General
 ### JavaScript Sets Code Challenge
@@ -21,7 +21,7 @@ Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:
 Halaman harus menampilkan : 4colors. Warm: red yellow
 
 **Kode:**
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -48,7 +48,7 @@ document.getElementById("demo").innerHTML = colors.size + " colors. Warm: " + te
 ```
 
 **Solusi:**
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -84,17 +84,16 @@ document.getElementById("demo").innerHTML = colors.size + " colors. Warm: " + te
 Challenge ini digunakan untuk menguji pemahaman JavaScript melalui latihan kode singkat.
 
 ## Example
-
-### code snipet 1
+### code snippet 1
 **Instruksi:**
 Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:  
 1. Buat sebuah set `huruf` dari array `["a", "k", "i"]`.
 2. Tambahkan `"b"` ke dalam `huruf` dengan metode `add()`.
-3. Buat variabel `common` yang berisi warna-warna yang ada pada `huruf` dan `vokal`, menggunakan metode `intersection()`.
+3. Buat variabel `common` yang berisi huruf yang ada pada `huruf` dan `vokal`, menggunakan metode `intersection()`.
 4. Tambahkan setiap nilai `common` dengan menyertakan spasi ke dalam variabel `text` menggunakan perulangan `for...of`.
 Halaman harus menampilkan : 4 huruf. vokal a i
 
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -112,7 +111,7 @@ const huruf = new Set(["a", "k", "i"]);
 //menambahkan huruf
 huruf.add("b")
 
-//warna di kedua set
+//huruf di kedua set
 const common = huruf.intersection(vokal);
 
 //menampilkan daftar huruf yang ada di kedua set
@@ -126,16 +125,16 @@ document.getElementById("demo").innerHTML = huruf.size + " huruf. vokal " + text
 </body>
 </html>
 ```
-###  code snipet 2 
+###  code snippet 2 
 **Instruksi:**
  Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:
 1. Buat sebuah set `member` dari array `["ryul", "woojin", "louis"]`.
 2. Tambahkan `"ohyul"` ke dalam `member` dengan metode `add()`.
-3. Buat variabel `common` yang berisi warna-warna yang ada pada `member` dan `bias`, menggunakan metode `intersection()`.
+3. Buat variabel `common` yang berisi nama member yang ada pada `member` dan `bias`, menggunakan metode `intersection()`.
 4. Tambahkan setiap nilai `common` dengan menyertakan spasi ke dalam variabel `text` menggunakan perulangan `for...of`.
-Halaman harus menampilkan : 4 member. bias ohyul
+Halaman harus menampilkan : 4 member. Bias ohyul
 
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -167,15 +166,15 @@ document.getElementById("demo").innerHTML = member.size + " member. Bias " + tex
 </body>
 </html>
 ```
-###  code snipet 3  
+###  code snippet 3  
 **Instruksi:**
 Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:  
-1. Buat sebuah set `songs` dari array `[" WannaGo", "Saucin", "BeepBeep"]`.
+1. Buat sebuah set `songs` dari array `["WannaGo", "Saucin", "BeepBeep"]`.
 2. Tambahkan `"NeverLetGo"` ke dalam `songs` dengan metode `add()`.
 3. Buat variabel `common` yang berisi lagu yang ada pada `songs` dan `favorite`, menggunakan metode `intersection()`.
 4. Tambahkan setiap nilai `common` dengan menyertakan spasi ke dalam variabel `text` menggunakan perulangan `for...of`.
 Halaman harus menampilkan : 4 songs. favorite NeverLetGo 
- ```
+ ```html
  <!DOCTYPE html>
 <html>
 <body>
@@ -207,7 +206,7 @@ document.getElementById("demo").innerHTML = songs.size + " songs. favorite " + t
 </body>
 </html>
 ```
-### code snipet 4
+### code snippet 4
 **Instruksi:**
 Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:  
 1. Buat sebuah set `films` dari array `["MeanGirls", "Clueless", "FreakyFriday"]`.
@@ -215,7 +214,7 @@ Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:
 3. Buat variabel `common` yang berisi lagu yang ada pada `films` dan `favorite`, menggunakan metode `intersection()`.
 4. Tambahkan setiap nilai `common` dengan menyertakan spasi ke dalam variabel `text` menggunakan perulangan `for...of`.
 Halaman harus menampilkan : 4 songs. favorite FreakyFriday 
- ```
+ ```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -247,7 +246,7 @@ document.getElementById("demo").innerHTML = films.size + " films. favorite " + t
 </body>
 </html>
 ```
-###  code snipet 5 
+###  code snippet 5 
 **Instruksi:**
 Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:  
 1. Buat sebuah set `country` dari array `["Indonesia", "US", "France"]`.
@@ -255,7 +254,7 @@ Di dalam elemen `<script>`, lengkapi langkah-langkah berikut:
 3. Buat variabel `common` yang berisi lagu yang ada pada `country` dan `dreamCountry`, menggunakan metode `intersection()`.
 4. Tambahkan setiap nilai `common` dengan menyertakan spasi ke dalam variabel `text` menggunakan perulangan `for...of`.
 Halaman harus menampilkan : 4 country. Dream Country Edinburgh
-```
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -289,20 +288,37 @@ document.getElementById("demo").innerHTML = country.size + " country. Dream Coun
 ```
 ## Security and Privacy
 
-Tidak dibahas pada halaman ini
+Challenge ini tidak memerlukan akses ke data pribadi, akun pengguna, maupun penyimpanan informasi.
 
 ## Technical Summary
 
-Tidak dibahas pada halaman ini
+Challenge ini menggunakan beberapa fitur JavaScript Sets:
+
+- Set: Struktur data yang menyimpan kumpulan nilai unik dan tidak menyimpan duplikasi.
+- add(): Metode untuk menambahkan elemen baru ke dalam Set.
+- size: Properti untuk mengetahui jumlah elemen unik dalam Set.
+- intersection(): Metode untuk memperoleh elemen yang terdapat pada kedua Set.
+- for...of: Perulangan untuk mengakses setiap elemen dalam Set.
+- innerHTML: Properti untuk menampilkan hasil pengolahan data pada elemen HTML.
 
 
 ## Spesifications
-
-Tidak dibahas pada halaman ini
-
+- Bahasa pemrograman: JavaScript.
+- Struktur data: Set.
+- Metode Set: add() dan intersection().
+- Properti Set: size.
+- Perulangan: for...of.
+- Output ditampilkan melalui elemen HTML dengan atribut id="demo".
+- Tidak memerlukan library atau framework tambahan.
 ## Compability
-
-Tidak dibahas pada halaman ini
+**Aspek** | **Kompatibilitas**
+--------|----------------
+`Set` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
+`add()` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
+`size` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
+`intersection()` | Didukung oleh browser modern yang telah mendukung fitur Set Methods.
+`for...of` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
+`innerHTML` | Dapat digunakan untuk menampilkan hasil pada elemen HTML tanpa library tambahan.
 
 ## Reference
 
