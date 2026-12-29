@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-28T09:00:00+07:00
-Title: "JavaScript Function IIFE"
-Group: JavaScript
-Sorts: 252
-Terms: "Programing"
-Owner: "Nur Adelia Sispa"
-Description: "Explanation of IIFE in JavaScript along with its code example."
+date: 2026-12-28T09:00:00+07:00
+title: "JavaScript Function IIFE"
+group: JavaScript
+sorts: 252
+terms: "Programing"
+owner: "Nur Adelia Sispa"
+description: "Explanation of IIFE in JavaScript along with its code example."
 ---
 
 ## General
@@ -14,7 +14,7 @@ IIFE (Immediately Invoked Function Expression) adalah fungsi yang langsung dijal
 
 Variabel di dalam IIFE hanya berlaku di dalam fungsi tersebut, sehingga tidak mengotori scope global. IIFE berguna untuk kode persiapan yang cukup dijalankan sekali atau untuk menyimpan data privat.
 
-## Atribute
+## Attribute
 
 | Istilah | Penjelasan |
 |---|---|
@@ -132,7 +132,7 @@ Nyalakan kipas
 - IIFE mencegah variabel bocor ke scope global.
 - Data privat di IIFE bukan pengaman rahasia, karena kode di browser tetap bisa diperiksa.
 
-## Techinal Summary
+## Technical Summary
 
 - Tanpa `()` di akhir, fungsi tidak dijalankan.
 - Jika baris sebelumnya tidak diakhiri `;`, IIFE bisa menimbulkan error.
