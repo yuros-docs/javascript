@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 18:35:00 +0700
 tittle: "JavaScript JSON Syntax"
 Group: "JavaScript"
 sorts: 204
