@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T20:04:00+07:00
+date: 2026-12-29T20:23:00+07:00
 title: "Tantangan Kode JSON JavaScript (JavaScript JSON Code Challenge)"
 group: "JavaScript"
 sorts: 2
