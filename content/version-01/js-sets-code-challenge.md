@@ -311,14 +311,14 @@ Challenge ini menggunakan beberapa fitur JavaScript Sets:
 - Output ditampilkan melalui elemen HTML dengan atribut id="demo".
 - Tidak memerlukan library atau framework tambahan.
 ## Compability
-**Aspek** | **Kompatibilitas**
---------|----------------
-`Set` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
-`add()` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
-`size` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
-`intersection()` | Didukung oleh browser modern yang telah mendukung fitur Set Methods.
-`for...of` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.
-`innerHTML` | Dapat digunakan untuk menampilkan hasil pada elemen HTML tanpa library tambahan.
+| **Aspek** | **Kompatibilitas** |
+|--------|-----------------------|
+| `Set` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan. |
+| `add()` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan. |
+| `size` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan. |
+| `intersection()` | Didukung oleh browser modern yang telah mendukung fitur Set Methods. |
+| `for...of` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan. |
+| `innerHTML` | Dapat digunakan untuk menampilkan hasil pada elemen HTML tanpa library tambahan. |
 
 ## Reference
 
