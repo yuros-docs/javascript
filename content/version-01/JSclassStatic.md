@@ -2,9 +2,9 @@
 date: 2026-12-27T09:00:00+07:00
 title: "JavaScript Class Static"
 group: "JavaScript"
-sorts: 238
-terms: "JS Classes"
-owner: Divania Choirunnisa
+sorts: "238"
+terms: "programing"
+owner: "Divania Choirunnisa"
 description: "documentation about Static Methods in JavaScript, including code examples."
 ---
 
