@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-27
 title: "JavaScript Temporal.ZonedDateTime"
 group: "JavaScript"
-sorts: 1
+sorts: 306
 terms: "programing"
 owner: Nayla Farah Nursetyowati 
 description: "Menangani tanggal, waktu, dan zona waktu dengan Temporal.ZonedDateTime."
