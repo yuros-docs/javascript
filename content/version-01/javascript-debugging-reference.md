@@ -1,8 +1,8 @@
 ---
-date: "20256-12-28T11:00:00+07:00"
+date: 20256-12-28T11:00:00+07:00
 title: "JavaScript Debugging Reference"
 group: "JavaScript"
-sorts: "35"
+sorts: 35
 terms: "Programing"
 owner: Nayla Izzati
 description: "A reference guide to JavaScript Console methods for displaying messages, inspecting objects, grouping logs, tracking execution time, and identify error"
