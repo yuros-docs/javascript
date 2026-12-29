@@ -4,8 +4,8 @@ title: "JavaScript Typed Array Reference"
 group: "JavaScript"
 sorts: 6
 terms: "Programing"
-owner: Nayla Izzati
-description: " The JavaScript reference contains array types and array methods.xecution"
+owner: "Nayla Izzati"
+description: "The JavaScript reference contains array types and array methods.xecution"
 ---
 
 ## General
