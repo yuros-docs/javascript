@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 228
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "Ten common mistakes in asynchronous JavaScript involving await, fetch(), callbacks, the event loop, Promise.all(), forEach(), error handling, and setTimeout."
+description: "Sepuluh kesalahan umum dalam JavaScript asinkron yang melibatkan await, fetch(), callback, event loop, Promise.all(), forEach(), penanganan error, dan setTimeout."
 ---
 
 ## General
