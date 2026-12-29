@@ -3,7 +3,7 @@ date: 2026-12-26T09:25:00+07:00
 title: "JavaScript Reserved Words (Keywords)"
 group: "JavaScript"
 sorts: 132
-terms: "programing"
+terms: "programming"
 owner: Rio Surya Saputra
 description: "Kata yang dicadangkan di JavaScript"
 ---
