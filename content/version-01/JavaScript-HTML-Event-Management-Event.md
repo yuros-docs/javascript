@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 16:22:00 +0700
 tittle: "JavaScript HTML Event Management Event"
 Group: "JavaScript"
 sorts: 68
