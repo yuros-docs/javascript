@@ -108,6 +108,21 @@ Sisa antrean: ["Budi", "Siti"]
 
 Tidak ada dampak langsung terhadap keamanan dan privasi pada latihan dasar *array*.
 
+## Technical Summary
+
+*Array* pada JavaScript adalah objek global yang menyimpan sekumpulan nilai berurutan dengan indeks numerik berbasis nol dan ukuran yang dinamis.
+
+## Spesifications
+
+* Bagian dari standar ECMAScript (ES1 dan seterusnya).
+* Mendukung penyimpanan berbagai tipe data di dalam satu *array*.
+
+## Compability
+
+| Teknologi | Status | Keterangan |
+| :--- | :--- | :--- |
+| Modern Web Browsers & Node.js | Kompatibel | Didukung penuh pada seluruh browser modern dan Node.js. |
+
 ## Reference
 
 * W3Schools. (n.d.). *JS Arrays Code Challenge*. Diakses pada 29 Desember 2026, dari https://www.w3schools.com/js/js_challenges_arrays.asp
