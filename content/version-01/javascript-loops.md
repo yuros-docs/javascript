@@ -172,7 +172,36 @@ Output:
 4
 5
 ```
+## Security and Privacy
+JavaScript Loops bukan fitur yang secara khusus dirancang untuk menangani keamanan maupun privasi. Meskipun demikian, terdapat beberapa aspek yang perlu diperhatikan ketika menerapkannya:
+
+- Tentukan kondisi perulangan dengan benar untuk mencegah terjadinya infinite loop yang berpotensi mengganggu performa aplikasi.
+- Batasi pemrosesan informasi sensitif dan hindari menampilkan data pribadi secara tidak diperlukan dalam proses perulangan.
+- Lakukan validasi terhadap data sebelum data tersebut diproses oleh perulangan.
+- Atur batas dan kondisi penghentian perulangan secara tepat agar penggunaan sumber daya sistem tidak berlebihan.
 ## Technical Summary
 JavaScript Loops digunakan untuk menjalankan kode secara berulang berdasarkan kondisi tertentu. Jenis perulangan yang dibahas meliputi `for`, `while`, dan `do while`. Selain itu, terdapat `break` untuk menghentikan perulangan dan `continue` untuk melewati satu perulangan tertentu.
+## Spesifications
+- Programming Language: JavaScript sebagai bahasa pemrograman yang digunakan.
+- Loop Statements: Mencakup struktur perulangan `for`, `while`, dan `do while`.
+- Control Statements: Menggunakan `break` dan `continue` untuk mengatur alur perulangan.
+- Condition: Memanfaatkan ekspresi Boolean sebagai dasar untuk menentukan apakah proses perulangan dilanjutkan atau dihentikan.
+- Increment and Decrement: Menggunakan operator seperti `++` dan `--` untuk menambah atau mengurangi nilai variabel penghitung.
+- Standard: Mengacu pada standar ECMAScript (ECMA-262).
+## Compability
+| Component       | Compatibility |
+| :--------------- | :------------- |
+| JavaScript      | Menyediakan struktur perulangan `for`, `while`, dan `do while` untuk menjalankan instruksi secara berulang. |
+| ECMAScript      | Menjadi standar yang mengatur sintaks serta perilaku perulangan dan pernyataan kontrol dalam JavaScript. |
+| Google Chrome   | Dapat mengeksekusi struktur perulangan JavaScript. |
+| Mozilla Firefox | Mendukung penerapan berbagai jenis perulangan JavaScript. |
+| Microsoft Edge  | Dapat menjalankan perintah perulangan yang tersedia dalam JavaScript. |
+| Safari          | Mendukung eksekusi perulangan JavaScript. |
+| Node.js         | Memungkinkan penggunaan struktur perulangan JavaScript dalam lingkungan runtime Node.js. |
+| Web Browser     | Dapat menjalankan kode perulangan selama browser memiliki dukungan terhadap JavaScript. |
 ## Reference
 W3Schools. (n.d.). _JavaScript loops_. [W3schools.](https://www.w3schools.com/js/js_loops.asp)
+
+Mozilla. (n.d.). _Loops and iteration_. [MDN Web Docs.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
+
+Ecma International. (n.d.). _ECMAScript language specification_. [ECMA.](https://tc39.es/ecma262/)
