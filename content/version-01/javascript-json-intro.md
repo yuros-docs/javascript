@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 00:04:00 +0700
 tittle: "JavaScript JSON Intro"
 Group: "JavaScript"
 sorts: 201
