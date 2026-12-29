@@ -1,11 +1,12 @@
-| **date**       | 2026-12-29 06:22:00 +0700
-|----------------|------------------------------------------------------------| 
-| **title**      | JSON vs XML                                                |
-| **group**      | JS Web API                                                 |
-| **sorts**      | 206                                                        |
-| **terms**      | programming                                                |
-| **owner**      | Kayla Muthmainnah                                          |
-| **description**| A Comparison of the JSON dan XML Data Formats in JavaScript|
+---
+date: 2026-12-29T06:22:00+07:00
+title: "JSON vs XML"
+group: "JS Web API"
+sorts: 206
+terms: ["programming"]
+owner: ["Kayla Muthmainnah"]
+description: "A Comparison of the JSON and XML Data Formats in JavaScript"
+---
 
 ## General
 Anda bisa memakai JSON atau XML untuk menerima data dari server web. Keduanya bersifat self-describing (mudah dibaca manusia) dan hierarkis (nilai di dalam nilai), dan banyak bahasa pemrograman bisa menguraikannya.
@@ -17,7 +18,7 @@ Keunggulan JSON dibanding XML:
 - JSON mendukung array secara bawaan.
 - JavaScript bisa mengurai JSON dengan fungsi standar JSON.parse(), sedangkan XML memerlukan XML parser.
 
-## Atribute 
+## Attribute 
 
 | Aspek	JSON	    | JSON                 | XML                   |
 |-------------------|----------------------|-----------------------|
@@ -29,19 +30,24 @@ Keunggulan JSON dibanding XML:
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Contoh data karyawan dalam format JSON:
 
-{"employees":[
-  { "firstName":"John", "lastName":"Doe" },
-  { "firstName":"Anna", "lastName":"Smith" }
-]}
+```json
+{
+  "employees": [
+    { "firstName": "John", "lastName": "Doe" },
+    { "firstName": "Anna", "lastName": "Smith" }
+  ]
+}
+```
 
-### code snipet 2
+### code snippet 2
 
 Contoh data karyawan yang sama dalam format XML:
 
+```xml
 <employees>
   <employee>
     <firstName>John</firstName> <lastName>Doe</lastName>
@@ -50,26 +56,37 @@ Contoh data karyawan yang sama dalam format XML:
     <firstName>Anna</firstName> <lastName>Smith</lastName>
   </employee>
 </employees>
+```
 
-### code snipet 3
+### code snippet 3
 
 Parsing JSON di JavaScript:
 
+```javascript
 const data = JSON.parse('{"name":"John"}');
+```
 
-### code snipet 4
+### code snippet 4
 
-Parsing XML di JavaScript dengan DOMParser:
+Parsing XML di JavaScript dengan `DOMParser`:
 
+```javascript
 const parser = new DOMParser();
 const xmlDoc = parser.parseFromString("<name>John</name>", "text/xml");
+```
 
-### code snipet 5
+### code snippet 5
 
 Akses nilai hasil parsing:
 
+```javascript
+const data = JSON.parse('{"name":"John"}');
+const parser = new DOMParser();
+const xmlDoc = parser.parseFromString("<name>John</name>", "text/xml");
+
 console.log(data.name); // John
 console.log(xmlDoc.getElementsByTagName("name")[0].childNodes[0].nodeValue); // John
+```
 
 ## Security and Privacy
 Pastikan input XML dari sumber tidak tepercaya tidak memicu serangan XXE (XML External Entity).
@@ -77,7 +94,7 @@ Pastikan input XML dari sumber tidak tepercaya tidak memicu serangan XXE (XML Ex
 ## Technical Summary
 Kesimpulan: JSON jauh lebih populer untuk AJAX dan REST API modern karena lebih ringan dan terintegrasi langsung dengan JavaScript.
 
-## Spesifications
+## Specifications
 Format: JSON & XML
 
 ## Compability
