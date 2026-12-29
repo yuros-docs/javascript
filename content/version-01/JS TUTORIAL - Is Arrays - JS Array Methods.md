@@ -8,7 +8,7 @@ owner: "Firsya Faridah"
 description: "Methods for reading, changing, combining, and slicing JavaScript arrays."
 ---
 
-*General
+## General
 Array adalah satu variabel yang menyimpan banyak nilai secara berurutan. Posisinya
 (indeks) dihitung mulai dari 0. JavaScript menyediakan method, yaitu fungsi bawaan, 
 untuk mengolah isinya.
@@ -29,7 +29,7 @@ untuk mengolah isinya.
 Elemen juga bisa diganti langsung lewat indeks, misalnya buah[0] = "Kiwi". operator
 delete sebaiknya dihindari karena meninggalkan tempat kosong. 
 
-*Contoh dari w3school
+## Contoh dari w3school
 Membaca isi array
 const buah = ["Pisang", "Jeruk", "Apel", "Mangga"];
 console.log(buah.length);
@@ -43,12 +43,12 @@ Pisang,Jeruk,Apel,Mangga
 Apel
 Pisang * Jeruk * Apel * Mangga
 
-*Attribute
+## Attribute
 - Prasyarat: variabel dan array
 - Indeks dimulai dari 0
 - Tingkat materi: pemula
 
-*Example
+## Example
 1. Code snippet 1: Daftar belanja
 const belanja = ["beras", "telur"];
 belanja.push("minyak");
@@ -92,21 +92,21 @@ console.log(pagi.concat(malam).join(" - "));
 Output:
 Lagu A - Lagu B - Lagu Caca
 
-*Security and Privacy
+## Security and Privacy
 Tidak ada 
 
-*Technical Summary
+## Technical Summary
 - Mengubah array asli: push, pop, shift, unshift, splice, copyWithin
 - menghasilkan nilai baru: concat, slice, flat, flatMap, toSpliced, join
 
-*Spesifications
+## Spesifications
 Mengikuti standar ECMAScript: flat() dan flatMap() (ES2019), at() (ES2022),
 toSpliced() (ES2023);
 
-*Compability
+## Compability
 - Challenge, Edge: 110 ke atas
 - Firefox: 115 ke atas
 - Safari: 16 ke atas
 - Node.js: 20 ke atas
 
-*Reference: W3Schools. (n.d.). *JavaScript array methods*. https://www.w3schools.com/js/js_array_methods.asp
+## Reference: W3Schools. (n.d.). *JavaScript array methods*. https://www.w3schools.com/js/js_array_methods.asp
