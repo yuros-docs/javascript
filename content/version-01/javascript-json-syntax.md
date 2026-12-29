@@ -215,7 +215,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 ## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
-## Spesifications
+## Specifications
 Bagian Specifications tidak disertakan karena pada halaman tidak tersedia.
 
 ## Compatibility
