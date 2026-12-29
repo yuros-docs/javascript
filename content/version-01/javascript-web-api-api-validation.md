@@ -1,11 +1,11 @@
 ---
 date: 2026-12-27T09:00:00+07:00
-title: "JavaScript Validation API"
+title: "Validasi API JavaScript"
 group: "JavaScript"
 sorts: 208
 terms: "programming"
 owner: Pasha Haikal Rabbaani
-description: "Validating input using Constraint Validation DOM methods and properties."
+description: "Memvalidasi input menggunakan metode dan properti DOM Constraint Validation."
 ---
 
 ## General
