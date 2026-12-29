@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 12:00+07:00
+date: 2026-12-26T12:06:00+07:00
 title: "JS Object Intro"
 group: "JS Tutorial"
 sorts: 114
