@@ -5,8 +5,9 @@ group: "JavaScript"
 sorts: 151
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "An explanation of the ECMAScript 5 \"use strict\" directive to enforce strict mode, restricted syntax, eval() behavior, and the value of this inside functions."
+description: "Penjelasan mengenai direktif "use strict" pada ECMAScript 5 untuk menerapkan mode ketat (strict mode), sintaksis yang dibatasi, perilaku eval(), serta nilai `this` di dalam fungsi."
 ---
+
 ## General
 `"use strict"` diperkenalkan di ECMAScript 5 untuk menjalankan kode dalam *strict mode* (mode ketat). Ini bukan pernyataan (statement), melainkan ekspresi teks biasa sehingga diabaikan JavaScript versi lama.
 
