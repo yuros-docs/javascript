@@ -1,8 +1,8 @@
 ---
-date: "2026-12-28T08:00:00+07:00"
+date: 2026-12-28T08:00:00+07:00
 title: "JavaScript Reg Exp Groups"
 group: "JavaScript"
-sorts: "141"
+sorts: 141
 terms: "Programing"
 owner: "Nayla Izzati"
 description: "JavaScript regular expression groups including capturing groups, named capturing groups, non-capturing groups, lookahead, and lookbehind."
