@@ -2,9 +2,9 @@
 date: 2026-12-27T09:00:00+07:00
 title: "JS D3.js"
 group: "JavaScript"
-sorts: 260
-terms: "JS Graphics"
-owner: Divania Choirunnisa
+sorts: "260"
+terms: "programming"
+owner: "Divania Choirunnisa"
 description: "D3.js, a JavaScript library for working with data and creating visualizations on web pages."
 ---
 
