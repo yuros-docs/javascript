@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 256
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "A learning roadmap for advanced JavaScript functions covering function definitions, callbacks, controlling this (call, apply, bind), IIFE, closures, and function references."
+description: "Peta jalan pembelajaran untuk fungsi-fungsi JavaScript tingkat lanjut, yang mencakup definisi fungsi, callback, pengendalian this (call, apply, bind), IIFE, closure, serta referensi fungsi."
 ---
 
 ## General
