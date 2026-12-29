@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T13:07:00+07:00
 title: "JavaScript Output"
 group: "JavaScript"
 sorts: 125
 terms: "programing"
-owner: Sarah Nabila Rmadhanti
+owner: Sarah Nabila Ramadhanti
 description: "Documentation of JavaScript output methods for displaying data within HTML elements, documents, alert boxes, the browser console, and for printing pages."
 ---
 
