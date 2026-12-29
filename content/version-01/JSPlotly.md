@@ -3,7 +3,7 @@ date: 2026-12-27T09:00:00+07:00
 title: "JS Plotly"
 group: "JavaScript"
 sorts: 263
-terms: "JS Graphics"
+terms: "programing"
 owner: Divania Choirunnisa
 description: "documentation about Plotly.js for visualizing data using charts"
 ---
