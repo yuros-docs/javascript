@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "JS AJAX PHP"
 group: "javascript"
 sorts: 318
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "How to connect a client webpage with a server-side PHP script asynchronously using XMLHttpRequest to build live search suggestions."
 ---
 
@@ -177,5 +178,5 @@ Permintaan `XMLHttpRequest` diproses oleh browser secara asinkron di *network th
 
 ## Reference
 
-- Mozilla Developer Network. (2024). *XMLHttpRequest — Web APIs | MDN*. MDN Web Docs. https://mozilla.org
 - Refsnes Data. (2024). *AJAX PHP*. W3Schools. https://w3schools.com
+- WHATWG. (2024). *XMLHttpRequest Standard*. Web Hypertext Application Technology Working Group. https://whatwg.org
