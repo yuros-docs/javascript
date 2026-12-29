@@ -4,7 +4,7 @@ title: "JavaScript Object Definitions"
 group: "javascript"
 sorts: 229
 terms: "programming"
-owner: Aylaffaiqa
+owner: "Aylaffaiqa"
 description: "Terjemahan materi JavaScript Object Definitions beserta contoh penerapan kode dan output-nya."
 ---
 
