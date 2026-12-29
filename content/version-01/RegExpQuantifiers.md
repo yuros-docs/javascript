@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-28
 title: "JavaScript RegExp Quantifiers"
 group: "JavaScript"
-sorts: 1
+sorts: 146
 terms: "programing"
 owner: Nayla Farah Nursetyowati 
 description: "Penjelasan quantifier pada Regular Expression JavaScript beserta contoh kode dan output."
