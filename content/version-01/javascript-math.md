@@ -3,13 +3,13 @@ date: 2026-12-28T06:35:00+07:00
 title: "JavaScript Math Object"
 group: "JavaScript"
 sorts: 101
-terms: "Programing"
-owner: "Nayla Izzati"
-description: "JavaScript Math object including mathematical constants, properties, and methods for performing mathematical operations."
+terms: "Programming"
+owner: Nayla Izzati
+description: "An introduction to the JavaScript Math object, including mathematical constants, properties, and methods for performing mathematical operations."
 ---
 
 ## General
-JavaScript Math Object adalah objek bawaan (build-in object) yang digunakan untuk melakukan berbagai operasi matematika. Math Object menyediakan sejumlah properti dan metode yang dapat digunakan untuk melakukan pembultan angka, pencarian nilai absolut, menghitung akar kuadrat, menentukan nilai besar dan terkecil, dan menghasilkan angka secara acak. Math Object bersifat statis (static), properti dan metode dapat digunakan secara langsung tanpa membuat objek math terlebih dahulu. Penulisan metode Math menggunakan format ``Math.method(number)``, dan properti menggunakan format ``Math.property``.
+JavaScript Math Object adalah objek bawaan (built-in object) yang digunakan untuk melakukan berbagai operasi matematika. Math Object menyediakan sejumlah properti dan metode yang dapat digunakan untuk melakukan pembulatan angka, pencarian nilai absolut, menghitung akar kuadrat, menentukan nilai besar dan terkecil, dan menghasilkan angka secara acak. Math Object bersifat statis (static), properti dan metode dapat digunakan secara langsung tanpa membuat objek math terlebih dahulu. Penulisan metode Math menggunakan format ``Math.method(number)``, dan properti menggunakan format ``Math.property``.
 
 ## Attribute
 | Atribut | Keterangan |
@@ -31,31 +31,41 @@ JavaScript Math Object adalah objek bawaan (build-in object) yang digunakan untu
 
 ## Example
 ###  code snipet 1
+```javascript
     Math.PI
-``Math.PI`` digunakan untuk memperoleh nikai konstanta pi, yaitu 3,14159
+```
+``Math.PI`` digunakan untuk memperoleh nilai konstanta pi, yaitu 3,14159
 ###  code snipet 2
+```javascript
     Math.round(6.7);
-``Math.round()`` digunakan untuk membulatkan angka ke bilangan bulat terdekat. Maka, angka 6.7 akan dibulatkan menjadi 5.
+```
+``Math.round()`` digunakan untuk membulatkan angka ke bilangan bulat terdekat. Maka, angka 6.7 akan dibulatkan menjadi 7.
 ###  code snipet 3
+```javascript
     Math.ceil(4.9);
+```
 ``Math.ceil()``   digunakan untuk membulatkan angka ke atas menuju bilangan bulat terdekat. Maka, angka 4.9 akan dibulatkan menjadi 5.
 ###  code snipet 4
+```javascript
     Math.floor(4.9);
+```
 ``Math.floor()`` digunakan untuk membulatkan angka ke bawah menuju bilangan bulat terdekat. Maka, angka 4.9 akan dibulatkan menjadi 4.
 ###  code snipet 5
+```javascript
     Math.trunc(99.4);
-``Math.trunc();`` digunakan untuk menghilangkan bagian desimal dan mengambil bagian bilangan bulatnya. Maka, angka 99.4 akan dibulatkan menjadi 99.
+```
+``Math.trunc();`` digunakan untuk menghilangkan bagian desimal dan mengambil bagian bilangan bulatnya. Maka, angka 99.4 akan menghasilkan nilai 99.
 ## Security and Privacy
-JavaScript Math Object tidak berkaitan dengan keamananan dan privasi secara langsung, karena digunakan untuk melakukan operasi matematika.
+JavaScript Math Object tidak berkaitan dengan keamanan dan privasi secara langsung, karena digunakan untuk melakukan operasi matematika.
 
 ## Technical Summary
-JavaScript Math Object adalah objek bawaan (build-in object) yang menyediakan properti dan metode untuk melakukan operasi matematika. fungsi yang tersedia untuk pembulatan angka, perhitungan perpangkatan, akar kuadrat, nilai absolut, perbandingan angka, trigonometri, logaritma, dan penghasilan bilangan acak.
+JavaScript Math Object adalah objek bawaan (build-in object) yang menyediakan properti dan metode untuk melakukan operasi matematika. fungsi yang tersedia untuk pembulatan angka, perhitungan perpangkatan, akar kuadrat, nilai absolut, perbandingan angka, trigonometri, logaritma, dan menghasilkan bilangan acak.
 
-## Spesifications
+## Specifications
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
-## Compability
-Tidak terdapat informasi kompatibilitas khusus yang dibahas dalan dokumentasi 
+## Compatibility
+Tidak terdapat informasi kompatibilitas khusus yang dibahas dalam dokumentasi 
 
 ## Reference
 W3Schools. (n.d.). JavaScript math object. Retrieved 28 December 2026, from https://www.w3schools.com/js/js_math.asp
