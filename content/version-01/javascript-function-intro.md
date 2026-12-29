@@ -114,7 +114,38 @@ Output:
 ```
 6
 ```
+## Security and Privacy
+JavaScript Function tidak secara langsung menyediakan mekanisme keamanan atau perlindungan privasi. Namun, penggunaannya perlu memperhatikan beberapa hal:
+
+- Input Validation: Data yang diterima melalui parameter perlu diperiksa sebelum diproses.
+- Sensitive Data: Hindari menyimpan atau menampilkan informasi sensitif secara langsung melalui function.
+- Code Execution: Hindari menjalankan kode dari input yang tidak tepercaya.
+- Error Handling: Gunakan penanganan kesalahan agar masalah dalam function tidak mengganggu jalannya program.
 ## Technical Summary
 JavaScript Function merupakan sekumpulan kode untuk menjalankan tugas tertentu dan dapat digunakan berulang kali. Function dibuat menggunakan kata kunci function, dapat menerima data melalui parameter, serta mengembalikan hasil menggunakan return.
+## Spesifications
+- Programming Language: JavaScript.
+- Function Declaration: Menggunakan kata kunci `function`.
+- Function Name: Digunakan untuk mengidentifikasi dan memanggil function.
+- Parameters: Digunakan untuk menerima data ketika function dipanggil.
+- Arguments: Nilai yang diberikan kepada parameter ketika function dijalankan.
+- Return Statement: Mengembalikan nilai dari function.
+- Function Invocation: Function dijalankan melalui pemanggilan nama function.
+- Standard: ECMAScript (ECMA-262).
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| JavaScript | Mendukung deklarasi dan pemanggilan function. |
+| ECMAScript | Mendefinisikan aturan dan perilaku function dalam JavaScript. |
+| Google Chrome | Mendukung JavaScript Function. |
+| Mozilla Firefox | Mendukung JavaScript Function. |
+| Microsoft Edge | Mendukung JavaScript Function. |
+| Safari | Mendukung JavaScript Function. |
+| Node.js | Mendukung penggunaan function dalam lingkungan JavaScript. |
+| Web Browser | Dapat menjalankan JavaScript Function melalui browser yang mendukung JavaScript. |
 ## Reference
 W3Schools. (n.d.). _JavaScript function intro_. [W3schools.](https://www.w3schools.com/js/js_function_intro.asp)
+
+Mozilla. (n.d.). _Functions_. [MDN Web Docs.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
+
+Ecma International. (n.d.). _ECMAScript language specification_. [ECMA.](https://tc39.es/ecma262/)
