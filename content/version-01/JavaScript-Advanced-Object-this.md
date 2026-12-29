@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-27 00:01:00 +0700
 tittle: "JavaScript Advanced Object this"
 Group: "JavaScript"
 sorts: 284
