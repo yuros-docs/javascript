@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T09:00:00+07:00
 title: "JavaScript String Methods"
 group: "JavaScript"
 sorts: 160
@@ -123,7 +123,7 @@ Penggunaan metode String pada data yang berasal dari pengguna perlu dilakukan de
 
 Dalam JavaScript, string yang bertipe primitif dapat menggunakan metode dari objek `String` karena sistem akan membungkusnya sementara menjadi objek saat metode dipanggil. Metode-metode tersebut tersedia melalui `String.prototype`. Selain itu, JavaScript menggunakan indeks yang dimulai dari angka `0`, sehingga karakter pertama dalam sebuah string berada pada indeks tersebut.
 
-## Specifications
+## Spesifications
 
 | Metode | Fungsi / Kegunaan |
 | :--- | :--- |
@@ -135,7 +135,7 @@ Dalam JavaScript, string yang bertipe primitif dapat menggunakan metode dari obj
 | `split(separator)` | Memisahkan string menjadi array berdasarkan karakter pemisah. |
 | `repeat(count)` | Menghasilkan string baru dengan mengulang teks sesuai jumlah yang ditentukan. |
 
-## Compatibility
+## Compability
 
 | Metode | Chrome | Edge | Firefox | Safari | Node.js |
 | :--- | :--- | :--- | :--- | :--- | :--- |
