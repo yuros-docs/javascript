@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T21:46:16+07:00
 title: "JavaScript Functions Path"
 group: "JavaScript"
 sorts: 48
