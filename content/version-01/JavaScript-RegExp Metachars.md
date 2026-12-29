@@ -1,11 +1,11 @@
 ---
-date: 2026-12-26 15:00+07:00
+date: 2026-12-26T15:55:00+07:00
 title: "JS RegExp Metachars"
 group: "JS Tutorial"
 sorts: 142
 terms: "programing"
 owner: Azmia El Fakhira Averus
-description: “A detailed discussion of metacharacters in JavaScript regular expressions (\d, \D, \w, \W, \s, \S, \ddd, \xhh, and \uhhhh) with a basic overview of regular expressions based on W3Schools.”
+description: “A detailed discussion of metacharacters in JavaScript with a basic overview of regular expressions based on W3Schools.”
 ---
 
 ## General
@@ -74,4 +74,4 @@ console.log(sapaan.match(/\u0052/g));
 - Perilaku `\w` tetap mengikuti set ASCII alfanumerik + `_` di JavaScript standar.
 
 ## Reference
-- W3Schools. (n.d.). JavaScript RegExp metacharacters. W3Schools. https://www.w3schools.com/js/js_regexp_metacharacters.asp
+- W3Schools. (n.d.). JavaScript RegExp metacharacters. W3Schools. [https://www.w3schools.com/js/js_regexp_metacharacters.asp]
