@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 128
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "A registration form validation project using HTML, CSS, and JavaScript with the submit event, preventDefault(), and per-field validation functions."
+description: "Proyek validasi formulir pendaftaran menggunakan HTML, CSS, dan JavaScript dengan memanfaatkan *event* `submit`, `preventDefault()`, serta fungsi validasi untuk setiap kolom."
 ---
 
 ## General
