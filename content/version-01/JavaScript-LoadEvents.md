@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 13:20+07:00
+date: 2026-12-27T13:20:00+07:00
 title: "Load Events"
 group: "JS HTML Events"
 sorts: 67
@@ -48,4 +48,4 @@ Dalam JavaScript, **HTML Events** adalah kejadian yang terjadi pada elemen HTMLâ
 - Mengacu pada mekanisme DOM & Event standar pada browser modern yang tercantum di materi W3Schools.
 
 ## Reference
-- W3Schools. (n.d.). JavaScript load events. W3Schools. https://www.w3schools.com/js/js_load_events.asp
+- W3Schools. (n.d.). JavaScript load events. W3Schools. [https://www.w3schools.com/js/js_load_events.asp]
