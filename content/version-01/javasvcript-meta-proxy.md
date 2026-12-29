@@ -42,11 +42,11 @@ JavaScript Proxy adalah objek yang digunakan untuk membungkus objek lain dan men
     const user = { name: "Jan", age: 40 };
     const proxy = new Proxy(user, {
         get(target, property) {
-            log("Getting: " + property);
+           console.log("Getting: " + property);
             return target[property];
         },
         set(target, property, value) {
-            log("Setting: " + property);
+            console.log("Setting: " + property);
             target[property] = value;
             return true;
         }
@@ -91,15 +91,15 @@ JavaScript Proxy adalah objek yang digunakan untuk membungkus objek lain dan men
 ```
 
 ## Security and Privacy
-Javascript proxy tidak berkaitan dengan keamananan dan privasi secara langsung
+JavaScript Proxy tidak berkaitan secara langsung dengan keamanan dan privasi
 
 ## Technical Summary
-JavaScript Proxy adalah fitur yang digunakan untuk membukus objek lain dan mengatur operasi yang dilakukan terhadap objek tersebut. Proxy berkerja dengan menggunakan tartet sebagai objek asli dan handler sebagai tempat untuk menentukan cara ioerasi.
+JavaScript Proxy adalah fitur yang digunakan untuk membungkus objek lain dan mengatur operasi yang dilakukan terhadap objek tersebut. Proxy bekerja dengan menggunakan target sebagai objek asli dan handler sebagai tempat untuk menentukan cara operasi.
 
-## Specifications
+## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
-## Compabtility
+## Compability
 JavaScript Proxy memiliki kompabilitas dengan teknologi lain
 | Teknologi | Keterangan |
 |---|---|
