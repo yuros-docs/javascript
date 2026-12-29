@@ -3,7 +3,7 @@ date: 2026-12-25T18:00:00+07:00
 title: "JavaScript Assignment"
 group: "JavaScript"
 sorts: 121
-terms: "programing"
+terms: "programming"
 owner: Rio Surya Saputra
 description: "Operator penugasan JavaScript"
 ---
