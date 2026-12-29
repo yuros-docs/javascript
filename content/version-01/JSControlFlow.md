@@ -1,8 +1,8 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-26T09:00:00+07:00
 title: "JavaScript Control Flow"
 group: "javascript"
-sorts: 1
+sorts: 91
 terms: "programing"
 owner: Nayla Farah Nursetyowati 
 description: "Penjelasan dan contoh alur kontrol pada JavaScript"
