@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 19:22+07:00
+date: 2026-12-27T19:22:00+07:00
 title: "Modules Dynamic"
 group: "JS Modules"
 sorts: 270
