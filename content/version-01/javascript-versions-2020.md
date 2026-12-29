@@ -1,7 +1,7 @@
 ---
-date: 2026-12-27 16:36:00 +0700
-tittle: "JavaScript Version 2020"
-Group: "JavaScript"
+date: 2026-12-27T16:36:00+07:00
+title: "JavaScript Version 2020"
+group: "JavaScript"
 sorts: 186
 terms: "programing"
 owner: Maritza Rafaliandra Yudhistira
@@ -262,10 +262,10 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 ## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia. 
 
-## Spesification
+## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 | Browser | Versi Minimum | Tanggal Rilis |
 | ------- | ------------- | ------------- |
 | Chrome | 80	| Februari 2020
