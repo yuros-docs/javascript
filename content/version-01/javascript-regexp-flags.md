@@ -4,7 +4,7 @@ title: "JavaScript RegExp Flags"
 group: "javascript"
 sorts: 92
 terms: "programming"
-owner: Aylaffaiqa
+owner: "Aylaffaiqa"
 description: "Terjemahan materi JavaScript RegExp Flags beserta contoh penerapan kode dan output-nya."
 ---
 
