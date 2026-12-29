@@ -1,11 +1,12 @@
-| **date**        | 2026-12-29 05:05:00 +0700                                                                                                          
-|-----------------|----------------------------------------------------------------------------------------------------------|                                                                               
-| **title**       | JS Array Sort                                                                                            |
-| **group**       | JavaScript Tutorial                                                                                      |
-| **sorts**       | 8                                                                                                        |
-| **terms**       | programming                                                                                              |
-| **owner**       | Kayla Muthmainnah                                                                                        |
-| **description** | Translation and Documentation on Array Sorting and Reversal Methods in JavaScript                        |
+---
+date: 2026-12-29T05:05:00+07:00
+title: "JS Array Sort"
+group: "JavaScript Tutorial"
+sorts: 8
+terms: "programming"
+owner: "Kayla Muthmainnah"
+description: "Translation and Documentation on Array Sorting and Reversal Methods in JavaScript"
+---
 
 ## General
 Metode **'sort()'** mengurutkan elemen-elemen array (sebagai string), sedangkan **'reverse()'** membalik urutan elemen di dalam array. 
@@ -25,44 +26,54 @@ angka sebagai teks (sehingga '"100"' akan dianggap lebih kecil dari '"25"').
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
 Mengurutkan string secara alfabetis:
+
 ```javascript
 const fruits = ["Banana", "Orange", "Apple", "Mango"];
 fruits.sort();
+```
 
-### code snipet 2
+### code snippet 2
 
 Membalik urutan elemen array:
 
+```javascript
 const fruits = ["Banana", "Orange", "Apple", "Mango"];
 fruits.reverse();
+```
 
-### code snipet 3
+### code snippet 3
 
 Mengurutkan angka dari kecil ke besar (ascending):
 
+```javascript
 const points = [40, 100, 1, 5, 25, 10];
 points.sort(function(a, b){return a - b});
+```
 
-### code snipet 4
+### code snippet 4
 
 Mengurutkan angka dari besar ke kecil (descending):
 
+```javascript
 const points = [40, 100, 1, 5, 25, 10];
 points.sort(function(a, b){return b - a});
+```
 
-### code snipet 5
+### code snippet 5
 
-Mengurutkan array objek berdasarkan properti year:
+Mengurutkan array objek berdasarkan properti `year`:
 
+```javascript
 const cars = [
   {type:"Volvo", year:2016},
   {type:"Saab", year:2001},
   {type:"BMW", year:2010}
 ];
 cars.sort(function(a, b){return a.year - b.year});
+```
 
 ## Security and Privacy
 JavaScript mengurutkan array di memori lokal, tanpa komunikasi jaringan.
@@ -70,7 +81,7 @@ JavaScript mengurutkan array di memori lokal, tanpa komunikasi jaringan.
 ## Technical Summary
 - Compare Function: Jika a - b bernilai negatif, a ditempatkan sebelum b; jika positif, b sebelum a; jika 0, urutan keduanya tetap.
 
-## Spesification
+## Specification
 - Bahasa: JavaScript
 - Kategori: Array Methods
 
