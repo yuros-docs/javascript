@@ -1,12 +1,14 @@
-date: 2026-12-27
+----
+date: 2026-12-27 10:37:00 +0700
 title: "JavaScript Syntax Code Challenge"
 group: "JavaScript"
 sorts: 1
 terms: "programming"
 owner: "Firsya Faridah"
 description: "A coding exercise on writing JavaScript with correct basic syntax."
+----
 
-*General
+## General
 Tidak ada
 
 Contoh kode buatan sendiri
@@ -20,12 +22,12 @@ console.log(hasil);
 Output:
 12
 
-*Attribute
+## Attribute
 - Ekstensi file: .js
 - Jenis materi: latihan kode
 - Tingkat materi: pemula
 
-*Example
+## Example
 1. Code snippet 1: Menampilkan teks
 console.log("Halo, JavaScript");
 
@@ -64,20 +66,21 @@ Output:
 Bandung
 Surabaya
 
-*Security and Privacy
+## Security and Privacy
 Tidak ada
 
-*Technical Summary
+## Technical Summary
 - JavaScript membedakan huruf besar dan kecil
 - Komentar satu bari diawali //
 
-*Spesifications
+## Spesifications
 Mengikuti standar ECMAScript. let dan const tersedia sejak ES2015
 
-*Compability
-- Chrome, Edge: Didukung
-- Firefox: Didukung
-- Safari: Didukung
-- Node.js: Didukung
+## Compability
+| Chrome | Didukung |
+| Edge | Didukung |
+| Firefox | Didukung |
+| Safari | Didukung |
+| Node.js | Didukung |
 
-*Reference: W3Schools. (n.d.). *JavaScript syntax code challenge*. https://www.w3schools.com/js/js_challenges_syntax.asp
+## Reference: W3Schools. (n.d.). *JavaScript syntax code challenge*. https://www.w3schools.com/js/js_challenges_syntax.asp
