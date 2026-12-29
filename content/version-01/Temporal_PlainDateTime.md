@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "Temporal PlainDateTime"
 group: "JS"
 sorts: 297
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "An overview of JavaScript Temporal.PlainDateTime, including its features, properties, methods, date and time manipulation, and browser compatibility."
 ---
 
@@ -256,4 +256,4 @@ Kompatibilitas dapat berubah seiring pembaruan browser. Oleh karena itu, pengemb
 
 ## Reference
 
-W3Schools. (n.d.). *JavaScript PlainDateTime*. https://www.w3schools.com/js/js_temporal_plaindatetime.asp
+W3Schools. (n.d.). JavaScript Temporal.PlainDateTime. Retrieved December 29, 2026, from https://www.w3schools.com/js/js_temporal_plaindatetime.asp
