@@ -4,7 +4,7 @@ title: "JavaScript Set Date Methods"
 group: "javascript"
 sorts: 65
 terms: "programming"
-owner: Aylaffaiqa
+owner: "Aylaffaiqa"
 description: "Terjemahan materi JavaScript Set Date Methods beserta lima contoh penerapan kode dan output-nya."
 ---
 
