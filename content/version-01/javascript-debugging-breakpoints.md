@@ -1,10 +1,10 @@
 ---
-date: 2026-12-28T08:00:00+07:00
+date: "2026-12-28T08:00:00+07:00"
 title: "JavaScript Debugging Breakpoints"
 group: "JavaScript"
-sorts: 31
+sorts: "31"
 terms: "Programing"
-owner: Nayla Izzati
+owner: "Nayla Izzati"
 description: "JavaScript debugging breakpoints including pausing code execution"
 ---
 
