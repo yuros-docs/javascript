@@ -1,8 +1,8 @@
----
+----
 date: 2026-12-28 10:37:00 +0700
 title: "JavaScript Temporal Reference"
 group: "JavaScript"
-sorts: 5
+sorts: 3
 terms: "query language"
 owner: "Firsya Faridah"
 description: "Temporal objects, methods, and properties for handling dates and times."
