@@ -1,11 +1,12 @@
 ---
-date: 2026-12-28T20:09:00+07:00
+date: 2026-12-28T20:10:00+07:00
 title: "Penghitung dengan Reset dan Simpan (A Counter with Reset and Save)"
 group: "JavaScript"
 sorts: 1
 terms: "programming, JavaScript, counter, DOM, onclick, localStorage, setItem, getItem, functions"
 owner: "Maulana Malik Ibrahim"
 description: "A simple project to create an interactive counter using JavaScript, DOM manipulation, onclick events, and localStorage to save and load the counter value."
+---
 
 # Penghitung dengan Reset dan Simpan (*A Counter with Reset and Save*)
 
