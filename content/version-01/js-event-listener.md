@@ -1,10 +1,10 @@
 ---
 date: 2026-12-29T19:01:00+07:00
-title: " JavaScript Project Event Listener"
+title: "JavaScript Project Event Listener"
 group: "JavaScript"
 sorts: 127
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "The use of addEventListener(), the separation of external JavaScript files, and the DOMContentLoaded event"
 ---  
 
