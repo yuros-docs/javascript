@@ -85,7 +85,7 @@ JavaScript mengurutkan array di memori lokal, tanpa komunikasi jaringan.
 - Bahasa: JavaScript
 - Kategori: Array Methods
 
-## Compability
+## Compatibility
 
 | Teknologi / Browser	    | Status Kompatibilitas | Keterangan            |
 |---------------------------|-----------------------|-----------------------|
