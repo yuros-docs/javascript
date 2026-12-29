@@ -3,8 +3,12 @@ date: 2026-12-27 11:55:00 +0700
 title: JavaScript Primitive Data Types
 group: JS Tutorial
 sorts: 1
-terms: Programming, javascript, primitive data types, string, number, boolean, bigint, undefined, null, symbol
-owner: Shofi Naqiyya Zahida
+terms: 
+- Programming
+- javascript
+- primitive data types
+owner:
+- Shofi Naqiyya Zahida
 description: About 7 data types in JS, including function and examples.
 ---
 
