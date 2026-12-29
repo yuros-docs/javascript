@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 280
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "Guide to protecting JavaScript objects using const, Object.preventExtensions(), Object.seal(), and Object.freeze()."
+description: "Panduan untuk melindungi objek JavaScript menggunakan const, Object.preventExtensions(), Object.seal(), dan Object.freeze()."
 ---
 
 ## General
