@@ -4,7 +4,7 @@ title: "JavaScript Reflect"
 group: "JavaScript"
 sorts: 6
 terms: "programming"
-owner: "[Nama Kamu]"
+owner: "Firsya Faridah"
 description: "An introduction to the Reflect object for low-level operations on JavaScript objects."
 ---
 
