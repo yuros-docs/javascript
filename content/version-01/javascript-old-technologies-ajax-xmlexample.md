@@ -1,7 +1,7 @@
 ---
-date: 2026-12-27 17:05:00 +0700
-tittle: "JavaScript Old Technologies AJAX XML File"
-Group: "JavaScript"
+date: 2026-12-27T17:05:00+07:00
+title: "JavaScript Old Technologies AJAX XML File"
+group: "JavaScript"
 sorts: 321
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
@@ -384,13 +384,13 @@ function loadDoc() {
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia. 
 
 ## Reference
