@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:17:00+)7:00
 title: "jQuery Css Styles "
 group: "JavaScript"
 sorts: 323
