@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T20:16:00+07:00
+date: 2026-12-29T13:07:00+07:00
 title: "JavaScript RegExp Patterns"
 group: "JavaScript"
 sorts: 145
