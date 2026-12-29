@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 15:00+07:00
+date: 2026-12-27T15:10:00+07:00
 title: "JS Statements"
 group: "JS Reference"
 sorts: 135
