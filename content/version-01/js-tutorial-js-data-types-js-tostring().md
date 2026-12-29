@@ -5,7 +5,9 @@ group: "JavaScript"
 sorts: 18
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "Overview of the JavaScript toString() method for converting arrays, dates, numbers, functions, and objects into strings."
+description: "Gambaran umum mengenai metode toString() dalam JavaScript untuk mengonversi array, tanggal, angka, fungsi, dan objek menjadi string.
+
+"
 ---
 
 ## General
