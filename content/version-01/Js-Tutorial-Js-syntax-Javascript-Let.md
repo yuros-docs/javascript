@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T07:57:00+07:00
 title: "JavaScript Let"
 group: "JS Syntax"
 sorts: 173
