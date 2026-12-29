@@ -1,11 +1,12 @@
-| **date**       | 2026-12-28 22:40:00 +0700                                                                                                    |
-|----------------|------------------------------------------------------------------------------------------------------------------------------|
-| **title**      | JS var/let/const                                                                                                             |
-| **group**      | JavaScript Tutorial                                                                                                          |
-| **sorts**      | 152                                                                                                                          |
-| **terms**      | programming                                                                                                                  |
-| **owner**      | Kayla Muthmainnah                                                                                                            |
-| **description**| Translation and Documentation Regarding the Differences in Scope and Usage of the Keywords var, let, dan const in JavaScript | 
+---
+date: 2026-12-28T22:40:00+07:00
+title: "JS var/let/const"
+group: "JavaScript Tutorial"
+sorts: 152
+terms: ["programming"]
+owner: ["Kayla Muthmainnah"]
+description: "Translation and Documentation Regarding the Differences in Scope and Usage of the Keywords var, let, and const in JavaScript"
+---
 
 ## General
 
@@ -25,43 +26,54 @@ Di JavaScript, terdapat tiga cara untuk mendeklarasikan variabel: **`var`**, **`
 
 ## Example
 
-### code snipet 1
+### code snippet 1
+
 Variabel `let` memiliki *block scope*:
+
 ```javascript
 {
   let x = 2;
 }
 // x TIDAK dapat digunakan di sini
+```
 
-### code snipet 2
+### code snippet 2
 
-Variabel var tidak memiliki block scope:
+Variabel `var` tidak memiliki *block scope*:
 
+```javascript
 {
   var x = 2;
 }
 // x DAPAT digunakan di sini
+```
 
-### code snipet 3
+### code snippet 3
 
-Variabel const harus diberi nilai saat dideklarasikan dan tidak dapat diubah nilainya:
+Variabel `const` harus diberi nilai saat dideklarasikan dan tidak dapat diubah nilainya:
 
+```javascript
 const PI = 3.141592653589793;
 // PI = 3.14; // Akan menghasilkan error
+```
 
-### code snipet 4
+### code snippet 4
 
-let tidak dapat dideklarasikan ulang di dalam scope yang sama:
+`let` tidak dapat dideklarasikan ulang di dalam *scope* yang sama:
 
+```javascript
 let x = "John Doe";
 // let x = 0; // Error
+```
 
-### code snipet 5
+### code snippet 5
 
-Mengubah nilai variabel let:
+Mengubah nilai variabel `let`:
 
+```javascript
 let x = 10;
 x = 20; // Valid
+```
 
 ## Security and Privacy 
 Penggunaan let dan const membantu mencegah kebocoran variabel ke global scope serta mengurangi risiko penimpaan nilai secara tidak sengaja.
@@ -71,11 +83,11 @@ Penggunaan let dan const membantu mencegah kebocoran variabel ke global scope se
 - Jika nilai perlu berubah: pakai let.
 - var: hindari di kode baru.
 
-## Spesifications
+## Specifications
 - Bahasa: JavaScript (ES6 / ECMAScript 2015+)
 - Kategori: Scope & Deklarasi Variabel
 
-## Compability
+## Compatibility
 
 | Teknologi / Browser                           | Status Kompatibilitas |	Keterangan                  |
 |-----------------------------------------------|-----------------------|-----------------------------------|
