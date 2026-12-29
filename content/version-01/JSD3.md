@@ -314,13 +314,13 @@ D3.js library JavaScript yang memanipulasi elemen dokumen untuk mendukung pembua
 - Sumber Data: Datanya acak menggunakan `Math.random()`
 
 ## Compability
-**Komponen** | **Kompatibilitas**
--------| -------
-JavaScript | Untuk menjalankan fungsi D3.js.
-HTML | Dapat digunakan pada halaman HTML.
-SVG | Mendukung pembuatan elemen visual seperti titik, garis, dan sumbu.
-Web Browser | Dapat dijalankan melalui browser yang mendukung JavaScript dan SVG.
-CDN | Dapat dimuat melalui tautan CDN tanpa harus instalasi.
+| **Komponen** | **Kompatibilitas** |
+|-------| ------- |
+| JavaScript | Untuk menjalankan fungsi D3.js. |
+| HTML | Dapat digunakan pada halaman HTML. |
+| SVG | Mendukung pembuatan elemen visual seperti titik, garis, dan sumbu. |
+| Web Browser | Dapat dijalankan melalui browser yang mendukung JavaScript dan SVG. |
+| CDN | Dapat dimuat melalui tautan CDN tanpa harus instalasi. |
 
 ## Reference
 - D3.js.(n.d.). *D3 Selection*. https://d3js.org/d3-selection
