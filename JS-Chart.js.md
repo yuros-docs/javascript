@@ -1,11 +1,13 @@
-| **date**	  | 2026-12-29 07:56:00 +0700                                                                              |
-|-----------------|--------------------------------------------------------------------------------------------------------|
-| **title**       | JS Chart.js                                                                                            |
-| **group**       | JS Advanced                                                                                            |
-| **sorts**	  | 259                                                                                                    |
-| **terms**	  | programming                                                                                            |
-| **owner**	  | Kayla Muthmainnah                                                                                      |
-| **description** | A complete translation dan documentation of the Chart.js graphical visualization library in JavaScript |
+---
+date: 2026-12-29T07:56:00+07:00
+title: "JS Chart.js"
+group: "JS Advanced"
+sorts: 259
+terms: "programming"
+owner: "Kayla Muthmainnah"
+description: "A complete translation and documentation of the Chart.js graphical visualization library in JavaScript"
+---
+
 
 ## General
 Chart.js adalah pustaka JavaScript gratis untuk membuat grafik berbasis HTML. Chart.js merupakan salah satu pustaka visualisasi paling sederhana untuk JavaScript dan dilengkapi berbagai jenis grafik bawaan:
@@ -38,17 +40,20 @@ Cara Menggunakan Chart.js
 
 ## Example
 
-### code snipet 1
+### code snippet 1
 
-Menambahkan CDN dan elemen <canvas>:
+Menambahkan CDN dan elemen `<canvas>`:
 
+```html
 <script src="[https://cdn.jsdelivr.net/npm/chart.js@4.5.1](https://cdn.jsdelivr.net/npm/chart.js@4.5.1)"></script>
 <canvas id="myChart" style="width:100%;max-width:700px"></canvas>
+```
 
-### code snipet 2
+### code snippet 2
 
 Grafik Batang (Bar Chart):
 
+```html
 const xValues = ["Italy", "France", "Spain", "USA", "Argentina"];
 const yValues = [55, 49, 44, 24, 15];
 const barColors = ["red", "green", "blue", "orange", "brown"];
@@ -64,11 +69,13 @@ new Chart("myChart", {
   },
   options: {}
 });
+```
 
-### code snipet 3
+### code snippet 3
 
 Grafik Lingkaran (Pie Chart) dengan judul:
 
+```html
 new Chart("myChart", {
   type: "pie",
   data: {
@@ -87,11 +94,13 @@ new Chart("myChart", {
     }
   }
 });
+```
 
-### code snipet 4
+### code snippet 4
 
 Grafik Sebar (Scatter Plot):
 
+```html
 const xyValues = [
   {x:50, y:7}, {x:60, y:8}, {x:70, y:8},
   {x:80, y:9}, {x:90, y:9}, {x:100, y:9},
@@ -110,11 +119,13 @@ new Chart("myChart", {
   },
   options: {}
 });
+```
 
-### code snipet 5
+### code snippet 5
 
 Grafik Garis Ganda (Multiple Lines):
 
+```html
 const xValues = [100,200,300,400,500,600,700,800,900,1000];
 
 new Chart("myChart", {
@@ -139,6 +150,7 @@ new Chart("myChart", {
     plugins: { legend: { display: false } }
   }
 });
+```
 
 ## Security and Privacy
 Saat memuat Chart.js melalui CDN pihak ketiga (cdn.jsdelivr.net), pastikan sumber CDN tepercaya. Untuk proyek produksi yang sensitif, pertimbangkan mengunduh dan menghosting file pustaka secara lokal.
@@ -147,12 +159,12 @@ Saat memuat Chart.js melalui CDN pihak ketiga (cdn.jsdelivr.net), pastikan sumbe
 - Canvas Rendering: Anda membuat grafik dengan new Chart(...), lalu Chart.js menggambarnya di elemen <canvas> HTML5.
 - Kustomisasi: Atur warna batang di data.datasets, arah batang lewat options.indexAxis ('y' untuk horizontal), serta legenda dan judul di options.plugins.
 
-## Spesifications
+## Specifications
 - Pustaka: Chart.js v4.5.1
 - Elemen HTML: <canvas>
 - Lisensi: MIT (open source)
 
-## Compability
+## Compatibility
 
 | Teknologi / Browser |	Status Kompatibilitas |	Keterangan               |
 |---------------------|-----------------------|--------------------------|
