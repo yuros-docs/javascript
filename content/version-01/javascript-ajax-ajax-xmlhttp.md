@@ -1,14 +1,14 @@
 ---
-date: 2026-12-29 06:29:00 +0700
+date: 2026-12-29T06:29:00+0700
 title: "JS AJAX XMLHttp"
 group: "JavaScript"
 sorts: 322
-terms: "programing"
+terms: "programming"
 owner: Ayu Kamila
 description: "Understand the use of the XMLHttpRequest object in JavaScript to exchange data with the server without reloading the entire web page."
 ---
 
-### General
+## General
 XMLHttpRequest merupakan objek JavaScript yang menjadi salah satu komponen utama dalam teknologi AJAX (Asynchronous JavaScript and XML). Objek ini digunakan untuk melakukan pertukaran data antara halaman web dan server di belakang layar (behind the scenes). Dengan demikian, halaman web dapat memperbarui bagian tertentu tanpa harus memuat ulang seluruh halaman.
 Proses penggunaan XMLHttpRequest terdiri dari beberapa tahapan, yaitu membuat objek, menentukan fungsi callback, membuka permintaan ke server, dan mengirimkan permintaan tersebut. Setelah server memberikan respons, JavaScript dapat menggunakan data yang diterima untuk memperbarui tampilan halaman.
 
@@ -21,7 +21,7 @@ Keunggulan penggunaannya adalah halaman web dapat mengambil data dari server tan
 Langkah pertama adalah membuat objek XMLHttpRequest menggunakan constructor new XMLHttpRequest(). Objek yang dibuat kemudian disimpan ke dalam variabel agar dapat digunakan untuk mengatur dan mengirim permintaan ke server.
 
 Contoh:
-```
+```javascript
 const xhttp = new XMLHttpRequest();
 ```
 
@@ -33,7 +33,7 @@ Callback function merupakan fungsi yang diberikan sebagai parameter kepada fungs
 Callback dapat ditentukan melalui properti onload. Fungsi yang ditempatkan pada properti tersebut akan dijalankan setelah permintaan berhasil menerima respons.
 
 Contoh:
-```
+```javascript
 xhttp.onload = function() {
   // Kode dijalankan ketika respons diterima
 };
@@ -46,7 +46,7 @@ Setelah objek dibuat dan callback ditentukan, langkah berikutnya adalah membuka 
 - open() digunakan untuk menentukan jenis permintaan dan alamat file atau sumber yang ingin diakses.
 - send() digunakan untuk mengirimkan permintaan tersebut ke server.
 Contoh:
-```
+```javascript
 const xhttp = new XMLHttpRequest();
 
 xhttp.onload = function() {
@@ -109,7 +109,7 @@ Properti onload digunakan untuk menentukan fungsi callback yang akan dijalankan 
 Data respons dapat diakses menggunakan this.responseText. Nilai tersebut kemudian dapat dimasukkan ke dalam elemen HTML, misalnya menggunakan innerHTML.
 
 Contoh:
-```
+```javascript
 xhttp.onload = function() {
   document.getElementById("demo").innerHTML =
     this.responseText;
@@ -127,7 +127,7 @@ Jika sebuah website memiliki beberapa tugas AJAX, setiap tugas dapat menggunakan
 Fungsi tersebut menerima URL dan callback sebagai parameter. Dengan cara ini, satu fungsi dapat digunakan untuk mengakses beberapa sumber data dengan tindakan lanjutan yang berbeda.
 
 Contoh:
-```
+```javascript
 loadDoc("url-1", myFunction1);
 loadDoc("url-2", myFunction2);
 
@@ -151,7 +151,7 @@ Properti onreadystatechange digunakan untuk menjalankan callback setiap kali nil
 Untuk memastikan respons sudah siap, program dapat memeriksa dua kondisi, yaitu readyState bernilai 4 dan status bernilai 200. Jika kedua kondisi terpenuhi, data respons dapat digunakan.
 
 Contoh:
-```
+```javascript
 function loadDoc() {
   const xhttp = new XMLHttpRequest();
 
@@ -189,19 +189,19 @@ Properti onreadystatechange dapat dipanggil sebanyak empat kali selama perubahan
 
 ## Example
 ###  code snipet 1: Membuat Objek XMLHttpRequest
-```
+```javascript
 const xhttp = new XMLHttpRequest();
 
 console.log(typeof xhttp);
 ```
 **Output:**
-```
+```javascript
 object
 ```
 **Penjelasan:** Constructor XMLHttpRequest() digunakan untuk membuat objek baru. Objek tersebut disimpan dalam variabel xhttp dan dapat digunakan untuk mengirim permintaan ke server.
 
 ###  code snipet 2: Mengirim Permintaan GET
-```
+```javascript
 const xhttp = new XMLHttpRequest();
 
 xhttp.onload = function() {
@@ -217,7 +217,7 @@ Isi teks dari file ajax_info.txt yang dikirimkan oleh server.
 **Penjelasan:** Program membuat objek XMLHttpRequest, menentukan callback melalui onload, kemudian mengirim permintaan GET. Setelah respons diterima, isi file ditampilkan menggunakan responseText.
 
 ###  code snipet 3: Menampilkan Respons Menggunakan onload
-```
+```javascript
 const xhttp = new XMLHttpRequest();
 
 xhttp.onload = function() {
@@ -231,10 +231,10 @@ xhttp.send();
 **Output:**
 Isi file ajax_info.txt ditampilkan pada elemen HTML dengan ID demo.
 
-**Penjelasan:** Penjelasan: Properti onload menjalankan callback ketika respons diterima. Data yang diperoleh kemudian dimasukkan ke dalam halaman menggunakan innerHTML.
+**Penjelasan:** Properti onload menjalankan callback ketika respons diterima. Data yang diperoleh kemudian dimasukkan ke dalam halaman menggunakan innerHTML.
 
 ###  code snipet 4: Menggunakan Multiple Callback Functions
-```
+```javascript
 function loadDoc(url, callback) {
   const xhttp = new XMLHttpRequest();
 
@@ -258,7 +258,7 @@ Isi teks dari file ajax_info.txt ditampilkan pada console.
 **Penjelasan:** Fungsi loadDoc() menerima URL dan callback sebagai parameter. Setelah respons diterima, callback showResult() dijalankan untuk menampilkan data.
 
 ###  code snipet 5: Memeriksa readyState dan status
-```
+```javascript
 const xhttp = new XMLHttpRequest();
 
 xhttp.onreadystatechange = function() {
@@ -281,7 +281,7 @@ Penggunaan XMLHttpRequest memiliki pembatasan akses antar-domain untuk menjaga k
 ## Technical Summary
 XMLHttpRequest merupakan objek JavaScript yang digunakan untuk bertukar data dengan server tanpa memuat ulang seluruh halaman. Penggunaannya meliputi pembuatan objek, penentuan callback, membuka permintaan melalui open(), dan mengirim permintaan menggunakan send(). Respons dapat ditangani melalui onload atau onreadystatechange, sedangkan data dan statusnya dapat diperiksa menggunakan properti seperti responseText, readyState, dan status.
 
-## Spesifications
+## Specifications
 - Bahasa pemrograman: JavaScript.
 - Kategori: JavaScript AJAX.
 - Nama objek: XMLHttpRequest.
@@ -292,7 +292,7 @@ XMLHttpRequest merupakan objek JavaScript yang digunakan untuk bertukar data den
 - Data respons: responseText dan responseXML.
 - Status permintaan: readyState, status, dan statusText.
 
-## Compability
+## Compatibility
 | Browser | Dukungan |
 |---|---|
 | Google Chrome | Didukung |
