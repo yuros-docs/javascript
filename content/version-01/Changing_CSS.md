@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "Changing CSS"
 group: "JS"
 sorts: 52
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "An explanation of how JavaScript uses the HTML DOM to modify CSS styles, respond to user events, and dynamically change the appearance of HTML elements."
 ---
 
@@ -282,7 +282,7 @@ Kompatibilitas tersebut menunjukkan bahwa JavaScript dapat digunakan untuk mengu
 
 ## Reference
 
-Ecma International. (2001). *ECMAScript language specification*. https://www.ecma-international.org/publications-and-standards/standards/ecma-262/
+Ecma International. (2026). *ECMAScript language specification*. https://www.ecma-international.org/publications-and-standards/standards/ecma-262/
 
 W3Schools. (n.d.). *HTML DOM - Changing CSS*. https://www.w3schools.com/js/js_htmldom_css.asp
 
