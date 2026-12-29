@@ -91,9 +91,15 @@ for (const kunci in profil) {
 - Bahasa: JavaScript / ECMAScript (catatan referensi: *Revised July 2025*).
 - Cakupan: Deklarasi, kontrol alur, iterasi, modul, error handling, dan *resource management*.
 
-## Compability
-- Konstruksi inti (`var`, `if`, `for`, `switch`, `try...catch`) didukung luas lintas *browser* dan Node.js.
-- Fitur yang lebih baru (seperti `using`, `await using`, dan `import attributes`) bergantung pada dukungan versi JavaScript yang digunakan.
+## Compatibility
+
+| Browser | Support | Notes |
+| :--- | :---: | :--- |
+| Chrome | Supported | Mengacu pada standar ECMAScript / JS Statements di browser modern. |
+| Edge | Supported | Didukung penuh pada Chromium/modern Edge. |
+| Firefox | Supported | Didukung penuh pada versi modern. |
+| Safari | Supported | Didukung penuh pada versi modern. |
+| Opera | Supported | Didukung penuh pada versi modern. |
 
 ## Reference
 - W3Schools. (n.d.). JavaScript statements reference. W3Schools. [https://www.w3schools.com/jsref/jsref_statements.asp]
