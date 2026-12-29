@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 168
 terms: "programming"
 owner: Divania choirunnisa
-description: "explains techniques for improving JavaScript performance, including optimizing loops, reducing DOM access and size, avoiding unnecessary variables, delaying script loading, and avoiding the use of the with keyword."
+description: "menjelaskan teknik untuk meningkatkan performa javascript. mencakup mengoptimalkan perulangan, mengurangi akses dan ukuran DOM, menghindari penggunaan variabel yang tidak perlu, menunda pemuatan javascript, dan menghindari penggunaan `with`"
 ---
 
 ## General
