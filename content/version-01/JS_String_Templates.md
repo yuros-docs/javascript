@@ -4,7 +4,7 @@ title: "JS String Templates"
 group: "JS"
 sorts: 163
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "An introduction to JavaScript String Templates, including backticks syntax, string interpolation, multiline strings, expression substitution, and HTML templates."
 ---
 
