@@ -2,9 +2,9 @@
 date: 2026-12-29T18:59:00+07:00
 title: "JavaScript Async Reference"
 group: "JavaScript"
-sorts: 
+sorts: 232
 terms: "programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "Constructors, status, instance methods, static methods, method comparisons, and browser support for Promises"
 ---
 
