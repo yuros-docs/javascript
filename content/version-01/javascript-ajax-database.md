@@ -11,7 +11,7 @@ description: About using AJAX to take information from database without refresh 
 AJAX dapat digunakan untuk menghubungkan halaman web dengan database. Dengan AJAX, halaman web bisa mengambil informasi dari server tanpa harus dimuat ulang.
 
 Contohnya, ketika pengguna memilih nama pelanggan dari daftar, informasi pelanggan akan ditampilkan secara otomatis.
-## Attributes
+## Attribute
 ### 1. AJAX Database Example
 AJAX digunakan untuk mengambil data pelanggan dari database dan menampilkannya pada halaman web.
 ### 2. Fungsi showCustomer()
