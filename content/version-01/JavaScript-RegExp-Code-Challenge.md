@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28 23:52:00 +0700
 tittle: "JavaScript RegExp Code Challenge"
 Group: "JavaScript"
 sorts: 136
