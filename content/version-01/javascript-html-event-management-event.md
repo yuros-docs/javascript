@@ -1,7 +1,7 @@
 ---
-date: 2026-12-27 16:22:00 +0700
-tittle: "JavaScript HTML Event Management Event"
-Group: "JavaScript"
+date: 2026-12-27T16:22:00+07:00
+title: "JavaScript HTML Event Management Event"
+group: "JavaScript"
 sorts: 68
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
@@ -156,13 +156,13 @@ Muncul **Data berhasil disimpan** ketika tombol di klik.
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
 ## Spesifications
 Bagian Specification tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
