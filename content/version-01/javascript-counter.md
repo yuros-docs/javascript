@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:22:00+07:00
+date: 2026-12-29T06:40:00+07:00
 title: "Penghitung dengan Reset dan Simpan (A Counter with Reset and Save)"
 group: "JavaScript"
 sorts: 1
@@ -277,7 +277,7 @@ document.addEventListener("DOMContentLoaded", function() {
 
 ---
 
-## Attributes
+## Attribute
 
 Proyek penghitung menggunakan beberapa metode, properti, dan event JavaScript untuk mengelola nilai serta memperbarui tampilan halaman.
 
@@ -488,7 +488,7 @@ Beberapa hal yang perlu diperhatikan:
 
 ---
 
-## Specifications
+## Spesifications
 
 Proyek ini menggunakan standar HTML dan JavaScript serta Web Storage API untuk menyimpan data pada browser.
 
@@ -501,7 +501,7 @@ Spesifikasi yang berkaitan:
 
 ---
 
-## Compatibility
+## Compability
 
 Fitur dasar proyek penghitung didukung oleh browser modern yang menyediakan JavaScript, DOM, dan Web Storage API.
 
