@@ -127,7 +127,7 @@ document.getElementById("result").innerHTML = Bias.introduce(myBias);
 Tidak memiliki dampak keamanan dan privasi secara langsung. Tetapi, penting untuk memperhatikan data yang akan ditampilkan di web.
 
 ## Technical Summary
--
+Tidak ada pembahasan di dalam halaman ini.
 
 ## Spesifications
 Tidak ada spefikasi khusus yang harus dibahas.
@@ -135,11 +135,11 @@ Tidak ada spefikasi khusus yang harus dibahas.
 
 ## Compability
 
-Teknologi | Keterangan
--------|--------|
-HTML | Digunakan untuk menampilkan hasil metode static di halaman web.
-DOM | Untuk menampilkan hasil metode static ke elemen HTML dengan getElementById().
-Web Browser | Wadah untuk menampilkan halaman web.
+| Teknologi | Keterangan |
+| -------|--------|
+| HTML | Digunakan untuk menampilkan hasil metode static di halaman web. |
+| DOM | Untuk menampilkan hasil metode static ke elemen HTML dengan getElementById(). |
+| Web Browser | Wadah untuk menampilkan halaman web. |
 
 ## Reference
 - W3Schools. (n.d.) *JavaScript class static*. https://www.w3schools.com/js/js_class_static.asp.
