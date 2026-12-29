@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 17:19:00 +0700
+date: 2026-12-27T17:19:00+07:00
 title: JavaScript Temporal PlainTime
 group: JS Advanced
 sorts: 3
