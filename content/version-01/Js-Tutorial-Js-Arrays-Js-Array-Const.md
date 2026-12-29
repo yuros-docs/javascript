@@ -2,8 +2,8 @@
 date: 2026-12-28T18:07:00+07:00
 title: "JavaScript Array const"
 group: "JS Arrays"
-sorts: 2
-terms: "programing"
+sorts: 8
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "Understanding how the const keyword works with JavaScript arrays, including constant references versus mutable elements."
 ---
@@ -21,7 +21,7 @@ Artinya, kita tidak bisa mengganti variabel tersebut dengan array baru (`cars = 
 
 ## Example
 
-### code snipet 1
+### Code Snippet 1
 Mengubah elemen di dalam array `const`.
 ```javascript
 const mobil = ["Toyota", "Honda", "Suzuki"];
@@ -29,7 +29,7 @@ mobil[0] = "Daihatsu";
 console.log(mobil);
 ```
 
-### code snipet 2
+### Code Snippet 2
 Menambahkan elemen baru menggunakan `.push()`.
 ```javascript
 const buah = ["Apel", "Jeruk"];
@@ -37,7 +37,7 @@ buah.push("Mangga");
 console.log(buah);
 ```
 
-### code snipet 3
+### Code Snippet 3
 Contoh error jika mencoba menetapkan ulang array baru.
 ```javascript
 const warna = ["Merah", "Biru"];
@@ -46,7 +46,7 @@ const warna = ["Merah", "Biru"];
 console.log(warna);
 ```
 
-### code snipet 4
+### Code Snippet 4
 Perbedaan referensi pada `const` di dalam block scope berbeda.
 ```javascript
 const angka = [1, 2, 3];
@@ -57,7 +57,7 @@ const angka = [1, 2, 3];
 console.log("Luar:", angka);
 ```
 
-### code snipet 5
+### Code Snippet 5
 Jika benar-benar ingin membekukan isi array, gunakan `Object.freeze()`.
 ```javascript
 const beku = Object.freeze(["A", "B", "C"]);
@@ -71,13 +71,13 @@ Menggunakan `const` sebagai pilihan utama untuk array mencegah bug akibat variab
 ## Technical Summary
 Saat JavaScript membuat array dengan `const`, variabel hanya menyimpan alamat memori (pointer) menuju objek array di heap. Oleh sebab itu, operasi mutasi seperti `push()`, `pop()`, atau `splice()` tetap berhasil karena alamat memori utamanya tidak berubah.
 
-## Spesifications
+## Specifications
 - **Standar**: ECMAScript 2015 (ES6)
 - **Lingkup**: Block scope (`{ ... }`)
 - **Mutabilitas elemen**: Mutable secara bawaan
 - **Re-assignment variabel**: Dilarang (`TypeError`)
 
-## Compability
+## Compatibility
 
 | Browser / Runtime | Status Dukungan | Versi Minimal |
 | --- | --- | --- |
