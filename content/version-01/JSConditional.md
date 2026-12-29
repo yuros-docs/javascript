@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 2026-12-29
 title: "JavaScript Conditionals"
 group: "JavaScript"
-sorts: 1
-terms: "programing"
+sorts: 123
+terms: "progaming"
 owner: Mutiara Rengganis
 description: "Penjelasan percabangan pada JavaScript Conditionals beserta contoh kode dan outputnya"
 ---
