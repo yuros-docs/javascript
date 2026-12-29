@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T21:36:13+07:00
 title: "JavaScript HTML Events Example"
 group: "JavaScript"
 sorts: 63
