@@ -23,14 +23,54 @@ Dalam JavaScript, **HTML Events** adalah kejadian yang terjadi pada elemen HTMLâ
 ## Example
 
 ### code snipet 1
+```html
+<div id="status-ui">Menyiapkan antarmuka...</div>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById("status-ui").textContent = "DOM siap digunakan";
+  });
+</script>
+```
 
 ### code snipet 2
+```html
+<script>
+  window.addEventListener("load", () => {
+    console.log("Semua aset halaman telah selesai dimuat");
+  });
+</script>
+```
 
 ### code snipet 3
+```html
+<img id="banner" src="/assets/banner.webp" alt="Banner">
+<script>
+  const banner = document.getElementById("banner");
+  banner.addEventListener("load", () => {
+    console.log(`Lebar banner: ${banner.naturalWidth}px`);
+  });
+</script>
+```
 
 ### code snipet 4
+```html
+<link id="tema-css" rel="stylesheet" href="/css/tema.css">
+<script>
+  document.getElementById("tema-css").addEventListener("load", () => {
+    document.body.dataset.themeReady = "true";
+  });
+</script>
+```
 
 ### code snipet 5
+```html
+<video id="preview" src="/media/intro.mp4" controls></video>
+<script>
+  document.getElementById("preview").addEventListener("load", () => {
+    console.log("Metadata/media video siap diproses");
+  });
+</script>
+```
 
 ## Security and Privacy
 - Memisahkan penanganan event dari markup membantu menjaga keterbacaan dan kontrol skrip.
@@ -44,8 +84,15 @@ Dalam JavaScript, **HTML Events** adalah kejadian yang terjadi pada elemen HTMLâ
 - Cakupan: HTML Events (Intro to Events) dan Load Events.
 - Event utama: `DOMContentLoaded` dan `load`.
 
-## Compability
-- Mengacu pada mekanisme DOM & Event standar pada browser modern yang tercantum di materi W3Schools.
+## Compatibility
+
+| Browser | `DOMContentLoaded` | `load` (`window` & media) | Notes |
+| :--- | :---: | :---: | :--- |
+| Chrome | Supported | Supported | Mengacu pada mekanisme DOM & Event standar pada browser modern (W3Schools). |
+| Edge | Supported | Supported | Didukung penuh pada Chromium/modern Edge. |
+| Firefox | Supported | Supported | Didukung penuh pada versi modern. |
+| Safari | Supported | Supported | Didukung penuh pada versi modern. |
+| Opera | Supported | Supported | Didukung penuh pada versi modern. |
 
 ## Reference
 - W3Schools. (n.d.). JavaScript load events. W3Schools. [https://www.w3schools.com/js/js_load_events.asp]
