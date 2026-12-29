@@ -40,8 +40,19 @@ Contohnya
 * Twitter API = Memungkinkan Pengembang menampilkan unggahan atau Tweet pada situs web. 
 * Facebook API = Memungkinkan pengembang menampilkan informasi dari Facebook pada situs web.
 
+## Attribute
+| API / Objek | Fungsi |
+|---|---|
+| `navigator.geolocation` | Mengakses fitur lokasi pengguna melalui browser. |
+| `navigator.clipboard` | Mengakses fasilitas clipboard untuk menyalin dan membaca teks. |
+| `localStorage` | Menyimpan data pada browser agar tetap tersedia setelah halaman dimuat ulang. |
+| `sessionStorage` | Menyimpan data selama sesi halaman berlangsung. |
+| `fetch()` | Mengirim permintaan HTTP dan mengambil sumber daya dari server. |
+| `document` | Mengakses dan mengelola elemen dalam dokumen HTML. |
+| `window.history` | Mengakses dan mengelola riwayat navigasi browser. |
+
 ## Example
-### Contoh 1
+### Code Snippet 1
 <input type="text" id="nama" placeholder="Masukkan nama">
 <button onclick="simpanNama()">Simpan</button>
 <button onclick="tampilkanNama()">Tampilkan</button>
@@ -59,7 +70,7 @@ function tampilkanNama() {
 }
 </script>
 
-### Contoh 2
+### Code Snippet 2
 <p id="teks">Selamar Datang</p>
 <button onclick="salinTeks()">Salin Teks</button>
 <script>
@@ -75,7 +86,7 @@ function salinTeks() {
 }
 </script>
 
-### Contoh 3
+### Code Snippet 3
 <button onclick="ambilData()">Ambil Data</button>
 <p id="hasil"></p>
 <script>
@@ -95,7 +106,7 @@ function ambilData() {
 }
 </script>
 
-### Contoh 4
+### Code Snippet 4
 <button onclick="simpanData()">Simpan Nama</button>
 <button onclick="tampilkanData()">Tampilkan Nama</button>
 <p id="hasil"></p>
@@ -111,7 +122,7 @@ function tampilkanData() {
 }
 </script>
 
-### Contoh 5
+### Code Snippet 5
 <button onclick="kembali()">Kembali ke Halaman Sebelumnya</button>
 
 <script>
@@ -135,6 +146,37 @@ API Fetch merupakan standar modern yang digunakan untuk mengirim permintaan ke s
 Web Storage API menyediakan fasilitas untuk menyimpan data dalam bentuk pasangan key/value melalui `localStorage` dan `sessionStorage`. Penyimpanan ini lebih praktis dibandingkan penggunaan cookies serta memungkinkan data tetap tersimpan setelah halaman dimuat ulang atau selama sesi tertentu.
 ### History API 
 History API memungkinkan pengembangan mengelola riwayat navigasi pada browser. API ini dapat digunakan oleh aplikasi Single Page Application (SPA) untuk mengubah URL dan memberikan pengalaman berpindah halaman tanpa harus memuat ulang seluruh halaman web.
+
+## Specifications
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | JavaScript |
+| Konsep Utama | Web APIs |
+| Jenis Web API | Browser API dan Server API |
+| API Eksternal | Third-Party API |
+| API Dokumen | DOM API |
+| API Jaringan | Fetch API |
+| API Penyimpanan | Web Storage API |
+| API Navigasi | History API |
+| API Lokasi | Geolocation API |
+| API Clipboard | Clipboard API |
+| Metode Penyimpanan | `localStorage.setItem()`, `localStorage.getItem()` |
+| Metode Permintaan Data | `fetch()` |
+| Metode Navigasi | `window.history.back()` |
+| Format Penyimpanan | Key/Value |
+| Penggunaan Utama | Mengakses fitur browser, mengelola dokumen, menyimpan data, dan berkomunikasi dengan server |
+
+## Compatibility
+| API / Fitur | Kompatibilitas |
+|---|---|
+| Browser API | Bergantung pada fitur dan dukungan masing-masing browser. |
+| Geolocation API | Didukung browser modern yang menyediakan fitur geolocation dan memerlukan izin pengguna. |
+| DOM API | Didukung oleh browser modern untuk mengakses dan mengelola dokumen HTML dan XML. |
+| Fetch API | Didukung oleh browser modern untuk melakukan permintaan jaringan. |
+| Web Storage API | Didukung browser modern melalui `localStorage` dan `sessionStorage`. |
+| Clipboard API | Didukung browser modern tertentu dan umumnya memerlukan secure context serta izin yang sesuai. |
+| History API | Didukung browser modern untuk mengelola riwayat navigasi. |
+| Third-Party API | Bergantung pada layanan penyedia API, ketentuan akses, dan dukungan integrasinya. |
 
 ## Referensi
 * W3Schools. (n.d.). JavaScript Web API - Intro. https://www.w3schools.com/js/js_api_intro.asp
