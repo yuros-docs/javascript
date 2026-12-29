@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T21:33:34+07:00
 title: "Migrasi dari Date ke Temporal di JavaScript"
 group: "JavaScript"
 sorts: 293
