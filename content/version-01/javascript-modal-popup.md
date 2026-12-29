@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T20:05:00+07:00
+date: 2026-12-29T20:22:00+07:00
 title: "Proyek - Modal Popup"
 group: "JavaScript"
 sorts: 1
