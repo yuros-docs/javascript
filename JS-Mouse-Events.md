@@ -3,8 +3,8 @@ date: 2026-12-29T05:40:00+07:00
 title: "JS Mouse Events"
 group: "JavaScript Tutorial"
 sorts: 69
-terms: ["programming"]
-owner: ["Kayla Muthmainnah"]
+terms: "programming"
+owner: "Kayla Muthmainnah"
 description: "Translation and Documentation regarding Mouse Events in JavaScript"
 ---
 
