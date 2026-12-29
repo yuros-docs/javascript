@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T09:00:00+07:00
+date: 2026-12-27T10:00:00
 title: "JavaScript Number Properties"
 group: "javascript"
 sorts: 108
