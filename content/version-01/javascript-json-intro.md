@@ -1,7 +1,7 @@
 ---
 date: 2026-12-27 00:04:00 +0700
-tittle: "JavaScript JSON Intro"
-Group: "JavaScript"
+title: "JavaScript JSON Intro"
+group: "JavaScript"
 sorts: 201
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
@@ -12,17 +12,17 @@ description: "Memberikan penjelasan mengenai JSON dalam JavaScript"
 ### A. Apa itu JSON
 Singkatan dari *JavaScript Object Notation* yang merupakan format teks yang digunakan untuk menyimpan dan bertukar data. JSON mirip dengan objek JavaScript, dengan perbedaan bahwa JSON dapat digunakan oleh berbagai bahasa pemrograman lain. 
 
-JSON digunakan untuk mengirim, menerima, dan emnyimpan data. Dalam JavaScript ada 2 metode untuk mengolh JSON:
+JSON digunakan untuk mengirim, menerima, dan menyimpan data. Dalam JavaScript ada 2 metode untuk mengolah JSON:
 1. `JSON.parse()` untuk mengubah teks JSON menjadi nilai JavaScript.
 2. `JSON.stringify()` untuk mengubah nilai JavaScript menjadi JSON.
 
 ### B. Contoh JSON
 Dapat digunakan untuk menggambarkan objek yang memiliki beberapa properti. 
-```
+```javascript
 {
-  "name": "John",
-  "age": 30,
-  "city": "New York"
+  "name": "Jay",
+  "age": 24,
+  "city": "Seattle"
 }
 ```
 Menggambarkan objek seseorang yang memiliki 3 properti yang ditulis dalam bentuk berpasangan:
@@ -43,7 +43,7 @@ Komputer dan aplikasi perlu saling bertukar informasi, oleh karena itu diperluka
 ### D. JSON dan JavaScript
 Cara penulisan JSON mirip dengan sintaks objek JavaScript, sehingga keduanya sering dikira sama. Padahal, JSON dan objek JavaScript adalah dua hal yang berbeda.
 **Contoh JavaScript**
-```
+```javascript
 const person = {
   name: "Jay",
   age: 24,
@@ -51,7 +51,7 @@ const person = {
 };
 ```
 **Contoh JSON**
-```
+```javascript
 {
   "name": "Jay",
   "age": 24,
@@ -64,21 +64,21 @@ Perbedaan paling mencolok terdapat pada penulisan properti. JSON diapit tanda ku
 
 ### E. Mengubah JSON menjadi JavaScript
 Sebelum JavaScript dapat mengolah JSON, data harus diubah menjadi nilai JavaScript dahulu menggunakan `JSON.parse()`.
-```
+```javascript
 // Teks JSON
 const text = '{"name":"Jay", "age":24, "city":"Seattle"}';
 // Mengubah teks JSON menjadi objek JavaScript
 const person = JSON.parse(text);
 // Diakses dengan
 console.log(person.name);
-console.log(person.age.); 
+console.log(person.age); 
 console.log(person.city);
 ```
 JSON.parse() tidak selalu menghasilkan objek karena hasil bergantung pada jenis nilai dalam JSON. 
 
 ### F. Mengubah JavaScript ke JSON 
 Menggunakan metode `JSON.stringify()` untuk mengubah teks. 
-```
+```javascript
 const person = {
   name: "Jay",
   age: 24,
@@ -87,12 +87,12 @@ const person = {
 const text = JSON.stringify(person);
 console.log(text);
 //Disimpan pada variabel `text`
-("name":"Jay","age":"24","city":"Seattle")
+({"name":"Jay","age":24,"city":"Seattle"})
 ```
 
 ### G. JSON Round Trip 
 Proses perubahan data dari teks JSON ke JavaScript, lalu dikembalikan lagi ke JSON.
-```
+```javascript
 JSON text -> JSON.parse() -> JavaScript value -> JSON.stringify() -> JSON text.
 ```
 
@@ -104,7 +104,7 @@ Diperlukan format tertentu agar dapat dibaca dan digunakan kembali. JSON memperm
 
 ### I. File JSON
 Data JSON dapat disimpan dalam bentuk file yang menggunakan ekstensi `.json`. MIME type untuk JSON adalah `application/json`.
-```
+```javascript
 {
   "id": 206,
   "name": "Jay Park",
@@ -134,7 +134,7 @@ Walau terinspirasi sintaks objek JavaScript, JSON tidak hanya bisa digunakan Jav
 
 ## Example
 ### Contoh 1. Data Anggota dengan JSON.parse()
-```
+```javascript
 const text = '{"nama":"Jelita", "umur":20, "prodi":"Psikologi"}';
 const anggota = JSON.parse(text);
 console.log(anggota.nama);
@@ -146,11 +146,11 @@ console.log(anggota.prodi);
 **Psikologi**
 
 ### Contoh 2. Data Buku menjadi JSON
-```
+```javascript
 const buku = {
   judul: "Kembali ke Batavia",
   penulis: "Gigrey",
-  tahun: 2025.
+  tahun: 2025
 };
 const dataJSON = JSON.stringify(buku);
 console.log(dataJSON);
@@ -158,7 +158,7 @@ console.log(dataJSON);
 **{"judul":"Kembali ke Batavia","penulis":"Gigrey","tahun":2025}**
 
 ### Contoh 3. Informasi Peminjaman Buku
-```
+```javascript
 const text = '{"nama":"Baila", "judul":"The Little Prince", "status":"Dipinjam"}';
 const peminjaman = JSON.parse(text);
 console.log("Nama Peminjam: " + peminjaman.nama);
@@ -169,8 +169,8 @@ console.log("Status: " + peminjaman.status);
 **Judul buku: The Little Prince**
 **Status: Dipinjam**
 
-## Contoh 4. Data Mahasiswa menjadi JSON
-```
+### Contoh 4. Data Mahasiswa menjadi JSON
+```javascript
 const mahasiswa = {
   nama: "Maiko",
   kelas: "A",
@@ -182,7 +182,7 @@ console.log(data);
 **{"nama":"Maiko","kelas":"A","semester":2}**
 
 ### Contoh 5. JSON Round Trip pada Data Koleksi Buku
-```
+```javascript
 const text = '{"judul":"Pesta Halloween", "penulis":"Agatha Christie"}';
 const buku = JSON.parse(text);
 const dataJSON = JSON.stringify(buku);
@@ -195,10 +195,10 @@ console.log(dataJSON);
 ## Security and Privacy 
 Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 
-## Techncal Summary
+## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
-## Spesifications
+## Specifications
 | Spesifikasi | Keterangan | 
 | ----------- | ---------- |
 | Format file	| JSON |
