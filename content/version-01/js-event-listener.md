@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:01:00+07:00
 title: " JavaScript Project Event Listener"
 group: "JavaScript"
 sorts: 127
