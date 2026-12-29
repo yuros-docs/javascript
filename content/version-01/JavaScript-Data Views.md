@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 22:30+07:00
+date: 2026-12-27T22:30:00+07:00
 title: "DataViews"
 group: "JS Typed Arrays"
 sorts: 309
@@ -85,4 +85,4 @@ console.log(dv.getInt32(0, false).toString(16), dv.getInt32(0, true).toString(16
 - Berguna untuk *parsing* berkas biner, WebSocket/WebRTC biner, WebAssembly, serta struktur ala C/C++.
 
 ## Reference
-- W3Schools. (n.d.). JavaScript DataView. W3Schools. (https://www.w3schools.com/js/js_dataview.asp)
+- W3Schools. (n.d.). JavaScript DataView. W3Schools. [(https://www.w3schools.com/js/js_dataview.asp)]
