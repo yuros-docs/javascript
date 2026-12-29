@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 17:26:00 +0700
+date: 2026-12-27T17:26:00+07:00
 title: JavaScript AJAX Database
 group: JS AJAX
 sorts: 4
@@ -70,7 +70,23 @@ xhttp.open("GET", "getcustomer.php?q="+str);
 ```
 xhttp.send();
 ```
+## Security and Privacy
+Penggunaan AJAX yang terhubung dengan database perlu memperhatikan keamanan data.
 ## Technical Summary
 AJAX Database digunakan untuk mengambil informasi dari database melalui server tanpa memuat ulang halaman web. Prosesnya menggunakan XMLHttpRequest untuk mengirim permintaan, onload untuk menerima respons, serta innerHTML untuk menampilkan hasilnya. Pada contoh W3Schools, server menggunakan PHP untuk mengambil data pelanggan dari database.
+## Spesifications
+- JavaScript untuk menjalankan fungsi AJAX.
+- XMLHttpRequest untuk mengirim dan menerima permintaan HTTP.
+- PHP untuk memproses permintaan pada server.
+- Database untuk menyimpan dan menyediakan data pelanggan.
+- HTML untuk menampilkan hasil data pada halaman web.
+## Compability
+| Teknologi | Kegunaan |
+|---|---|
+| HTML | Menampilkan elemen halaman web. |
+| JavaScript | Menjalankan fungsi AJAX. |
+| XMLHttpRequest | Mengirim dan menerima permintaan HTTP. |
+| PHP | Memproses permintaan pada server. |
+| Database | Menyimpan dan menyediakan data pelanggan. |
 ## Reference
 W3Schools. (n.d.). _JavaScript AJAX database_. [W3schools.](https://www.w3schools.com/js/js_ajax_database.asp)
