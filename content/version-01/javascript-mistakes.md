@@ -112,7 +112,31 @@ function myFunction(a) {
     return a * power;
 }
 ```
+## Security and Privacy
+Kesalahan dalam penulisan JavaScript tidak hanya memengaruhi hasil program, tetapi juga bisa berdampak pada pengolahan data. 
 ## Technical Summary
 JavaScript Common Mistakes membahas sepuluh kesalahan umum dalam penulisan kode JavaScript, mulai dari penggunaan operator, perbandingan nilai, pengolahan angka desimal, penulisan string, hingga penggunaan return, array, koma, dan nilai undefined serta null.
+## Spesifications
+- Programming Language: JavaScript.
+- Assignment Operator: Menggunakan `=` untuk memberikan nilai kepada variabel.
+- Comparison Operator: Menggunakan `==` dan `===` untuk membandingkan nilai.
+- Addition and Concatenation: Menggunakan operator `+` untuk menjumlahkan angka atau menggabungkan teks.
+- Number Representation: Menggunakan sistem floating point untuk menyimpan angka.
+- String: Digunakan untuk menyimpan dan mengolah data berbentuk teks.
+- Function: Menggunakan `return` untuk mengembalikan hasil dari fungsi.
+- Array: Menyimpan beberapa data dengan indeks berupa angka.
+- Object: Menyimpan data menggunakan pasangan nama properti dan nilai.
+- Standard: Mengacu pada ECMAScript (ECMA-262).
+## Compability
+| Component | Compatibility |
+|:---|:---|
+| JavaScript | Mendukung penggunaan operator, string, angka, function, array, dan object yang dibahas dalam materi. |
+| ECMAScript | Menjadi standar yang mengatur aturan penulisan dan perilaku JavaScript. |
+| Google Chrome | Mendukung fitur JavaScript yang digunakan dalam materi. |
+| Mozilla Firefox | Dapat menjalankan kode JavaScript dengan fitur yang dibahas. |
+| Microsoft Edge | Mendukung penggunaan sintaks dan fitur JavaScript tersebut. |
+| Safari | Dapat menjalankan kode JavaScript sesuai fitur yang didukung browser. |
+| Node.js | Mendukung penggunaan JavaScript untuk menjalankan program di luar browser. |
+| Web Browser | Dapat menjalankan kode JavaScript melalui browser yang memiliki dukungan JavaScript. |
 ## Reference
 W3Schools. (n.d.). _JavaScript mistakes_. [W3schools.](https://www.w3schools.com/js/js_mistakes.asp)
