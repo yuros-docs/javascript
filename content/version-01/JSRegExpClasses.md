@@ -2,7 +2,7 @@
 date: 2026-12-27T10:00:00+07:00
 title: "JavaScript RegExp Character Classes"
 group: "JavaScript"
-sorts: 72
+sorts: 146
 terms: "programing"
 owner: Nayla Farah Nursetyowati 
 description: "Penjelasan character class pada Regular Expression JavaScript beserta contoh kode dan output."
