@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-28T20:06:00+07:00
 title: "Penghitung dengan Reset dan Simpan (A Counter with Reset and Save)"
 group: "JavaScript"
 sorts: 1
