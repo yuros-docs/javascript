@@ -1,10 +1,10 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:31:00+07:00
 title: "JavaScript Web APIs Intro"
 group: "JavaScript"
 sorts: 212 
 terms: "Programing"
-owner: Annisa Salsabila
+owner: "Annisa Salsabila"
 description: "An introduction to Web APIs in JavaScript, their types, and examples of their use"
 ---
 
