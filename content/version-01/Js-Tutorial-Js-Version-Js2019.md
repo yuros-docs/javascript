@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T08:45:00+07:00
 title: "JavaScript 2019 (ES2019)"
 group: "JS Versions"
 sorts: 185
