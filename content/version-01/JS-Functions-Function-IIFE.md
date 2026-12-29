@@ -4,7 +4,7 @@ Title: "JavaScript Function IIFE"
 Group: JavaScript
 Sorts: 252
 Terms: "Programing"
-Owner: Nur Adelia Sispa
+Owner: "Nur Adelia Sispa"
 Description: "Explanation of IIFE in JavaScript along with its code example."
 ---
 
