@@ -154,7 +154,7 @@ Nilai 'b' (let) setelah loop: 5
 * **Optimasi Panjang Array**: Menyimpan nilai `cars.length` ke dalam variabel terpisah (`let len = cars.length`) sebelum perulangan mencegah mesin JavaScript membaca ulang properti panjang array pada setiap iterasi.
 * **Fleksibilitas Step**: Ekspresi ketiga tidak terbatas pada penambahan satu angka (`i++`), tetapi mendukung pengurangan (`i--`), kelipatan (`i += 15`), maupun ekspresi matematika lainnya.
 
-## Specifications
+## Spesifications
 | Komponen Teknis | Spesifikasi |
 | :--- | :--- |
 | **Bahasa Pemrograman** | JavaScript (ECMAScript / ES1 ke atas; dukungan `let` mulai ES6/ES2015) |
@@ -163,7 +163,7 @@ Nilai 'b' (let) setelah loop: 5
 | **Kata Kunci Kontrol Alur** | `break` (menghentikan loop paksa), `continue` (melompati iterasi saat ini) |
 | **Cakupan Variabel** | *Block Scope* (dengan `let`) / *Function & Global Scope* (dengan `var`) |
 
-## Compatibility
+## Compability
 Tabel berikut merangkum kompatibilitas JavaScript For Loop beserta fitur *block scope*-nya terhadap berbagai lingkungan eksekusi:
 
 | Teknologi / Lingkungan | Status Kompatibilitas | Keterangan |
