@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28T20:06:00+07:00
+date: 2026-12-28T20:09:00+07:00
 title: "Penghitung dengan Reset dan Simpan (A Counter with Reset and Save)"
 group: "JavaScript"
 sorts: 1
@@ -11,7 +11,7 @@ description: "A simple project to create an interactive counter using JavaScript
 
 ## General
 
-*Counter* atau penghitung merupakan program sederhana yang digunakan untuk menghitung perubahan nilai berdasarkan tindakan pengguna. Dalam proyek ini, penghitung dibuat menggunakan JavaScript dengan beberapa tombol interaktif, yaitu tambah (`+`), kurang (`-`), reset (`Reset`), simpan (`Save`), dan muat (`Load`).
+"*Counter*" atau penghitung merupakan program sederhana yang digunakan untuk menghitung perubahan nilai berdasarkan tindakan pengguna. Dalam proyek ini, penghitung dibuat menggunakan JavaScript dengan beberapa tombol interaktif, yaitu tambah (`+`), kurang (`-`), reset (`Reset`), simpan (`Save`), dan muat (`Load`).
 
 Proyek ini menggabungkan beberapa konsep dasar JavaScript, seperti variabel, fungsi, manipulasi DOM, event, dan penyimpanan data menggunakan `localStorage`.
 
