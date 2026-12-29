@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29Y19:04:00+07:00
 title: "JavaScript Numbers Code Challenge"
 group: "JavaScript"
 sorts: 104 
