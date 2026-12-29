@@ -4,7 +4,7 @@ title: "JavaScript Logical Operators"
 group: "JavaScript"
 sorts: 79
 terms: "programing"
-owner: Sinta Nurjannah
+owner: "sinta-nurjannah" 
 description: "A guide to logical operators in JavaScript (AND &&, OR ||, and NOT !) to combine or invert boolean conditions.."
 ---
 
