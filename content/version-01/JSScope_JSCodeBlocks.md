@@ -4,7 +4,7 @@ title: "JavaScript Code Blocks"
 group: "JavaScript"
 sorts: 148
 terms: "programing"
-owner: Syifa Nayla Putri
+owner: syifa-nayla-putri
 description: "Dokumentasi blok kode dan cakupan variabel pada JavaScript"
 ---
 
