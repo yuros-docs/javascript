@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-28T20:05:00+07:00
 title: "WeakSet di JavaScript (JavaScript WeakSet)"
 group: "JavaScript"
 sorts: 1
