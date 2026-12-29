@@ -146,15 +146,15 @@ Performa JavaScript dapat ditingkatkan dengan mengoptimalkan penggunaan perulang
 - Menghindari penggunaan kata kunci `with`.
 - 
 ## Compatibility
-|**Aspek** | **Kompatibilitas**|
-|--------|----------------|
-|`for` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan.|
-|`length` | Dapat digunakan untuk mengetahui panjang array tanpa library tambahan.|
-|`document.getElementById()` | Didukung oleh browser modern untuk mengakses elemen HTML.|
-|`innerHTML` | Didukung oleh browser modern untuk mengubah konten HTML.|
-|`defer` | Didukung oleh browser modern untuk menunda eksekusi script eksternal hingga parsing HTML selesai.|
-|`window.onload` | Didukung oleh browser modern untuk menjalankan fungsi setelah halaman dan sumber daya terkait selesai dimuat.|
-|`with` | Tidak dapat digunakan dalam *strict mode* JavaScript.|
+| **Aspek** | **Kompatibilitas** |
+|-----------|--------------------|
+| `for` | Dapat digunakan dengan sintaks dasar JavaScript tanpa library tambahan. |
+| `length` | Dapat digunakan untuk mengetahui panjang array tanpa library tambahan. |
+| `document.getElementById()` | Didukung oleh browser modern untuk mengakses elemen HTML. |
+| `innerHTML` | Didukung oleh browser modern untuk mengubah konten HTML. |
+| `defer` | Didukung oleh browser modern untuk menunda eksekusi script eksternal hingga parsing HTML selesai. |
+| `window.onload` | Didukung oleh browser modern untuk menjalankan fungsi setelah halaman dan sumber daya terkait selesai dimuat. |
+| `with` | Tidak dapat digunakan dalam *strict mode* JavaScript. |
 ## Reference
 
 - W3Schools. (n.d.). *JS Performance*. https://www.w3schools.com/js/js_performance.asp
