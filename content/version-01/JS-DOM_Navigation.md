@@ -8,7 +8,6 @@ owner: "Kayla Muthmainnah"
 description: "Translation and documentation on navigating between nodes in the HTML DOM using JavaScript"
 ---
 
-
 ## General
 
 Menurut standar W3C HTML DOM, segala sesuatu di dalam dokumen HTML adalah sebuah node:
@@ -83,10 +82,10 @@ Browser menjalankan manipulasi DOM di perangkat pengguna.
 ## Technical Summary
 - Node vs Element: Browser dapat membaca spasi atau line break di HTML sebagai text node, sehingga firstChild kadang mengembalikan node berisi whitespace. Untuk mengambil elemen anak pertama, gunakan firstElementChild.
 
-## Specification
+## Spesifications
 - API: W3C HTML DOM
 
-## Compatibility
+## Compability
 
 | Teknologi / Browser  | Status Kompatibilitas|	Keterangan             |
 |----------------------|----------------------|------------------------|
