@@ -14,13 +14,13 @@ JavaScript Loops adalah perulangan yang digunakan untuk menjalankan kode secara 
 `for` digunakan untuk melakukan perulangan dengan jumlah yang sudah ditentukan.
 
 Contoh:
-```javascript
+```
 for (let i = 1; i <= 5; i++) {
     console.log(i);
 }
 ```
 Output:
-```text
+```
 1
 2
 3
@@ -31,7 +31,7 @@ Output:
 `while` digunakan untuk mengulang kode selama kondisi masih bernilai benar (`true`).
 
 Contoh:
-```javascript
+```
 let i = 1;
 
 while (i <= 5) {
@@ -40,7 +40,7 @@ while (i <= 5) {
 }
 ```
 Output:
-```text
+```
 1
 2
 3
@@ -51,7 +51,7 @@ Output:
 `do while` menjalankan kode terlebih dahulu, kemudian memeriksa kondisinya. Jadi, kode akan dijalankan minimal satu kali.
 
 Contoh:
-```javascript
+```
 let i = 1;
 
 do {
@@ -60,7 +60,7 @@ do {
 } while (i <= 5);
 ```
 Output:
-```text
+```
 1
 2
 3
@@ -71,7 +71,7 @@ Output:
 `break` digunakan untuk menghentikan perulangan sebelum selesai.
 
 Contoh:
-```javascript
+```
 for (let i = 1; i <= 5; i++) {
     if (i == 3) {
         break;
@@ -80,7 +80,7 @@ for (let i = 1; i <= 5; i++) {
 }
 ```
 Output:
-```text
+```
 1
 2
 ```
@@ -88,7 +88,7 @@ Output:
 `continue` digunakan untuk melewati satu perulangan tertentu dan melanjutkan ke perulangan berikutnya.
 
 Contoh:
-```javascript
+```
 for (let i = 1; i <= 5; i++) {
     if (i == 3) {
         continue;
@@ -98,7 +98,7 @@ for (let i = 1; i <= 5; i++) {
 ```
 
 Output:
-```text
+```
 1
 2
 4
@@ -106,19 +106,19 @@ Output:
 ```
 ## Example
 ### Code snippet 1 - For Loop
-```javascript
+```
 for (let i = 1; i <= 3; i++) {
     console.log(i);
 }
 ```
 Output:
-```text
+```
 1
 2
 3
 ```
 ### Code snippet 2 - While Loop
-```javascript
+```
 let i = 1;
 
 while (i <= 3) {
@@ -127,13 +127,13 @@ while (i <= 3) {
 }
 ```
 Output:
-```text
+```
 1
 2
 3
 ```
 ### Code snippet 3 - Do While Loop
-```javascript
+```
 let i = 1;
 
 do {
@@ -142,32 +142,32 @@ do {
 } while (i <= 3);
 ```
 Output:
-```text
+```
 1
 2
 3
 ```
 ### Code snippet 4 - Break
-```javascript
+```
 for (let i = 1; i <= 5; i++) {
     if (i == 3) break;
     console.log(i);
 }
 ```
 Output:
-```text
+```
 1
 2
 ```
 ### Code snippet 5 - Continue
-```javascript
+```
 for (let i = 1; i <= 5; i++) {
     if (i == 3) continue;
     console.log(i);
 }
 ```
 Output:
-```text
+```
 1
 2
 4
