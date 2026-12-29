@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:10:00+07:00
 title: "JavaScript Number Reference"
 group: "JavaScript"
 sorts: 109 
