@@ -5,7 +5,7 @@ Group: "JavaScript"
 sorts: 201
 terms: "programming"
 owner: Maritza Rafaliandra Yudhistira
-description: "An Introduction to JSON in JavaScript"
+description: "Memberikan penjelasan mengenai JSON dalam JavaScript"
 ---
 
 ## General 
