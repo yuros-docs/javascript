@@ -1,9 +1,9 @@
 ---
 date: 2026-12-24T09:00:00+07:00
-title: "JS Performance"
+title: "js-performance"
 group: "JavaScript"
 sorts: 168
-terms: "JS Style Guide"
+terms: "programming"
 owner: Divania choirunnisa
 description: "explains techniques for improving JavaScript performance, including optimizing loops, reducing DOM access and size, avoiding unnecessary variables, delaying script loading, and avoiding the use of the with keyword."
 ---
