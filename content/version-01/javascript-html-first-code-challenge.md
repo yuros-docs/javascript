@@ -4,7 +4,7 @@ title: "JavaScript HTML First Code Challenge"
 group: "JavaScript"
 sorts: 70
 terms: "Programing"
-owner: Nayla Izzati
+owner: "Nayla Izzati"
 description: "An introduction to the HTML-First approach, focusing on building functional web pages with HTML"
 ---
 
