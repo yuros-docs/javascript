@@ -9,7 +9,7 @@ description: "Explanation of JavaScript DataView for reading and writing multipl
 ---
 
 ## General
-Objek **DataView** adalah *view* di atas `ArrayBuffer` yang memungkinkan pembacaan dan penulisan berbagai tipe numerik pada *offset byte* tertentu dengan kontrol opsional terhadap *endianness* (*little-endian* atau *big-endian*). Berbeda dari *typed array* yang seragam per elemen, `DataView` tidak menyimpan data sendiri melainkan menafsirkan byte mentah dalam buffer sebagai tipe berbeda—seperti integer 8/16/32/64-bit (termasuk `BigInt`), *float* 32/64-bit, serta tata letak campuran dalam satu buffer—sehingga cocok untuk protokol jaringan, format berkas biner, maupun interoperabilitas lintas bahasa.
+Objek **DataView** adalah *view* di atas `ArrayBuffer` yang memungkinkan pembacaan dan penulisan dari tipe numerik pada *offset byte* tertentu dengan kontrol opsional terhadap *endianness* (*little-endian* atau *big-endian*). Berbeda dari *typed array* yang seragam per elemen, `DataView` tidak hanya menyimpan data sendiri tetapi juga menafsirkan byte mentah dalam buffer sebagai tipe berbeda seperti integer 8/16/32/64-bit (termasuk `BigInt`), *float* 32/64-bit, serta tata letak campuran dalam satu buffer sehingga cocok untuk protokol jaringan, format berkas biner, maupun interoperabilitas lintas bahasa.
 
 ## Attribute
 | Atribut / Elemen | Deskripsi |
@@ -18,7 +18,7 @@ Objek **DataView** adalah *view* di atas `ArrayBuffer` yang memungkinkan pembaca
 | **Properti `buffer` / `byteOffset` / `byteLength`** | Mengakses buffer induk, offset awal byte, dan panjang view dalam byte |
 | **Metode `getXxx(offset, littleEndian?)`** | Membaca nilai integer, float, atau BigInt pada offset tertentu |
 | **Metode `setXxx(offset, value, littleEndian?)`** | Menulis nilai numerik ke offset tertentu dengan urutan byte opsional |
-| **Endianness (`true` / `false`)** | `true` untuk *little-endian* (LSB dulu), `false` atau diabaikan untuk *big-endian* (MSB dulu)[cite: 13] |
+| **Endianness (`true` / `false`)** | `true` untuk *little-endian* (LSB dulu), `false` atau diabaikan untuk *big-endian* (MSB dulu) |
 
 ## Example
 
