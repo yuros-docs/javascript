@@ -9,7 +9,7 @@ description: "Explanation of the JavaScript navigator object in the Web API, cov
 ---
 
 ## General
-Objek `navigator` (dapat ditulis sebagai `window.navigator` atau langsung `navigator`) menyimpan informasi mengenai browser pengunjung pada JavaScript Web API[cite: 11]. Beberapa properti masih relevan untuk kebutuhan antarmuka dasar—seperti `cookieEnabled`, `language`, dan `onLine`—sementara sejumlah properti lama seperti `appCodeName`, `product`, `appVersion`, serta metode `javaEnabled()` sudah dihapus/deprecated pada standar web terbaru, dan `userAgent` maupun `platform` sering kali menyesatkan sehingga tidak disarankan untuk deteksi versi browser secara mutlak.
+Objek `navigator` (dapat ditulis sebagai `window.navigator` atau langsung `navigator`) menyimpan informasi mengenai browser pengunjung pada JavaScript Web API. Beberapa properti masih relevan untuk kebutuhan antarmuka dasar, seperti `cookieEnabled`, `language`, dan `onLine` sementara sejumlah properti lama seperti `appCodeName`, `product`, `appVersion`, serta metode `javaEnabled()` sudah dihapus/deprecated pada standar web terbaru, dan `userAgent` maupun `platform` sering kali menyesatkan sehingga tidak disarankan untuk deteksi versi browser secara mutlak.
 
 ## Attribute
 | Atribut / Elemen | Deskripsi |
