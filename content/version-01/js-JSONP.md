@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29
+date: 2026-12-29T19:11:00+07:00
 title: "JSONP"
 group: "JavaScript"
 sorts:  327
