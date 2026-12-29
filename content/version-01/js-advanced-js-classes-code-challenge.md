@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 236
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "Coding challenge practicing JavaScript classes, static methods, inheritance with extends, and calling super() in constructors."
+description: "Tantangan pemrograman untuk berlatih menggunakan class JavaScript, metode statis (static methods), pewarisan (inheritance) dengan extends, serta pemanggilan super() di dalam constructor."
 ---
 
 ## General
