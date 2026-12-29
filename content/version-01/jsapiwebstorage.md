@@ -3,8 +3,8 @@ date: 2026-12-28T15:00:00+07:00
 title: "JavaScript Web Storage API"
 group: "JavaScript"
 sorts: 210
-terms: "programing"
-owner: Sinta Nurjannah 
+terms: "programming"
+owner: "sinta-nurjannah" 
 description: "Complete documentation regarding Web Storage API in JavaScript (localStorage and sessionStorage)."
 ---
 
@@ -27,7 +27,7 @@ Properti dan metode utama yang dimiliki oleh objek `localStorage` dan `sessionSt
 
 ## Example
 
-### Contoh  1
+### Contoh 1
 Menyimpan dan mengambil data menggunakan `localStorage` dengan metode `setItem()` dan `getItem()`.
 ```javascript
 // Menyimpan data ke localStorage
@@ -129,13 +129,13 @@ Sisa data: 0
 - **Kapasitas Penyimpanan**: Sebagian besar peramban modern menyediakan kuota penyimpanan sekitar 5 MB per *origin* untuk masing-masing `localStorage` dan `sessionStorage`.
 - **Event `storage`**: Perubahan yang terjadi pada `localStorage` akan memicu `storage` *event* pada tab atau jendela lain yang membuka *origin* yang sama, sehingga memungkinkan sinkronisasi data antar-tab.
 
-## Spesifications
+## Specifications
 | Spesifikasi | Status / Standar | Keterangan |
 | --- | --- | --- |
 | **HTML Living Standard** | Standard | Mendefinisikan antarmuka `Storage`, `window.localStorage`, dan `window.sessionStorage`. |
 | **W3C Web Storage (Second Edition)** | Recommendation (sebelumnya) | Standar historis yang kini pemeliharaannya disatukan ke dalam WHATWG HTML Living Standard. |
 
-## Compability
+## Compatibility
 | Peramban Web | `localStorage` | `sessionStorage` | Versi Minimum Dukungan |
 | --- | --- | --- | --- |
 | **Google Chrome** | Didukung | Didukung | Versi 4+ |
@@ -146,4 +146,4 @@ Sisa data: 0
 | **Internet Explorer** | Didukung | Didukung | Versi 8+ |
 
 ## Reference
-- W3Schools. (2026). *Web Storage API*. Refsnes Data. Diakses pada 28  Desember 2026 dari https://www.w3schools.com/js/js_api_web_storage.asp
+- W3Schools. (2026). *Web Storage API*. Diakses pada 28 Desember 2026 dari https://www.w3schools.com/js/js_api_web_storage.asp
