@@ -9,7 +9,7 @@ description: “Explanation of JavaScript HTML events and load events based on t
 ---
 
 ## General
-Dalam JavaScript, **HTML Events** adalah kejadian yang terjadi pada elemen HTML—seperti tombol diklik, halaman selesai dimuat, mouse digerakkan ke atas elemen, tombol keyboard ditekan, atau kolom input berubah—dan dapat direspons melalui *event handler* atau *event listener*. Pada bagian **Load Events**, fokusnya adalah saat browser selesai memuat elemen atau dokumen: `DOMContentLoaded` (saat HTML siap/DOM terbentuk), `load` pada `window` (menunggu seluruh halaman termasuk gambar, CSS, dan sub-frame), serta `load` pada elemen pemuat aset (`<img>`, `<script>`, `<link>`, `<video>`.
+Dalam JavaScript, **HTML Events** adalah kejadian yang terjadi pada elemen HTML—seperti tombol diklik, halaman selesai dimuat, mouse digerakkan ke atas elemen, tombol keyboard ditekan, atau kolom input berubah—dan dapat direspons melalui *event handler* atau *event listener*. Pada bagian **Load Events**, fokusnya pada saat browser selesai memuat elemen atau dokumen: `DOMContentLoaded` (saat HTML siap/DOM terbentuk), `load` pada `window` (menunggu seluruh halaman termasuk gambar, CSS, dan sub-frame), serta `load` pada elemen pemuat aset (`<img>`, `<script>`, `<link>`, `<video>`.
 
 ## Attribute
 | Atribut / Elemen | Deskripsi |
