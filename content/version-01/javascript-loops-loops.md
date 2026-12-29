@@ -1,36 +1,45 @@
 ---
-date: 2026-12-27 12:08:00 +0700
-title: JavaScript Loops
-group: JS TUtorial
+date: 2026-12-27T12:08:00+07:00
+title: "JavaScript Loops"
+group: "JS Tutorial"
 sorts: 1
-terms: Programming, javascript, loops, for loop, while loop, do while, break, continue
+terms: "Programming, javascript, loops, for loop, while loop, do while, break, continue"
 owner: Shofi Naqiyya Zahida
-description: About loops in JavaScript using for, while, do while, break, and continue.
+description: "About loops in JavaScript using for, while, do while, break, and continue."
 ---
+
 ## General
+
 JavaScript Loops adalah perulangan yang digunakan untuk menjalankan kode secara berulang kali selama kondisi tertentu masih terpenuhi. Dengan perulangan, kita tidak perlu menulis perintah yang sama berkali-kali.
-## Attributes
+
+## Attribute
+
 ### 1. For Loop
+
 `for` digunakan untuk melakukan perulangan dengan jumlah yang sudah ditentukan.
+
 Contoh:
-```
+```javascript
 for (let i = 1; i <= 5; i++) {
     console.log(i);
 }
 ```
+
 Output:
-```
+```text
 1
 2
 3
 4
 5
 ```
+
 ### 2. While Loop
+
 `while` digunakan untuk mengulang kode selama kondisi masih bernilai benar (`true`).
 
 Contoh:
-```
+```javascript
 let i = 1;
 
 while (i <= 5) {
@@ -38,19 +47,22 @@ while (i <= 5) {
     i++;
 }
 ```
+
 Output:
-```
+```text
 1
 2
 3
 4
 5
 ```
+
 ### 3. Do While Loop
+
 `do while` menjalankan kode terlebih dahulu, kemudian memeriksa kondisinya. Jadi, kode akan dijalankan minimal satu kali.
 
 Contoh:
-```
+```javascript
 let i = 1;
 
 do {
@@ -58,19 +70,22 @@ do {
     i++;
 } while (i <= 5);
 ```
+
 Output:
-```
+```text
 1
 2
 3
 4
 5
 ```
+
 ### 4. Break
+
 `break` digunakan untuk menghentikan perulangan sebelum selesai.
 
 Contoh:
-```
+```javascript
 for (let i = 1; i <= 5; i++) {
     if (i == 3) {
         break;
@@ -78,17 +93,19 @@ for (let i = 1; i <= 5; i++) {
     console.log(i);
 }
 ```
+
 Output:
-```
+```text
 1
 2
 ```
+
 ### 5. Continue
 
-continue digunakan untuk melewati satu perulangan tertentu dan melanjutkan ke perulangan berikutnya.
+`continue` digunakan untuk melewati satu perulangan tertentu dan melanjutkan ke perulangan berikutnya.
 
 Contoh:
-```
+```javascript
 for (let i = 1; i <= 5; i++) {
     if (i == 3) {
         continue;
@@ -96,28 +113,33 @@ for (let i = 1; i <= 5; i++) {
     console.log(i);
 }
 ```
+
 Output:
-```
+```text
 1
 2
 4
 5
 ```
+
 ## Example
+
 ### Code snippet 1 - For Loop
-```
+```javascript
 for (let i = 1; i <= 3; i++) {
     console.log(i);
 }
 ```
+
 Output:
-```
+```text
 1
 2
 3
 ```
+
 ### Code snippet 2 - While Loop
-```
+```javascript
 let i = 1;
 
 while (i <= 3) {
@@ -125,14 +147,16 @@ while (i <= 3) {
     i++;
 }
 ```
+
 Output:
-```
+```text
 1
 2
 3
 ```
+
 ### Code snippet 3 - Do While Loop
-```
+```javascript
 let i = 1;
 
 do {
@@ -140,131 +164,84 @@ do {
     i++;
 } while (i <= 3);
 ```
+
 Output:
-```
+```text
 1
 2
 3
 ```
+
 ### Code snippet 4 - Break
-```
+```javascript
 for (let i = 1; i <= 5; i++) {
     if (i == 3) break;
     console.log(i);
 }
 ```
+
 Output:
-```
+```text
 1
 2
 ```
+
 ### Code snippet 5 - Continue
-```
+```javascript
 for (let i = 1; i <= 5; i++) {
     if (i == 3) continue;
     console.log(i);
 }
 ```
+
 Output:
-```
+```text
 1
 2
 4
 5
 ```
-## Security and Privacy
-JavaScript Loops bukan fitur yang secara khusus dirancang untuk menangani keamanan maupun privasi. Meskipun demikian, terdapat beberapa aspek yang perlu diperhatikan ketika menerapkannya:
 
-- Tentukan kondisi perulangan dengan benar untuk mencegah terjadinya infinite loop yang berpotensi mengganggu performa aplikasi.
-- Batasi pemrosesan informasi sensitif dan hindari menampilkan data pribadi secara tidak diperlukan dalam proses perulangan.
-- Lakukan validasi terhadap data sebelum data tersebut diproses oleh perulangan.
-- Atur batas dan kondisi penghentian perulangan secara tepat agar penggunaan sumber daya sistem tidak berlebihan.
+## Security and Privacy
+
+JavaScript Loops tidak secara langsung menyediakan mekanisme keamanan dan perlindungan privasi. Namun, penggunaannya perlu memperhatikan beberapa hal:
+
+- Perhatikan kondisi perulangan agar tidak terjadi infinite loop yang dapat menghambat kinerja aplikasi.
+- Hindari memproses data sensitif secara berlebihan atau menampilkan informasi pribadi melalui perulangan.
+- Pastikan data yang diproses telah divalidasi sebelum digunakan.
+- Gunakan kondisi penghentian yang tepat agar penggunaan sumber daya komputer tetap efisien.
+
 ## Technical Summary
+
 JavaScript Loops digunakan untuk menjalankan kode secara berulang berdasarkan kondisi tertentu. Jenis perulangan yang dibahas meliputi `for`, `while`, dan `do while`. Selain itu, terdapat `break` untuk menghentikan perulangan dan `continue` untuk melewati satu perulangan tertentu.
-## Spesifications
-- Programming Language: JavaScript sebagai bahasa pemrograman yang digunakan.
-- Loop Statements: Mencakup struktur perulangan `for`, `while`, dan `do while`.
-- Control Statements: Menggunakan `break` dan `continue` untuk mengatur alur perulangan.
-- Condition: Memanfaatkan ekspresi Boolean sebagai dasar untuk menentukan apakah proses perulangan dilanjutkan atau dihentikan.
-- Increment and Decrement: Menggunakan operator seperti `++` dan `--` untuk menambah atau mengurangi nilai variabel penghitung.
-- Standard: Mengacu pada standar ECMAScript (ECMA-262).
-## Compability
-| Component       | Compatibility |
-| :--------------- | :------------- |
-| JavaScript      | Menyediakan struktur perulangan `for`, `while`, dan `do while` untuk menjalankan instruksi secara berulang. |
-| ECMAScript      | Menjadi standar yang mengatur sintaks serta perilaku perulangan dan pernyataan kontrol dalam JavaScript. |
-| Google Chrome   | Dapat mengeksekusi struktur perulangan JavaScript. |
-| Mozilla Firefox | Mendukung penerapan berbagai jenis perulangan JavaScript. |
-| Microsoft Edge  | Dapat menjalankan perintah perulangan yang tersedia dalam JavaScript. |
-| Safari          | Mendukung eksekusi perulangan JavaScript. |
-| Node.js         | Memungkinkan penggunaan struktur perulangan JavaScript dalam lingkungan runtime Node.js. |
-| Web Browser     | Dapat menjalankan kode perulangan selama browser memiliki dukungan terhadap JavaScript. |
-## Reference
-W3Schools. (n.d.). _JavaScript loops_. [W3schools.](https://www.w3schools.com/js/js_loops.asp)
-
-Mozilla. (n.d.). _Loops and iteration_. [MDN Web Docs.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
-
-Ecma International. (n.d.). _ECMAScript language specification_. [ECMA.](https://tc39.es/ecma262/)
-
-}
-
-console.log(text.trim());
-```
-
-**Output:**
-```text
-John Doe 25
-```
-
-### code snipet 5
-
-Perulangan `for...of` untuk mengiterasi nilai dari sebuah *array*:
-
-```javascript
-const cars = ["BMW", "Volvo", "Mini"];
-
-let text = "";
-for (let x of cars) {
-  text += x + " ";
-}
-
-console.log(text.trim());
-```
-
-**Output:**
-```text
-BMW Volvo Mini
-```
-
-## Security and Privacy
-
-Pada perulangan `while` dan `do...while`, kelalaian dalam memperbarui (*increment/decrement*) variabel kondisi akan menciptakan perulangan tak terbatas (*infinite loop*). Hal ini dapat menghabiskan memori dan CPU secara drastis sehingga menyebabkan *browser* membeku atau *crash* (potensi *Denial of Service* di sisi klien).
-
-## Technical Summary
-
-JavaScript menyediakan beberapa mekanisme perulangan sesuai kebutuhan struktur data: `for` untuk jumlah iterasi pasti, `while` dan `do...while` berbasis kondisi logika, `for...in` untuk kunci properti objek, serta `for...of` untuk nilai objek *iterable*. Selain perulangan tradisional, metode bawaan *array* seperti `forEach()`, `map()`, `filter()`, dan `reduce()` sering dipilih untuk pendekatan yang lebih bersih.
 
 ## Spesifications
 
-| Jenis Loop | Deskripsi |
-| :--- | :--- |
-| `for` | Mengiterasi nilai dan ekspresi |
-| `while` | Mengiterasi selama kondisi bernilai `true` |
-| `do...while` | Mengiterasi berdasarkan kondisi (eksekusi minimal 1 kali) |
-| `for...in` | Mengiterasi properti (*keys*) dari sebuah *Object* |
-| `for...of` | Mengiterasi nilai objek *iterable* (seperti *Array*) |
-| `forEach()` | Mengiterasi setiap elemen di dalam *Array* |
+Spesifikasi teknologi yang digunakan meliputi:
+
+- Programming Language: JavaScript.
+- Loop Statements: `for`, `while`, dan `do while`.
+- Control Statements: `break` dan `continue`.
+- Condition: Menggunakan ekspresi Boolean untuk menentukan kelanjutan perulangan.
+- Increment and Decrement: Menggunakan operator seperti `++` dan `--` untuk mengubah nilai penghitung.
+- Standard: ECMAScript (ECMA-262).
 
 ## Compability
 
-| Jenis Loop | Struktur Data / Target Utama | Eksekusi Minimal |
-| :--- | :--- | :--- |
-| `for` | Rentang angka / ekspresi | 0 kali (jika kondisi awal `false`) |
-| `while` | Kondisi logika | 0 kali (jika kondisi awal `false`) |
-| `do...while` | Kondisi logika | 1 kali (cek kondisi di akhir) |
-| `for...in` | Properti *Object* | 0 kali (jika objek kosong) |
-| `for...of` | *Array*, *String*, *Map*, *Set*, *NodeList* | 0 kali (jika *iterable* kosong) |
+| Component | Compatibility |
+|---|---|
+| JavaScript | Mendukung penggunaan perulangan for, while, dan do while. |
+| ECMAScript | Mendefinisikan aturan penggunaan loop dan control statements. |
+| Google Chrome | Mendukung JavaScript Loops. |
+| Mozilla Firefox | Mendukung JavaScript Loops. |
+| Microsoft Edge | Mendukung JavaScript Loops. |
+| Safari | Mendukung JavaScript Loops. |
+| Node.js | Mendukung penggunaan JavaScript Loops. |
+| Web Browser | Dapat menjalankan perulangan JavaScript pada browser yang mendukung JavaScript. |
 
 ## Reference
+W3Schools. (n.d.). *JavaScript loops*. [W3Schools.](https://www.w3schools.com/js/js_loops.asp)
 
-- W3Schools. (n.d.). *JavaScript Loops*. Retrieved December 28, 2026, from https://www.w3schools.com/js/js_looping.asp
+Mozilla. (n.d.). *Loops and iteration*. [MDN Web Docs.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
+
+Ecma International. (n.d.). *ECMAScript language specification*. [ECMA.](https://tc39.es/ecma262/)
