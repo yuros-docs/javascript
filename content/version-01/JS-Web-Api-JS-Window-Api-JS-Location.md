@@ -1,11 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "JS Location"
 group: "javascript"
 sorts: 217
 terms: "programing"
-owner: Andini Aida Ramadhani
-reviewer: "Sultan"
+owner:
+  - "Andini Aida Ramadhani"
 description: "A guide to retrieving current webpage URL components and redirecting the browser to a new page using the window.location object."
 ---
 
@@ -137,5 +137,5 @@ Dalam arsitektur browser, objek `window` mengimplementasikan antarmuka **`Window
 
 ## Reference
 
-- Mozilla Developer Network. (2024). *Window — Web APIs | MDN*. MDN Web Docs. https://mozilla.org
-- Refsnes Data. (2024). *JavaScript Window - The Browser Object Model*. W3Schools. https://w3schools.com
+- Refsnes Data. (2024). *JavaScript Window Location*. W3Schools. https://w3schools.com
+- WHATWG. (2024). *The Location interface — HTML Living Standard*. Web Hypertext Application Technology Working Group. https://whatwg.org
