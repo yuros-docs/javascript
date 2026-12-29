@@ -1,9 +1,9 @@
 ---
-date: 2026-12-28T18:07:00+07:00
+date: 2026-12-29T07:35:00+07:00
 title: "JavaScript BigInt"
 group: "JS Numbers"
 sorts: 105
-terms: "programing"
+terms: "programming"
 owner: Safarah Nadia Shifa
 description: "How to store and perform arithmetic on arbitrarily large integers in JavaScript using the BigInt primitive data type."
 ---
