@@ -1,9 +1,9 @@
 ---
-date: 2026-12-29T09:00:00+07:00
+date: 2026-12-30T06:00:00+07:00
 title: "JS NaN"
 group: "javascript"
 sorts: 13
-terms: "programing"
+terms: "programming"
 owner:
   - "Andini Aida Ramadhani"
 description: "An explanation of the special NaN (Not a Number) value in JavaScript, causes of its occurrence, and how to validate it with isNaN() and Number.isNaN()."
@@ -43,7 +43,7 @@ Beberapa aturan perilaku `NaN` beserta contoh asli dari W3Schools meliputi:
 
 Berikut adalah lima contoh perilaku dan pengecekan nilai `NaN` di JavaScript beserta hasil keluarannya:
 
-### code snipet 1
+### Code Snippet 1
 
 ```javascript
 let hasil = 100 / "Jeruk";
@@ -57,7 +57,7 @@ Hasil: NaN
 Tipe data NaN: number
 ```
 
-### code snipet 2
+### Code Snippet 2
 
 ```javascript
 console.log("100 / '10' =", 100 / "10");
@@ -70,7 +70,7 @@ console.log("100 / 'ABC' =", 100 / "ABC");
 100 / 'ABC' = NaN
 ```
 
-### code snipet 3
+### Code Snippet 3
 
 ```javascript
 let nilaiA = 100 / "Apel";
@@ -86,7 +86,7 @@ Apakah nilaiA NaN? true
 Apakah nilaiB NaN? false
 ```
 
-### code snipet 4
+### Code Snippet 4
 
 ```javascript
 console.log("isNaN('Halo'):", isNaN("Halo"));
@@ -101,7 +101,7 @@ Number.isNaN('Halo'): false
 Number.isNaN(0 / 0): true
 ```
 
-### code snipet 5
+### Code Snippet 5
 
 ```javascript
 let x = NaN;
@@ -124,13 +124,13 @@ Ketidakhati-hatian dalam memvalidasi `NaN` dapat menyebabkan **validation bypass
 
 Representasi `NaN` mengikuti standar **IEEE 754 Double-Precision Floating-Point (64-bit)**, di mana seluruh 11 bit eksponen bernilai `1` dan bagian mantissa bernilai selain nol. Standar IEEE 754 juga menetapkan bahwa semua operator perbandingan terhadap `NaN` harus dievaluasi menjadi `false`.
 
-## Spesifications
+## Specifications
 
 * **Standar Representasi:** IEEE 754 Double-Precision Floating-Point (64-bit)
 * **Properti Global:** `NaN` dan `Number.NaN`
 * **Metode Pengecekan:** `isNaN()` (ES1) dan `Number.isNaN()` (ES6 / ES2015)
 
-## Compability
+## Compatibility
 
 | Browser / Runtime | Dukungan `NaN` & `isNaN()` | Dukungan `Number.isNaN()` | Keterangan |
 | :--- | :--- | :--- | :--- |
