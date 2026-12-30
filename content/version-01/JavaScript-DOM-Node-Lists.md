@@ -1,11 +1,11 @@
 ---
-date: 2026-12-27
+date: 2026-12-30T18:07:00+07:00
 title: "NodeList JavaScript HTML DOM (JavaScript HTML DOM Node Lists)"
 group: "JavaScript"
 sorts: 3
 terms: "programming, JavaScript, HTML DOM, NodeList, DOM, querySelectorAll, childNodes, Array"
 owner: "Maulana Malik Ibrahim"
-Description: "explanation of NodeList in the JavaScript HTML DOM, including node access, the length property, the differences between static and live NodeLists, and converting a NodeList into an Array."
+description: "explanation of NodeList in the JavaScript HTML DOM, including node access, the length property, the differences between static and live NodeLists, and converting a NodeList into an Array."
 ---
 
 # NodeList di JavaScript HTML DOM (*JavaScript HTML DOM Node Lists*)
@@ -162,7 +162,7 @@ Setelah dikonversi, hasilnya menjadi *Array* biasa yang dapat menggunakan metode
 
 ---
 
-## Attributes
+## Attribute
 
 `NodeList` bukan elemen HTML sehingga tidak menggunakan atribut HTML seperti `id`, `class`, atau `style` secara langsung.
 
@@ -356,7 +356,7 @@ Penggunaan `NodeList` pada dasarnya tidak menimbulkan risiko keamanan secara lan
 
 ---
 
-## Specifications
+## Spesifications
 
 `NodeList` merupakan bagian dari standar DOM yang digunakan untuk merepresentasikan kumpulan node dalam dokumen.
 
@@ -368,7 +368,7 @@ Spesifikasi yang berkaitan:
 
 ---
 
-## Compatibility
+## Compability
 
 `NodeList` didukung oleh browser modern yang memiliki implementasi JavaScript dan DOM.
 
