@@ -10,6 +10,7 @@ description: "A reference containing a list of the properties and methods of the
 
 ## General
 Direvisi pada bulan Juli 2025
+
 ## Attribute
 1. `constructor` Mengembalikan fungsi yang digunakan untuk membuat prototipe Number Javascript.
 2. `EPSILON` Mengembalikan selisih antara angka 1 dan angka terkecil yang lebih besar dari 1.
@@ -34,8 +35,71 @@ Direvisi pada bulan Juli 2025
 21. `toString()` Mengubah nilai angka menjadi string.
 22. `valueOf()` Mengembalikan nilai primitif dari suatu bilangan.
 
+## Example
+### Code Snippet 1
+```
+let angka = 25;
+console.log(Number.isInteger(angka));
+```
+
+### Code Snippet 2 
+```
+let angka = 100;
+console.log(Number.isFinite(angka));
+```
+
+### Code Snippet 3 
+```
+let angka = "12.5";
+let hasil = Number.parseFloat(angka);
+console.log(hasil);
+```
+
+### Code Snippet 4
+```
+let angka = 12.5678;
+console.log(angka.toFixed(2));
+```
+
+### Code Snippet 5 
+```
+let angka = 100;
+let hasil = angka.toString();
+console.log(hasil);
+```
+
+### Security and Privacy
+Penggunaan objek Number pada JavaScript umumnya tidak melibatkan akses langsung terhadap informasi pribadi pengguna.
+
+Namun, beberapa hal perlu diperhatikan:
+1. Validasi nilai numerik sebelum digunakan dalam perhitungan.
+2. Periksa nilai NaN dan Infinity untuk menghindari hasil perhitungan yang tidak diharapkan.
+3. Jangan mengandalkan bilangan biasa untuk menyimpan nilai yang membutuhkan ketelitian melebihi batas aman JavaScript.
+4. Hindari penggunaan nilai numerik yang berasal dari input pengguna tanpa pemeriksaan terlebih dahulu.
+
 ## Technical Summary
 Semua metode angka mengembalikan nilai baru ketika digunakan. Metode-metode tersebut tidak mengubah nilai angka asli yang digunakan.
 
-## Referensi 
+## Specifications
+| Komponen | Spesifikasi |
+|---|---|
+| Bahasa pemrograman | JavaScript |
+| Objek | Number |
+| Tipe data | Number |
+| Standar | ECMAScript |
+| Penggunaan | Pengolahan dan pemformatan angka |
+| Ekstensi file | `.js` atau `.html` |
+| Pengodean karakter | UTF-8 |
+| Editor | Visual Studio Code, Notepad, atau editor teks lainnya |
+
+## Compatibility
+| Teknologi | Kompatibilitas | Keterangan |
+|---|---|---|
+| HTML5 | Mendukung | JavaScript dapat digunakan di dalam dokumen HTML. |
+| CSS3 | Tidak langsung | CSS tidak menyediakan objek Number, tetapi dapat bekerja bersama JavaScript. |
+| JavaScript | Mendukung | Number merupakan objek bawaan JavaScript. |
+| Web Browser | Mendukung | Dapat digunakan pada browser yang mendukung JavaScript. |
+| Node.js | Mendukung | Objek Number tersedia dalam lingkungan Node.js. |
+
+## Reference
 * W3Schools. (2025, July). JavaScript number reference. https://www.w3schools.com/js/js_number_reference.asp
