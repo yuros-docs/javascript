@@ -6,7 +6,6 @@ sorts: 188
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation of ECMAScript 2022 features: at(), Object.hasOwn(), private class fields (#), Error cause, and RegExp /d."
-
 ---
 
 ## General
