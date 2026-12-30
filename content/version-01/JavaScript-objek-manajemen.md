@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-30T18:05:00+07:00
 title: "Manajemen Objek JavaScript (JavaScript Object Management)"
 group: "JavaScript"
 sorts: 3
@@ -243,7 +243,7 @@ Operator `delete` hanya menghapus properti milik objek itu sendiri. Operator ter
 
 ---
 
-## Attributes
+## Attribute
 
 Berikut metode dan atribut penting yang digunakan dalam manajemen objek JavaScript.
 
@@ -444,7 +444,7 @@ Beberapa hal yang perlu diperhatikan:
 
 ---
 
-## Specifications
+## Spesifications
 
 Manajemen objek JavaScript mengikuti spesifikasi ECMAScript yang mendefinisikan perilaku objek, properti, descriptor, dan mekanisme prototype.
 
@@ -456,7 +456,7 @@ Spesifikasi yang berkaitan:
 
 ---
 
-## Compatibility
+## Compability
 
 Metode manajemen objek merupakan bagian dari JavaScript modern dan didukung oleh browser yang kompatibel dengan ECMAScript.
 
