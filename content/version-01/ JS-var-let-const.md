@@ -3,8 +3,8 @@ date: 2026-12-28T22:40:00+07:00
 title: "JS var/let/const"
 group: "JavaScript Tutorial"
 sorts: 152
-terms: ["programming"]
-owner: ["Kayla Muthmainnah"]
+terms: "programming"
+owner: "Kayla Muthmainnah"
 description: "Translation and Documentation Regarding the Differences in Scope and Usage of the Keywords var, let, and const in JavaScript"
 ---
 
