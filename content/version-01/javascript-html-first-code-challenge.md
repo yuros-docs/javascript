@@ -3,7 +3,7 @@ date: 2026-12-28T012:00:00+07:00
 title: "JavaScript HTML First Code Challenge"
 group: "JavaScript"
 sorts: 70
-terms: "Programing"
+terms: "Programming"
 owner: "Nayla Izzati"
 description: "An introduction to the HTML-First approach, focusing on building functional web pages with HTML"
 ---
@@ -22,6 +22,7 @@ Halaman website sebaiknya tetap dapat dibaca, digunakan, dan diakses menggunakan
 
 ## Example
 ###  code snipet 1
+```html
 <!DOCTYPE html>
 <html>
 <body>
@@ -32,7 +33,85 @@ Halaman website sebaiknya tetap dapat dibaca, digunakan, dan diakses menggunakan
   </article>
 </body>
 </html>
+```
+###  code snipet 2
+```html
+<!DOCTYPE html>
+<html>
+<body>
+  <h1>Halaman Utama</h1>
+  <h2>Informasi Perpustakaan</h2>
+  <p>Selamat datang di perpustakaan.</p>
+</body>
+</html>
+```
 
+###  code snipet 3
+```html
+<!DOCTYPE html>
+<html>
+<body>
+  <header>
+    <h1>Website Perpustakaan</h1>
+  </header>
+  <main>
+    <article>
+      <h2>Koleksi Buku</h2>
+      <p>Informasi koleksi perpustakaan.</p>
+    </article>
+  </main>
+</body>
+</html>
+```
+
+###  code snipet 4
+```html
+<!DOCTYPE html>
+<html>
+<body>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="about.html">Tentang</a>
+  </nav>
+</body>
+</html>
+```
+
+###  code snipet 5
+```html
+<!DOCTYPE html>
+<html>
+<body>
+  <form>
+    <label for="nama">Nama:</label>
+    <input type="text" id="nama">
+    <button type="submit">Kirim</button>
+  </form>
+</body>
+</html>
+```
+## Security and Privacy
+
+HTML-First menggunakan struktur HTML sebagai dasar halaman website. HTML tidak secara khusus menyediakan mekanisme keamanan dan privasi sehingga perlindungan data memerlukan penerapan teknologi tambahan.
+
+## Technical Summary
+
+HTML-First merupakan pendekatan pengembangan website yang mengutamakan HTML sebagai dasar pembuatan struktur dan konten halaman. Pendekatan ini memastikan halaman tetap dapat dibaca dan digunakan sebelum fitur tambahan diterapkan.
+
+## Specifications
+
+| Spesifikasi | Keterangan |
+|---|---|
+| HTML | Digunakan untuk menyusun struktur dan konten halaman. |
+| CSS | Digunakan untuk mengatur tampilan halaman website. |
+
+## Compatibility
+
+| Teknologi | Keterangan |
+|---|---|
+| CSS | Digunakan bersama HTML untuk mengatur tampilan halaman website. |
+| JavaScript | Dapat ditambahkan untuk memberikan interaktivitas pada halaman website. |
+| Web Browser | Digunakan untuk menampilkan dan menjalankan halaman HTML. |
 
 ## Reference
 W3Schools. (n.d.). HTML-First Tutorial. Retrieved 28 December 2026, from https://www.w3schools.com/js/js_htmlfirst.asp
