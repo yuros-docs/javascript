@@ -8,7 +8,6 @@ owner: Kayla Muthmainnah
 description: Translation and Documentation on how to display JSON Data in HTML Elements such as tables or dropdown menus using JavaScript
 ---
 
-
 ## General
 JSON sangat mudah diubah menjadi objek JavaScript menggunakan JSON.parse(). Setelah menjadi objek atau array JavaScript, data tersebut dapat diulang (loop) dan disisipkan ke dalam elemen HTML (misalnya <table> atau <select>) menggunakan innerHTML.
 
