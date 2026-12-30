@@ -6,7 +6,6 @@ sorts: 184
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation of ECMAScript 2018 features: object spread/rest, Promise.finally(), for await...of, and named capture groups."
-
 ---
 
 ## General
