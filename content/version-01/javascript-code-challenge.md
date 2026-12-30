@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:23:00+07:00
+date: 2026-12-30T17:53:00+07:00
 title: "Tantangan Kode JSON JavaScript (JavaScript JSON Code Challenge)"
 group: "JavaScript"
 sorts: 2
@@ -175,7 +175,7 @@ console.log(JSON.stringify(person, null, 2));
 
 Angka `2` digunakan untuk memberikan indentasi sebanyak dua spasi pada setiap tingkat struktur JSON.
 
-## Attributes
+## Attribute
 
 | Metode / Properti | Fungsi |
 |---|---|
@@ -340,7 +340,7 @@ JSON merupakan format teks untuk menyimpan dan bertukar data. JavaScript menyedi
 | Pretty Print | Menampilkan JSON dengan indentasi agar mudah dibaca. |
 | `try...catch` | Menangani kesalahan ketika JSON tidak dapat diproses. |
 
-## Specifications
+## Spesifications
 
 | Spesifikasi | Keterangan |
 |---|---|
@@ -353,7 +353,7 @@ JSON merupakan format teks untuk menyimpan dan bertukar data. JavaScript menyedi
 | Pretty Print | Menggunakan parameter `space` pada `JSON.stringify()`. |
 | Tujuan | Mengolah dan mengubah data JSON dalam JavaScript. |
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibilitas |
 |---|---|
