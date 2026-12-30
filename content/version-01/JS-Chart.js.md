@@ -8,7 +8,6 @@ owner: "Kayla Muthmainnah"
 description: "A complete translation and documentation of the Chart.js graphical visualization library in JavaScript"
 ---
 
-
 ## General
 Chart.js adalah pustaka JavaScript gratis untuk membuat grafik berbasis HTML. Chart.js merupakan salah satu pustaka visualisasi paling sederhana untuk JavaScript dan dilengkapi berbagai jenis grafik bawaan:
 - Scatter Plot
