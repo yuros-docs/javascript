@@ -4,7 +4,8 @@ title: "Changing CSS"
 group: "JS"
 sorts: 52
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An explanation of how JavaScript uses the HTML DOM to modify CSS styles, respond to user events, and dynamically change the appearance of HTML elements."
 ---
 
