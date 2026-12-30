@@ -5,27 +5,25 @@ group: "JavaScript"
 sorts: 18
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "Gambaran umum mengenai metode toString() dalam JavaScript untuk mengonversi array, tanggal, angka, fungsi, dan objek menjadi string.
-
-"
+description: "Overview of the JavaScript toString() method for converting arrays, dates, numbers, functions, and objects into strings."
 ---
-
+ 
 ## General
 Method `toString()` di JavaScript dipakai untuk mengubah nilai atau variabel menjadi string (teks). Method ini sudah tersedia bawaan di berbagai tipe data seperti angka, array, tanggal, fungsi, dan objek.
-
+ 
 Kegunaan utamanya:
 - Mengubah data ke format yang mudah dibaca saat ditampilkan.
 - Menjaga kecocokan tipe data ketika butuh string.
 - Menyesuaikan tampilan objek untuk antarmuka pengguna atau proses *debugging*.
-
+ 
 Perilakunya pada tiap tipe data:
 - **Array:** mengembalikan semua elemen array yang dipisah dengan koma.
 - **Date:** mengembalikan teks tanggal dan waktu yang mudah dibaca manusia.
 - **Number:** mengembalikan angka dalam bentuk string. Bisa juga menerima basis angka (radix), misalnya `toString(2)` untuk biner.
 - **Function:** mengembalikan kode sumber fungsi tersebut sebagai string.
 - **Object:** secara default mengembalikan `"[object Object]"`, sehingga biasanya perlu di-*override* agar hasilnya lebih informatif.
-
-## Attributes
+ 
+## Attribute
 | Tipe Data | Hasil `toString()` |
 |---|---|
 | `Array` | Elemen dipisah koma |
@@ -33,7 +31,7 @@ Perilakunya pada tiap tipe data:
 | `Number` | String angka (mendukung basis seperti 2, 8, 16) |
 | `Function` | Kode sumber fungsi |
 | `Object` | `"[object Object]"` (kecuali di-*override*) |
-
+ 
 ## Example
 **1. Array ke string**
 ```javascript
@@ -66,18 +64,18 @@ let person = {
 };
 let text = person.toString(); // "[object Object]"
 ```
-
-## Security dan Privacy
+ 
+## Security and Privacy
 Tidak ada risiko keamanan langsung. Namun, hati-hati saat memanggil `toString()` pada fungsi atau objek sensitif lalu menampilkannya ke UI atau log karena dapat membocorkan struktur kode atau data internal.
-
+ 
 ## Technical Summary
 Method bawaan JavaScript untuk konversi nilai ke representasi string sesuai tipe datanya.
-
-## Specification
+ 
+## Spesifications
 Mengikuti standar ECMAScript. Parameter *radix* pada `Number.prototype.toString()` menerima nilai 2 sampai 36.
-
-## Compatibility
+ 
+## Compability
 Didukung semua browser modern maupun lama serta Node.js.
-
-## Referensi
+ 
+## Reference
 W3Schools, *JavaScript toString()*: https://www.w3schools.com/js/js_tostring.asp
