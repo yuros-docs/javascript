@@ -22,6 +22,18 @@ Selain penggunaan `addEventListener()`, materi ini juga membahas beberapa pening
 * Menyusun kode dengan lebih rapi menggunakan fungsi-fungsi kecil dan variabel elemen DOM.
 * Menambahkan umpan balik berupa pesan singkat saat data berhasil disimpan (*Saved!*) atau dimuat (*Loaded!*).
 
+## Attribute
+| Atribut atau Metode | Fungsi |
+|---|---|
+| `id` | Memberi identitas unik pada elemen HTML. |
+| `src` | Menunjuk lokasi file JavaScript eksternal. |
+| `getElementById()` | Mengambil elemen berdasarkan `id`. |
+| `addEventListener()` | Memasang fungsi yang dijalankan saat *event* terjadi. |
+| `innerHTML` | Mengubah isi elemen. |
+| `setTimeout()` | Menjalankan fungsi setelah jeda waktu tertentu. |
+| `localStorage.setItem()` | Menyimpan data di browser. |
+| `localStorage.getItem()` | Membaca data yang tersimpan. |
+
 ## Example
 ### Contoh 1
 ```html
@@ -81,6 +93,10 @@ function nonaktifkanStatus() {
 }
 ```
 
+## Security and Privacy
+Data di localStorage tidak dienkripsi dan dapat dibaca oleh skrip lain di situs yang sama. Jangan menyimpan kata sandi atau data pribadi di dalamnya.
+Gunakan textContent sebagai pengganti innerHTML jika teks berasal dari masukan pengguna, untuk mencegah penyisipan skrip berbahaya (XSS).
+
 ## Technical Summary
 1. Penempatan Tag `<script>`
    Tag `<script src="namafile.js"></script>` ditempatkan di bagian paling bawah dokumen, tepat sebelum tag penutup `</body>`, agar struktur HTML diproses lebih dahulu oleh browser.
@@ -99,6 +115,24 @@ function nonaktifkanStatus() {
    });
    ```
    Pola ini memastikan kode JavaScript baru dieksekusi setelah halaman selesai memuat dokumen HTML.
+
+
+## Specifications
+| Komponen | Spesifikasi |
+|---|---|
+| Bahasa | HTML dan JavaScript |
+| File | Dokumen HTML dan `status.js` |
+| Event | `DOMContentLoaded` dan `click` |
+| Penyimpanan | Web Storage (`localStorage`) |
+| Durasi pesan | 2000 milidetik (2 detik) |
+
+## Compability
+| Fitur | Chrome | Firefox | Safari | Edge | Internet Explorer |
+|---|---|---|---|---|---|
+| `addEventListener()` | Ya | Ya | Ya | Ya | Versi 9 ke atas |
+| `DOMContentLoaded` | Ya | Ya | Ya | Ya | Versi 9 ke atas |
+| `localStorage` | Ya | Ya | Ya | Ya | Versi 8 ke atas |
+| `const` | Ya | Ya | Ya | Ya | Sebagian (versi 11) |
 
 ## Reference
 * W3Schools. (n.d.). JavaScript Event Listener Project. https://www.w3schools.com/js/js_project_eventlistener.asp
