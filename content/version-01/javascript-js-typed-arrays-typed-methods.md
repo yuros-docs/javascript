@@ -6,7 +6,6 @@ sorts: 312
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation of JavaScript Typed Arrays: Int8Array, Uint8Array, Int16Array, sort, filter, reduce, fill, slice, and subarray."
-
 ---
 
 ## General
@@ -31,7 +30,7 @@ Latihan 1–5 berikut menunjukkan penerapan Typed Arrays dalam JavaScript.
 
 ### Code Snippet 1: Int8Array
 
-```javascript id="3gq7np"
+```javascript
 const angka = new Int8Array([10, 20, 30, 40]);
 
 console.log(
@@ -44,13 +43,13 @@ console.log(
 
 **Output:**
 
-```text id="f7y3ka"
+```text
 10 20 4 true
 ```
 
 ### Code Snippet 2: Sort and Reverse
 
-```javascript id="q8v5kd"
+```javascript
 const nilai = new Uint8Array([80, 100, 70, 90]);
 
 nilai.sort();
@@ -62,14 +61,14 @@ console.log(nilai.join(", "));
 
 **Output:**
 
-```text id="2x9mwe"
+```text
 70, 80, 90, 100
 100, 90, 80, 70
 ```
 
 ### Code Snippet 3: Filter and Reduce
 
-```javascript id="v6j2fr"
+```javascript
 const data = new Int16Array([10, 25, 40, 15]);
 
 const besar = data.filter(x => x > 20);
@@ -80,13 +79,13 @@ console.log(besar.join(", "), total);
 
 **Output:**
 
-```text id="m3k8za"
+```text
 25, 40 90
 ```
 
 ### Code Snippet 4: Fill and Set
 
-```javascript id="b9w4ht"
+```javascript
 const kotak = new Uint8Array(5);
 
 kotak.fill(7);
@@ -97,13 +96,13 @@ console.log(kotak.join(", "));
 
 **Output:**
 
-```text id="p5r2nc"
+```text
 7, 1, 2, 7, 7
 ```
 
 ### Code Snippet 5: Slice and Subarray
 
-```javascript id="k2x6ds"
+```javascript
 const asli = new Int8Array([10, 20, 30, 40]);
 
 const salinan = asli.slice(1, 3);
@@ -116,7 +115,7 @@ console.log(salinan.join(", "), tampilan.join(", "));
 
 **Output:**
 
-```text id="w8n4jf"
+```text
 20, 30 99, 30
 ```
 
