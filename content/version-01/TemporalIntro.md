@@ -3,7 +3,7 @@ date: 2026-12-28T09:00:00+07:00
 title: "JavaScript Temporal"
 group: "JavaScript"
 sorts: 292
-terms: "programing"
+terms: "programming"
 owner: Nayla-Farah-Nursetyowati 
 description: "Pengenalan Temporal, standar tanggal dan waktu di JavaScript, beserta contoh kode dan output."
 ---
