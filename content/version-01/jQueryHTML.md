@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "jQuery HTML Elements"
 group: "JavaScript"
-sorts: 1
+sorts: 325
 terms: "programing"
-owner: Nayla Farah Nursetyowati
+owner: "nayla-farah-nursetyowati"
 description: "Membaca dan mengubah teks serta HTML elemen dengan jQuery dan JavaScript standar."
 ---
 
@@ -25,7 +25,7 @@ description: "Membaca dan mengubah teks serta HTML elemen dengan jQuery dan Java
 
 Dijalankan di Chromium (headless) 159.0.8154.112 dengan jQuery 4.0.0.
 
-###  code snipet 1
+### code snippet 1
 
 **Set Text Content**
 
@@ -54,7 +54,7 @@ Hello Sweden!
 Hello Sweden!
 ```
 
-###  code snipet 2
+### code snippet 2
 
 **Get Text Content**
 
@@ -82,7 +82,7 @@ Halo Dunia
 Halo Dunia
 ```
 
-###  code snipet 3
+### code snippet 3
 
 **Set HTML Content**
 
@@ -111,7 +111,7 @@ Output (console):
 <p>Hello World</p>
 ```
 
-###  code snipet 4
+### code snippet 4
 
 **Get HTML Content**
 
@@ -139,7 +139,7 @@ Output (console):
 <p>Halo <b>Dunia</b></p>
 ```
 
-###  code snipet 5
+### code snippet 5
 
 **jQuery vs JavaScript pada banyak elemen**
 
