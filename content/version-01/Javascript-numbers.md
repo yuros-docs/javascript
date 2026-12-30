@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27
+date: 2026-12-30T18:02:00+07:00
 title: "Angka di JavaScript (JavaScript Numbers)"
 group: "JavaScript"
 sorts: 1
@@ -251,7 +251,7 @@ Penggunaan `new Number()` umumnya tidak disarankan karena dapat menimbulkan perb
 
 ---
 
-## Attributes
+## Attribute
 
 JavaScript menyediakan beberapa properti dan metode bawaan melalui objek `Number` untuk memeriksa, mengonversi, dan mengelola nilai angka.
 
@@ -420,7 +420,7 @@ Beberapa hal yang perlu diperhatikan:
 
 ---
 
-## Specifications
+## Spesifications
 
 Tipe angka JavaScript mengikuti standar ECMAScript yang mendefinisikan representasi numerik dan operasi matematika.
 
@@ -432,7 +432,7 @@ Spesifikasi yang berkaitan:
 
 ---
 
-## Compatibility
+## Compability
 
 Tipe data `Number` dan operasi numerik merupakan bagian mendasar dari JavaScript sehingga didukung secara luas oleh browser modern dan lingkungan JavaScript lainnya.
 
