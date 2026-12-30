@@ -6,7 +6,6 @@ sorts: 272
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation of ES Modules: named export/import, default export, aliases, and namespace import."
-
 ---
 
 ## General
