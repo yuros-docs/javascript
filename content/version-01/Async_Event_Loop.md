@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "Async Event Loop"
 group: "JS"
 sorts: 226
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "An explanation of the JavaScript Asynchronous Event Loop, including task execution, asynchronous operations, task queues, microtask queues, timers, and promises."
 ---
 
@@ -230,7 +230,7 @@ Beberapa hal teknis yang perlu diketahui:
 
 Dengan memahami mekanisme tersebut, pengembang dapat mengatur proses asynchronous dengan lebih baik dan menghindari kesalahan urutan eksekusi program.
 
-## Specifications
+## Spesifications
 
 Spesifikasi teknis Asynchronous Event Loop meliputi:
 
