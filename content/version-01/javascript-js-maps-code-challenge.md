@@ -6,7 +6,6 @@ sorts: 95
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on using Map in JavaScript through set, get, has, delete, size, for...of, and forEach operations, complete with application examples and output."
-
 ---
 
 ## General
@@ -34,7 +33,7 @@ description: "Documentation on using Map in JavaScript through set, get, has, de
 
 Penerapan objek `Map` dan metode `set()` untuk menyimpan informasi mahasiswa, kemudian mengambil data menggunakan metode `get()`:
 
-```javascript id="n8q4vx"
+```javascript
 const mahasiswa = new Map();
 
 mahasiswa.set("nama", "Noya");
@@ -50,7 +49,7 @@ console.log(
 
 **Output**
 
-```text id="h8t3wp"
+```text
 Noya Ilmu Perpustakaan 3
 ```
 
@@ -58,7 +57,7 @@ Noya Ilmu Perpustakaan 3
 
 Penerapan metode `has()` untuk memeriksa keberadaan key dan `delete()` untuk menghapus data dari objek `Map`:
 
-```javascript id="m2v6ky"
+```javascript
 const produk = new Map();
 
 produk.set("nama", "Kopi Susu");
@@ -73,7 +72,7 @@ console.log(produk.has("harga"));
 
 **Output**
 
-```text id="q5x7cz"
+```text
 true
 false
 ```
@@ -82,7 +81,7 @@ false
 
 Penerapan objek `Map` untuk menyimpan data stok barang, memperbarui nilai menggunakan `set()`, dan mengetahui jumlah elemen melalui properti `size`:
 
-```javascript id="k7w3nf"
+```javascript
 const stok = new Map([
     ["Apel", 10],
     ["Jeruk", 15],
@@ -96,7 +95,7 @@ console.log(stok.get("Apel"), stok.size);
 
 **Output**
 
-```text id="b4r9sd"
+```text
 20 3
 ```
 
@@ -104,7 +103,7 @@ console.log(stok.get("Apel"), stok.size);
 
 Penerapan perulangan `for...of` untuk menelusuri pasangan key-value dan menampilkan daftar mata kuliah beserta nilai grade:
 
-```javascript id="v6j2mp"
+```javascript
 const nilai = new Map([
     ["Algoritma", "A"],
     ["Basis Data", "B"],
@@ -118,7 +117,7 @@ for (const [mataKuliah, grade] of nilai) {
 
 **Output**
 
-```text id="x3c8qa"
+```text
 Algoritma: A
 Basis Data: B
 Statistika: A
@@ -128,7 +127,7 @@ Statistika: A
 
 Penerapan metode `forEach()` untuk menelusuri nilai setiap barang dan menghitung total belanja:
 
-```javascript id="z9f5kw"
+```javascript
 const belanja = new Map([
     ["Buku", 25000],
     ["Pulpen", 5000],
@@ -144,7 +143,7 @@ console.log("Total: " + total);
 
 **Output**
 
-```text id="c2y7rb"
+```text
 Total: 37000
 ```
 
