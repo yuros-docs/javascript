@@ -1,5 +1,5 @@
 ---
-date: 2026-12-30T06:58:00+07:00
+date: 2026-12-30T17:55:00+07:00
 title: "WeakSet di JavaScript (JavaScript WeakSet)"
 group: "JavaScript"
 sorts: 2
@@ -125,7 +125,7 @@ Contoh penerapannya:
 - Mencegah pemrosesan objek yang sama berulang kali.
 - Menyimpan status sementara dari objek.
 
-## Attributes
+## Attribute
 
 | Metode / Properti | Fungsi |
 |---|---|
@@ -301,7 +301,7 @@ Hasil `undefined` menunjukkan bahwa `size` dan `Symbol.iterator` tidak tersedia 
 | Iterasi | Tidak didukung. |
 | Nilai primitif | Tidak dapat disimpan. |
 
-## Specifications
+## Spesifications
 
 | Spesifikasi | Keterangan |
 |---|---|
@@ -315,7 +315,7 @@ Hasil `undefined` menunjukkan bahwa `size` dan `Symbol.iterator` tidak tersedia 
 | Garbage Collection | Tidak dihalangi oleh referensi WeakSet |
 | Tujuan | Melacak objek tanpa mempertahankan keberadaannya di memori |
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibilitas |
 |---|---|
