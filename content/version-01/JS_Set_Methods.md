@@ -4,7 +4,8 @@ title: "JS Set Methods"
 group: "JS"
 sorts: 155
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An introduction to JavaScript Set Methods, including adding, deleting, checking, iterating, and managing unique values in Set objects."
 ---
 
