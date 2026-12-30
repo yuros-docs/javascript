@@ -1,10 +1,10 @@
 ---
-date: 2026-12-24T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "JS Set Methods"
 group: "JS"
 sorts: 155
 terms: "programming"
-owner: Bella Safana Azzahra
+owner: "Bella Safana Azzahra"
 description: "An introduction to JavaScript Set Methods, including adding, deleting, checking, iterating, and managing unique values in Set objects."
 ---
 
@@ -400,7 +400,7 @@ Ringkasan teknis:
 - **Pengambilan Pasangan Nilai:** `entries()`.
 - **Iterator:** Digunakan untuk mengakses elemen Set secara berurutan.
 
-## Specifications
+## Spesifications
 
 Spesifikasi teknologi JavaScript Set Methods dapat dijelaskan melalui komponen berikut:
 
@@ -420,7 +420,7 @@ Spesifikasi teknologi JavaScript Set Methods dapat dijelaskan melalui komponen b
 | Nilai Kembalian delete() | Boolean (`true` atau `false`) |
 | Properti Jumlah Elemen | `size` |
 
-## Compatibility
+## Compability
 
 JavaScript Set Methods dapat digunakan bersama berbagai teknologi yang mendukung JavaScript dan standar ECMAScript 2015 (ES6).
 
@@ -437,6 +437,6 @@ JavaScript Set Methods dapat digunakan bersama berbagai teknologi yang mendukung
 
 ## Reference
 
-W3Schools. (n.d.). *JavaScript set methods*. https://www.w3schools.com/js/js_set_methods.asp
+W3Schools. (n.d.). *JavaScript set methods*. [https://www.w3schools.com/js/js_set_methods.asp](https://www.w3schools.com/js/js_set_methods.asp)
 
-Ecma International. (2025). *ECMAScript 2025 language specification*. https://tc39.es/ecma262/
+Ecma International. (2025). *ECMAScript 2025 language specification*. [https://tc39.es/ecma262/](https://tc39.es/ecma262/)
