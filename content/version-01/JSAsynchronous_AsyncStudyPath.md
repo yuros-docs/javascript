@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-29T09:00:00+07:00
 title: "JavaScript Async Study Path"
 group: "JavaScript"
 sorts: 233
@@ -172,4 +172,4 @@ D: timer
 
 ## Reference
 
-- W3Schools. (2026, February). *JavaScript asynchronous study path*. Retrieved December 28, 2026, from https://www.w3schools.com/js/js_asynchronous.asp
+- W3Schools. (n.d.). *JavaScript asynchronous study path*. Retrieved December 29, 2026, from https://www.w3schools.com/js/js_asynchronous.asp
