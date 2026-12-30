@@ -4,7 +4,8 @@ title: "JS Syntax"
 group: "JS"
 sorts: 175
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An introduction to JavaScript syntax, including programming rules, values, variables, keywords, identifiers, operators, expressions, and naming conventions."
 ---
 
