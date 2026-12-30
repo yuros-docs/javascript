@@ -99,5 +99,5 @@ Di balik layar, JavaScript memiliki mekanisme konversi tipe (type coercion) ke b
 | Microsoft Edge | Versi 12 | Didukung penuh |
 | Node.js | Versi 0.1.0 | Didukung penuh |
 
-### Reference
+## Reference
 W3Schools. (n.d.). *JavaScript Booleans*. Diakses pada 28 Desember 2026 dari https://www.w3schools.com/js/js_booleans.asp
