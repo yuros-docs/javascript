@@ -1,4 +1,4 @@
----
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9f87d816-864c-471b-a127-fc4b74e51d74" />---
 date: 2026-12-28T06:35:00+07:00
 title: "JavaScript Math Object"
 group: "JavaScript"
@@ -65,7 +65,9 @@ JavaScript Math Object adalah objek bawaan (build-in object) yang menyediakan pr
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
 ## Compatibility
-Tidak terdapat informasi kompatibilitas khusus yang dibahas dalam dokumentasi 
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 W3Schools. (n.d.). JavaScript math object. Retrieved 28 December 2026, from https://www.w3schools.com/js/js_math.asp
