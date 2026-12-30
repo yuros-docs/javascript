@@ -73,7 +73,9 @@ JavaScript Reg Expression Groups memiliki fungsi untuk mengelompokkan pola karak
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
 ## Compatibility
-Tidak terdapat informasi kompatibilitas khusus yang dibahas dalam dokumentasi 
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
 
 ## Reference
 W3Schools. (n.d.). Reg Expression Groups. Retrieved 28 December 2026, from https://www.w3schools.com/js/js_regexp_groups.asp
