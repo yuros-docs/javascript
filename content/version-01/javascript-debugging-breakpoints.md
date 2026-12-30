@@ -27,6 +27,7 @@ Debugging Breakpoints digunakan untuk menghentikan ekseskusi kode pada baris ter
 
 ## Example
 ###  code snipet 1
+```javascript
     function add(a, b) {
         let result = a + b;
         return result;
@@ -34,19 +35,28 @@ Debugging Breakpoints digunakan untuk menghentikan ekseskusi kode pada baris ter
     document.getElementById("demo").innerHTML = add(20, 10);
     document.getElementById("demo").innerHTML = add(20, 50);
 fungsi ``add()`` untuk menjumlah dua angka, breakpoint dapat dipasang pada baris ``let result = a + b;`` untuk memeriksa nilai yang sedang di proses.
+```
+
 ###  code snipet 2
+```javascript
     let x = 20 * 5;
     debugger
     document.getElementById("demo").innerHTML = x;
 kata kunci ``debugger`` digunakan untuk menghentikan sementara eksekusi kode sehingga nilai variable ``x`` dapat diperiksa sebelum ditampilkan.
+```
+
 ###  code snipet 3
+```javascript
     let x = 10;
     let y = 20;
     let result = x + y;
 
     document.getElementById("demo").innerHTML = result;
 Step over digunakan untuk menjalankan kode baris demi baris tanpa masuk ke dalam fungsi yang dipanggil.
+```
+
 ###  code snipet 4
+```javascript
     function multiply(a, b) {
     let result = a * b;
     return result;
@@ -54,7 +64,10 @@ Step over digunakan untuk menjalankan kode baris demi baris tanpa masuk ke dalam
     let total = multiply(5, 4);
     document.getElementById("demo").innerHTML = total;
 Step into digunakan untuk masuk kedalam fungsi ``multiply``, sedangkan step out digunakan untuk keluar dari fungsi dan kembali ke kode pemanggil.
+```
+
 ###  code snipet 5
+```javascript
     let x = 15;
     function test() {
         let y = 10;
@@ -62,7 +75,9 @@ Step into digunakan untuk masuk kedalam fungsi ``multiply``, sedangkan step out 
         console.log(result);
     }
     test();
+```
 Scope Panel digunakan untuk memeriksa variabel global x dan variabel lokal y. Sementara itu, Watch Panel dapat digunakan untuk memantau perubahan nilai variabel ketika kode dijalankan.
+
 ## Security and Privacy
 Debugging Breakpoints tidak berkaitan dengan keamananan dan privasi secara langsung
 
@@ -72,8 +87,10 @@ JavaScript Debugging Breakpoints merupakan salah satu cara untuk memeriksa kesal
 ## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
-## Compability
-JavaScript Debugging Breakpoins digunakan melalui fitur pada browser, pengguna dapat mengakses melalui tobol F12, kemudian membuka tab Sources untuk mengatur breakpoint.
+## Compatibility
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| Browser Developer Tools | JavaScript Debugging Breakpoints digunakan melalui fitur Developer Tools pada browser. Pengguna dapat mengaksesnya dengan menekan tombol F12, kemudian membuka tab Sources untuk mengatur breakpoint. |
 
 ## Reference
 W3Schools. (n.d.). JavaScript debugging breakpoints. Retrieved December 28, 2026, from https://www.w3schools.com/js/js_debugging_breakpoints.asp
