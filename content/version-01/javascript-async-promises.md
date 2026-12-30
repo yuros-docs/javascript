@@ -221,5 +221,4 @@ Promise merupakan fitur standar JavaScript modern dan didukung oleh browser mode
 | Browser lama | Bergantung versi | Mungkin memerlukan polyfill agar Promise dapat digunakan. |
 
 ## Reference
-
-W3Schools. (n.d). PHP file open/read. https://www.w3scholls.com/php/php_file_open.asp
+https://www.w3schools.com/js/js_async_promises.asp
