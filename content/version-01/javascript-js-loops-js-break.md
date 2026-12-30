@@ -6,7 +6,6 @@ sorts: 89
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on terminating JavaScript loops using break and labels, including applications in for loops, while loops, array searching, accumulation, and nested loops."
-
 ---
 
 ## General
