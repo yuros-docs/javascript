@@ -1,5 +1,5 @@
 ---
-date: 20256-12-28T11:00:00+07:00
+date: 2026-12-28T11:00:00+07:00
 title: "JavaScript Debugging Reference"
 group: "JavaScript"
 sorts: 35
@@ -9,8 +9,10 @@ description: "A reference guide to JavaScript Console methods for displaying mes
 ---
 
 ## General
-JavaScript Debugging Reference adalah referensi yang membahas metode console dalam JavaScripy. Metode tersebut membantu debugging dengan menampilkan pesan, memeriksa objek, mengelompokkan informasi, menghitung jumlah pemanggilan, serta melacak waktu eksekusi program. 
-| Attributes | Keterangan |
+JavaScript Debugging Reference adalah referensi yang membahas metode console dalam JavaScript. Metode tersebut membantu debugging dengan menampilkan pesan, memeriksa objek, mengelompokkan informasi, menghitung jumlah pemanggilan, serta melacak waktu eksekusi program. 
+
+## Attribute
+| Atribut | Keterangan |
 |---|---|
 |``console.assert()`` |	Menampilkan pesan hanya ketika kondisi yang diberikan bernilai false |
 |``console.clear()`` |	Menghapus seluruh isi Console |
@@ -31,14 +33,19 @@ JavaScript Debugging Reference adalah referensi yang membahas metode console dal
 
 ## Example
 ###  code snipet 1
+```javascript
     console.error("Something went wrong!");
 output: Something went wrong!
+```
 
 ###  code snipet 2
+```javascript
   console.warn("This is a warning!");
 output: This is a warning!
+```
 
 ###  code snipet 3
+```javascript
     const books = [
         {title: "Laskar Pelangi", author: "Andrea Hirata"},
         {title: "Bumi", author: "Tere Liye"},
@@ -46,19 +53,24 @@ output: This is a warning!
     ];
     console.table(books);
 output: berbentuk tabel dengan isi tittle berupa judul buku dan author
+```
 
 ###  code snipet 4
+```javascript
     let name = "Jake";
     console.log("My name is " + name);
 output: My name is Jake
+```
 
 ###  code snipet 5
+```javascript
     console.log("Berita Acara");
     console.clear();
     console.log("Console has been cleared");
 output: Console has been cleared
-    ``console.clear()`` digunakann untuk menghapus pesan yang sebelumnya ditampilkan oleh konsol. Yang ditampilkan yaitu Console has been cleared
-    
+    console.clear() digunakann untuk menghapus pesan yang sebelumnya ditampilkan oleh konsol. Yang ditampilkan yaitu Console has been cleared
+```
+
 ## Security and Privacy
 Debugging reference tidak berkaitan dengan keamananan dan privasi secara langsung
 
@@ -68,7 +80,10 @@ JavaScript Debugging Reference merupakan referensi yang berisi kumpulan metode C
 ## Spesifications
 Tidak terdapat spesifikasi teknis khusus yang ditetapkan dalam dokumentasi
 
-## Compability
-JavaScript Debugging Reference tidak memiliki kompabilitas dengan teknologi lain
+## Compatibility
+| Teknologi | Kompatibilitas |
+| --- | --- |
+| - | Tidak dibahas dalam materi |
+
 ## Reference
 W3Schools. (2025). JavaScript debugging reference. W3Schools. Retrieved 28 December 2026, from https://www.w3schools.com/js/js_debugging_reference.asp
