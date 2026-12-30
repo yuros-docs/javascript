@@ -1,10 +1,11 @@
 ---
-date: 2026-12-28T09:00:00+07:00
+date: 2026-12-29T09:00:00+07:00
 title: "JS Function Definitions"
 group: "javascript"
 sorts: 251
 terms: "programing"
-owner: Andini Aida Ramadhani
+owner:
+  - "Andini Aida Ramadhani"
 description: "An overview of various ways to define functions in JavaScript, including Function Declarations, Function Expressions, Hoisting, Self-Invoking Functions, and Arrow Functions."
 ---
 
