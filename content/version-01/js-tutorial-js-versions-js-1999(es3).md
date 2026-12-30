@@ -5,21 +5,21 @@ group: "JavaScript"
 sorts: 179
 terms: "programing"
 owner: Pajrian Dzaky Ramadhan
-description: "Gambaran umum mengenai fitur-fitur utama ECMAScript 3 (1999), termasuk ekspresi reguler (regular expressions), penanganan kesalahan *try...catch*, pernyataan *switch*, serta perulangan *do...while*."
+description: "An overview of key ECMAScript 3 (1999) features including regular expressions, try...catch error handling, switch statements, and do...while loops."
 ---
 ## General
 ECMAScript 3 (ES3) terbit tahun 1999 dan oleh halaman sumber disebut revisi pertama JavaScript. Fitur yang dibahas:
-
+ 
 - **Regular expression**, yaitu pola karakter untuk pencarian, misalnya mencari kata tanpa membedakan huruf besar dan kecil.
 - **try...catch**, untuk menguji blok kode dan menangani error, misalnya saat memakai variabel yang tidak ada.
 - **switch**, untuk memilih blok kode berdasarkan kondisi, misalnya mengubah nomor hari (0 sampai 6) menjadi nama hari, mulai dari Minggu.
 - **do...while**, yaitu perulangan yang berjalan minimal sekali karena syaratnya diperiksa setelah blok dijalankan. Variabel syarat harus diubah agar perulangan tidak berjalan selamanya.
-
-## Attributes
+ 
+## Attribute
 ES3 didukung semua browser: Chrome, IE/Edge, Firefox, Safari, dan Opera.
-
+ 
 Informasi tambahan: ES3 adalah edisi ketiga standar ECMAScript, sehingga sebutan "revisi pertama" sebaiknya dibaca sebagai pembaruan besar pertama.
-
+ 
 ## Example
 **1. Regular expression**
 ```javascript
@@ -63,18 +63,18 @@ do {
   console.log("Tetap tampil");
 } while (n < 5);
 ```
-
-## Security dan Privacy
+ 
+## Security and Privacy
 `try...catch` mencegah program berhenti mendadak. Jangan menampilkan detail error internal ke pengguna. Regex yang rumit pada input panjang bisa membuat program sangat lambat (ReDoS).
-
+ 
 ## Technical Summary
 ES3 membawa regular expression, penanganan error, `switch`, dan `do...while`.
-
-## Specification
+ 
+## Spesifications
 ECMAScript edisi 3 (1999).
-
-## Compatibility
+ 
+## Compability
 Didukung semua browser, termasuk yang lama.
-
-## Referensi
+ 
+## Reference
 W3Schools, *JavaScript 1999 (ES3)*: https://www.w3schools.com/js/js_es3.asp
