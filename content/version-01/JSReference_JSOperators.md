@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T09:00:00+07:00
 title: "JavaScript Operators Reference"
 group: "JavaScript"
 sorts: 133
