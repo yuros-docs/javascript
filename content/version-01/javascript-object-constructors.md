@@ -1,8 +1,8 @@
 ---
 date: 2026-12-24T09:00:00+07:00
 title: "JavaScript Object Constructors"
-group: ""
-sorts: 1
+group: "JavaScript"
+sorts: 112
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Penjelasan fungsi konstruktor objek dalam JavaScript, cara membuat objek, mengatur properti, serta menambahkan metode melalui prototype."
@@ -185,4 +185,4 @@ const objekBaru = new NamaKonstruktor("nilai");
 
 ## Reference
 
-- https://www.w3schools.com/js/js_object_constructors.asp
+W3Schools. (n.d). PHP file open/read. https://www.w3scholls.com/php/php_file_open.asp
