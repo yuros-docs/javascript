@@ -1,8 +1,8 @@
 ---
 date: 2026-12-29T10:42:00+07:00
 title: "JavaScript Asynchronous Promises"
-group: ""
-sorts: 1
+group: "JavaScript"
+sorts: 231
 terms: "programing"
 owner: Muhammad Hafidz Rahman Hakim
 description: "Penjelasan mengenai Promise dalam JavaScript untuk mengelola operasi asinkron, menangani hasil, dan mengatur kesalahan."
@@ -222,4 +222,4 @@ Promise merupakan fitur standar JavaScript modern dan didukung oleh browser mode
 
 ## Reference
 
-- https://www.w3schools.com/js/js_async_promises.asp
+W3Schools. (n.d). PHP file open/read. https://www.w3scholls.com/php/php_file_open.asp
