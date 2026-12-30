@@ -133,9 +133,20 @@ promise
     console.log(err);
   });
 ```
+## Security and Privacy
+JavaScript Promise merupakan mekanisme untuk mengelola operasi asinkron. Promise tidak secara langsung menyediakan fitur keamanan atau perlindungan privasi, tetapi penggunaannya tetap perlu memperhatikan beberapa hal berikut:
+1. Penanganan Kesalahan  
+   Gunakan `catch()` untuk menangani kesalahan atau penolakan Promise agar kegagalan operasi dapat ditangani dengan baik.
+2. Perlindungan Informasi Sensitif  
+   Hindari menampilkan atau menyimpan informasi sensitif, seperti password dan token autentikasi, melalui pesan kesalahan atau log yang dapat diakses pihak lain.
+3. Validasi Data  
+   Pastikan data yang diterima dari operasi asinkron divalidasi sebelum digunakan oleh aplikasi.
+4. Penanganan Kegagalan Operasi  
+   Gunakan `Promise.allSettled()` jika seluruh hasil operasi perlu diperiksa, termasuk operasi yang berhasil maupun gagal.
+5. Pengelolaan Proses Asinkron  
+   Perhatikan kemungkinan terjadinya kegagalan jaringan atau keterlambatan respons ketika Promise menjalankan operasi yang melibatkan server atau layanan eksternal.
 
 ## Technical Summary
-
 Perbandingan ringkas antar metode pada objek `Promise` berdasarkan nilai kembalian dan hal yang ditangani :
 
 | Metode | Nilai Kembalian | Menangani  |
@@ -151,10 +162,27 @@ Perbandingan ringkas antar metode pada objek `Promise` berdasarkan nilai kembali
 | `Promise.race()` | Sebuah `Promise` | Penyelesaian pertama  |
 | `Promise.withResolvers()` | Sebuah objek | Fungsi resolve/reject eksternal |
 
+## Specifications
+| Komponen | Keterangan |
+|---|---|
+| Bahasa Pemrograman | JavaScript |
+| Konsep Utama | Promise dan Asynchronous Programming |
+| Objek Utama | `Promise` |
+| Konstruktor | `new Promise()` |
+| Parameter Konstruktor | `executor`, `resolve`, dan `reject` |
+| Status Promise | `pending`, `fulfilled`, dan `rejected` |
+| Status Akhir | `settled` |
+| Metode Instance | `then()`, `catch()`, dan `finally()` |
+| Metode Statis | `Promise.resolve()`, `Promise.reject()`, `Promise.all()`, `Promise.allSettled()`, `Promise.any()`, `Promise.race()`, `Promise.try()`, dan `Promise.withResolvers()` |
+| Fungsi `resolve` | Menandai Promise sebagai berhasil atau fulfilled. |
+| Fungsi `reject` | Menandai Promise sebagai gagal atau rejected. |
+| Fungsi `then()` | Menangani hasil Promise yang berhasil atau gagal. |
+| Fungsi `catch()` | Menangani Promise yang ditolak. |
+| Fungsi `finally()` | Menjalankan fungsi setelah Promise mencapai status settled. |
+| Tujuan Penggunaan | Mengelola hasil operasi asinkron dan menangani keberhasilan maupun kegagalan proses. |
+
 ## Compability
-
 Pada materi W3Schools disebutkan dukungan browser (*Browser Support*) untuk fitur `Promise.allSettled()` yang merupakan bagian dari **ES2020** (didukung penuh oleh seluruh browser modern sejak September 2020):
-
 | Browser | Versi Minimum | Tanggal Rilis |
 | :--- | :--- | :--- |
 | Chrome | 85 | Agustus 2020 |
@@ -164,5 +192,4 @@ Pada materi W3Schools disebutkan dukungan browser (*Browser Support*) untuk fitu
 | Opera | 71 | September 2020 |
 
 ## Reference
-
 W3Schools. (n.d.). *JavaScript Promise Object Reference*. https://www.w3schools.com/js/js_promise_reference.asp
