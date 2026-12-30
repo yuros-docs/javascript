@@ -6,7 +6,6 @@ sorts: 213
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation on using Web APIs: localStorage, sessionStorage, Fetch API, Constraint Validation, and History API."
-
 ---
 
 ## General
