@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:22:00+07:00
+date: 2026-12-30T17:57:00+07:00
 title: "Proyek - Modal Popup"
 group: "JavaScript"
 sorts: 1
@@ -119,7 +119,7 @@ Contoh:
 
 Pengaturan tersebut membuat perubahan opacity berlangsung secara bertahap.
 
-## Attributes
+## Attribute
 
 Berikut beberapa elemen HTML, properti CSS, dan fitur JavaScript yang umum digunakan dalam pembuatan modal popup.
 
@@ -322,7 +322,7 @@ Ringkasan materi:
 - CSS `opacity` digunakan untuk mengatur transparansi.
 - CSS `transition` digunakan untuk membuat perubahan tampilan lebih halus.
 
-## Specifications
+## Spesifications
 
 | Spesifikasi | Keterangan |
 |---|---|
@@ -336,7 +336,7 @@ Ringkasan materi:
 | Tujuan | Membuat jendela popup interaktif |
 | Lingkungan Pengembangan | Browser Web |
 
-## Compatibility
+## Compability
 
 Fitur modal popup dapat digunakan pada browser modern yang mendukung JavaScript, DOM API, dan CSS.
 
