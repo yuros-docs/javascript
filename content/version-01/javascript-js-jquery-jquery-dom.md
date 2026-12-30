@@ -6,7 +6,6 @@ sorts: 324
 terms: "programming"
 owner: Noya Shafana Meshia Ave
 description: "Documentation of DOM manipulation with jQuery: append, remove, val, text, attr, and toggleClass."
-
 ---
 
 ## General
