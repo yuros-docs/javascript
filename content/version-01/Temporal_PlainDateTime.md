@@ -4,7 +4,8 @@ title: "Temporal PlainDateTime"
 group: "JS"
 sorts: 297
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An overview of JavaScript Temporal.PlainDateTime, including its features, properties, methods, date and time manipulation, and browser compatibility."
 ---
 
