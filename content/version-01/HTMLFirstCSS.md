@@ -3,7 +3,7 @@ date: 2026-12-27T10:00:00+07:00
 title: "HTML First: CSS sebagai Pengganti JavaScript"
 group: "JavaScript"
 sorts: 72
-terms: "programing"
+terms: "programming"
 owner: "nayla-farah-nursetyowati"
 description: "Memakai CSS untuk efek visual, tata letak, dan interaksi sederhana tanpa JavaScript."
 ---
