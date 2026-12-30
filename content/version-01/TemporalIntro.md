@@ -5,7 +5,7 @@ group: "JavaScript"
 sorts: 292
 terms: "programming"
 owner: Nayla-Farah-Nursetyowati 
-description: "Pengenalan Temporal, standar tanggal dan waktu di JavaScript, beserta contoh kode dan output."
+description:"Pengenalan Temporal, standar tanggal dan waktu di JavaScript, beserta contoh kode dan output."
 ---
 
 ## General
