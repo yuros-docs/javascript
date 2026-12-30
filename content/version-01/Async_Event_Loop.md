@@ -4,7 +4,8 @@ title: "Async Event Loop"
 group: "JS"
 sorts: 226
 terms: "programming"
-owner: "Bella Safana Azzahra"
+owner: 
+- "Bella Safana Azzahra"
 description: "An explanation of the JavaScript Asynchronous Event Loop, including task execution, asynchronous operations, task queues, microtask queues, timers, and promises."
 ---
 
