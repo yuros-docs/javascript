@@ -8,6 +8,9 @@ owner: "Annisa Salsabila"
 description: "An Introduction to Data Types in JavaScript, Including Examples of Their Use"
 ---
 
+## General
+Tipe data menentukan jenis nilai yang disimpan dalam variabel JavaScript. Sebuah variabel dapat diisi nilai dengan tipe yang berbeda pada waktu yang berbeda.
+
 ## Attribute
 Variabel JavaScript dapat menyimpan 8 tipe data, sebagai berikut:
 * String
@@ -78,6 +81,9 @@ let namaSiswa = "";
 let mapel = "";
 ``` 
 
+## Security and Privacy
+Masukan pengguna sebaiknya diperiksa tipe datanya sebelum diolah, dan divalidasi kembali di sisi server. Jangan menampilkan data pribadi pengguna di konsol saat memeriksa isi variabel.
+
 ## Technical Summary
 ### Operator `typeof`
 Operator JavaScript `typeof` digunakan untuk mengetahui tipe data dari suatu variabel.
@@ -86,5 +92,21 @@ Contohnya:
 typeof "John" (string)  
 typeof 314 (number)  
 
-## Referensi
+## Specifications
+| Komponen | Spesifikasi |
+|---|---|
+| Bahasa | JavaScript |
+| Standar | ECMAScript |
+| Jumlah tipe data | 8 |
+| Tipe primitif | String, Number, BigInt, Boolean, Undefined, Null, Symbol |
+| Tipe non-primitif | Object |
+
+## Compability
+| Tipe Data | Dukungan |
+|---|---|
+| String, Number, Boolean, Object, Undefined, Null | Semua browser |
+| Symbol | Browser modern (ES2015), tidak didukung Internet Explorer |
+| BigInt | Browser modern (ES2020), tidak didukung Internet Explorer |
+
+## Reference
 * W3Schools. (n.d.). JavaScript datatypes. https://www.w3schools.com/js/js_types.asp
