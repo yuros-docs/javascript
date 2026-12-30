@@ -3,8 +3,8 @@ date: 2026-12-29T06:22:00+07:00
 title: "JSON vs XML"
 group: "JS Web API"
 sorts: 206
-terms: ["programming"]
-owner: ["Kayla Muthmainnah"]
+terms: "programming"
+owner: "Kayla Muthmainnah"
 description: "A Comparison of the JSON and XML Data Formats in JavaScript"
 ---
 
