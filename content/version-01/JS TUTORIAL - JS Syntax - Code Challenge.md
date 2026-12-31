@@ -1,4 +1,4 @@
-----
+---
 date: 2026-12-27 10:37:00 +0700
 title: "JavaScript Syntax Code Challenge"
 group: "JavaScript"
@@ -6,7 +6,7 @@ sorts: 1
 terms: "programming"
 owner: "Firsya Faridah"
 description: "A coding exercise on writing JavaScript with correct basic syntax."
-----
+---
 
 ## General
 Tidak ada
