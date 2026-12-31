@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-28T16:55:00+07:00
 title: "AJAX Introduction"
 group: "JavaScript"
 sorts: 8
@@ -145,10 +145,11 @@ Gunakan HTTPS untuk data sensitif dan validasi data di server. Untuk menampilkan
 
 ## Compability
 
-- **Chrome, Edge**: Didukung
-- **Firefox**: Didukung
-- **Safari**: Didukung
-- **Internet Explorer**: `XMLHttpRequest` didukung, Fetch tidak
+| Chrome | Didukung |
+| Edge | Didukung |
+| Firefox | Didukung |
+| Safari | Didukung |
+| Internet Explorer | `XMLHttpRequest` didukung, Fetch tidak didukung |
 
 ## Reference
 
