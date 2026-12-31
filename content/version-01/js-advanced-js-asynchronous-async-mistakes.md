@@ -3,14 +3,14 @@ date: 2026-12-29T02:55:00+07:00
 title: "JavaScript Common Asynchronous Mistakes"
 group: "JavaScript"
 sorts: 228
-terms: "programing"
+terms: "programming"
 owner: Pajrian Dzaky Ramadhan
 description: "Sepuluh kesalahan umum dalam JavaScript asinkron yang melibatkan await, fetch(), callback, event loop, Promise.all(), forEach(), penanganan error, dan setTimeout."
 ---
-
+ 
 ## General
 Pemrograman asinkron (callback, Promise, `async/await`) sering bikin bingung karena urutan eksekusinya tidak selalu berurutan dari atas ke bawah. Berikut 10 kesalahan paling umum dan cara menghindarinya:
-
+ 
 1. **Lupa `await`:** `fetch()` mengembalikan Promise, bukan data langsung.
 2. **Memakai `await` di luar fungsi `async`:** `await` hanya valid di dalam fungsi `async` atau level teratas ES Module.
 3. **Mengira `fetch()` gagal saat error HTTP:** status 404 atau 500 tidak me-*reject* Promise, jadi wajib cek `response.ok`.
@@ -21,8 +21,8 @@ Pemrograman asinkron (callback, Promise, `async/await`) sering bikin bingung kar
 8. **Memakai `await` di dalam `forEach()`:** `forEach()` tidak menunggu proses asinkron selesai; gunakan `for...of`.
 9. **Lupa menangani error:** selalu bungkus `await` dengan `try...catch`.
 10. **Mengira `setTimeout(..., 0)` langsung jalan:** tetap harus menunggu tugas JavaScript saat ini selesai.
-
-## Attributes
+ 
+## Attribute
 | Checklist Sebelum Menulis Kode Async |
 |---|
 | Sudah pakai `await` di fungsi `async`? |
@@ -30,7 +30,7 @@ Pemrograman asinkron (callback, Promise, `async/await`) sering bikin bingung kar
 | Tugas independen sudah diparalelkan? |
 | Tidak memblokir Event Loop? |
 | Error Promise sudah ditangani? |
-
+ 
 ## Example
 **1. Menggunakan `await` pada `fetch()`**
 ```javascript
@@ -67,18 +67,25 @@ console.log("A");
 setTimeout(() => console.log("B"), 0);
 console.log("C"); // Urutan output: A, C, B
 ```
-
-## Security dan Privacy
+ 
+## Security and Privacy
 Mengabaikan error jaringan atau status HTTP bisa memicu kegagalan diam-diam dan perilaku aplikasi yang tidak aman. Hindari menampilkan detail error internal langsung ke pengguna.
-
+ 
 ## Technical Summary
 Panduan praktik baik untuk menghindari jebakan umum pada `async/await`, `fetch()`, dan Event Loop JavaScript.
-
-## Specification
+ 
+## Specifications
 Promise hadir di ES2015, `async/await` hadir di ES2017.
-
-## Compatibility
-Didukung semua browser modern dan Node.js.
-
-## Referensi
-W3Schools, *JavaScript Common Asynchronous Mistakes*: https://www.w3schools.com/js/js_async_mistakes.asp
+ 
+## Compability
+ 
+| Teknologi | Kompatibilitas |
+|---|---|
+| Browser modern | Mendukung Promise, async/await, dan fetch() |
+| Node.js | fetch() bawaan tersedia mulai versi 18 |
+| Internet Explorer | Tidak mendukung async/await dan fetch() |
+| TypeScript | Mendukung async/await |
+ 
+## Reference
+ 
+- W3Schools. (n.d.). *JavaScript common asynchronous mistakes*. Retrieved December 29, 2026, from https://www.w3schools.com/js/js_async_mistakes.asp
