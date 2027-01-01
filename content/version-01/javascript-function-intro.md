@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T10:00:00+0700
+date: 2026-12-27T10:00:00+07:00
 title: JavaScript Function Intro
 group: JS Tutorial
 sorts: 45
