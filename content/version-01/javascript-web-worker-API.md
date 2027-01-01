@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 11:37:00 +0700
+date: 2026-12-27T11:37:00+0700
 title: JavaScript Web Worker API
 group: JS Web API
 sorts: 2
@@ -11,7 +11,7 @@ description: About JavaScript web workers API to allow code running behind witho
 JavaScript Web Workers API adalah fitur JavaScript yang memungkinkan kode berjalan di latar belakang tanpa mengganggu aktivitas halaman web. Misalnya, ketika program sedang melakukan perhitungan yang berat, pengguna tetap bisa menggunakan halaman web seperti biasa.
 
 Web Worker membantu menjalankan tugas JavaScript di latar belakang agar halaman web tidak mudah macet atau lambat.
-## Attributes
+## Attribute
 ### 1. Memeriksa Dukungan Browser
 Sebelum menggunakan Web Worker, kita perlu memeriksa apakah browser mendukung fitur tersebut.
 ```
@@ -96,7 +96,7 @@ if (typeof(w) == "undefined") {
     w = new Worker("hitung.js");
 }
 ```
-### COde snippet 4 - Menerima Pesan
+### Code snippet 4 - Menerima Pesan
 ```
 w.onmessage = function(event) {
     document.getElementById("hasil").innerHTML = event.data;
