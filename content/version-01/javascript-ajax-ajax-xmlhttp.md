@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T06:29:00+0700
+date: 2026-12-29T06:29:00+07:00
 title: "JS AJAX XMLHttp"
 group: "JavaScript"
 sorts: 322
@@ -281,7 +281,7 @@ Penggunaan XMLHttpRequest memiliki pembatasan akses antar-domain untuk menjaga k
 ## Technical Summary
 XMLHttpRequest merupakan objek JavaScript yang digunakan untuk bertukar data dengan server tanpa memuat ulang seluruh halaman. Penggunaannya meliputi pembuatan objek, penentuan callback, membuka permintaan melalui open(), dan mengirim permintaan menggunakan send(). Respons dapat ditangani melalui onload atau onreadystatechange, sedangkan data dan statusnya dapat diperiksa menggunakan properti seperti responseText, readyState, dan status.
 
-## Specifications
+## Spesifications
 - Bahasa pemrograman: JavaScript.
 - Kategori: JavaScript AJAX.
 - Nama objek: XMLHttpRequest.
@@ -292,7 +292,7 @@ XMLHttpRequest merupakan objek JavaScript yang digunakan untuk bertukar data den
 - Data respons: responseText dan responseXML.
 - Status permintaan: readyState, status, dan statusText.
 
-## Compatibility
+## Compability
 | Browser | Dukungan |
 |---|---|
 | Google Chrome | Didukung |
