@@ -2,9 +2,9 @@
 date: 2026-12-28T09:00:00+07:00
 title: "JavaScript Control Flow"
 group: "javascript"
-sorts: 1
+sorts: 108
 terms: "programing"
-owner: Nayla Farah Nursetyowati 
+owner: "nayla-farah-nursetyowati" 
 description: "Penjelasan dan contoh alur kontrol pada JavaScript"
 ---
 
@@ -25,7 +25,7 @@ description: "Penjelasan dan contoh alur kontrol pada JavaScript"
 
 Semua contoh dijalankan dengan Node.js v22.24.0.
 
-###  code snipet 1
+### code snippet 1
 
 **Alur bawaan (berurutan)**
 
@@ -44,7 +44,7 @@ Output:
 11
 ```
 
-###  code snipet 2
+### code snippet 2
 
 **Alur bercabang: `if...else`, ternary, dan `switch`**
 
@@ -82,7 +82,7 @@ Boleh buat KTP
 Selasa
 ```
 
-###  code snipet 3
+### code snippet 3
 
 **Perulangan: `for`, `while`, `do...while`**
 
@@ -116,7 +116,7 @@ while 1
 do...while 10
 ```
 
-###  code snipet 4
+### code snippet 4
 
 **Pernyataan lompatan: `break`, `continue`, `return`, `throw`**
 
@@ -151,7 +151,7 @@ i = 2
 Error: Tidak bisa dibagi nol
 ```
 
-###  code snipet 5
+### code snippet 5
 
 **Alur fungsi**
 
