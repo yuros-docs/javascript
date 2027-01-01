@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 18:35:00 +0700
+date: 2026-12-27T18:35:00+07:00
 title: "JavaScript JSON Syntax"
 group: "JavaScript"
 sorts: 204
@@ -215,10 +215,10 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 ## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
-## Specifications
+## Spesifications
 Bagian Specifications tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility
+## Compability
 Sintaks JSON terinspirasi dari JavaScript, bedanya memiliki aturan penulisan yang lebih ketat dan harus mengikuti format penulisan yang telah ditentukan.
 
 ## Reference
