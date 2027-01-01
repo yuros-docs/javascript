@@ -2,7 +2,7 @@
 date: 2026-12-27T00:57:00+07:00
 title: "JavaScript Data Type Conversion"
 group: "javascript"
-sorts: 1
+sorts: 111
 terms: "programming"
 owner: Aylaffaiqa
 description: "Terjemahan materi JavaScript Data Type Conversion beserta contoh penerapan kode dan output-nya."

@@ -3,7 +3,7 @@ date: 2026-12-27T10:00:00
 title: "JavaScript Number Properties"
 group: "javascript"
 sorts: 108
-terms: "programing"
+terms: "programming"
 owner: Nayla Farah Nursetyowati 
 description: "Penjelasan dan contoh properti Number pada JavaScript"
 ---
