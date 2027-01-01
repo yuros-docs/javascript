@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 03:46:00 +0700
+date: 2026-12-29T03:46:00+07:00
 title: "JS Generators"
 group: "JavaScript"
 sorts: 84
