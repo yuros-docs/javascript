@@ -1,6 +1,6 @@
 ---
 date: 2026-12-28T00:23:00+07:00
-title: "JavaScript Popup Boxes"
+title: "JavaScript Popup Alert"
 group: "JavaScript"
 sorts: 219
 terms: "programming"

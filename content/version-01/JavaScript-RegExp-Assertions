@@ -1,0 +1,109 @@
+---
+date: 2026-12-27T20:00:00+07:00
+title: "JavaScript RegExp Assertions"
+group: "JavaScript"
+sorts: 138
+terms: "programing"
+owner: Aisha Kamila
+description: "Documentation on using RegExp assertions in JavaScript to match boundaries and lookarounds without consuming characters."
+---
+
+## General
+**Assertions** pada *Regular Expression* (RegExp) di JavaScript digunakan untuk mencocokkan posisi batas (**Boundaries**) dan kondisi sekitar (**Lookarounds**). Assertions terbagi menjadi dua kategori utama: *String Boundaries* serta *Word Boundaries*, dan *Lookarounds* yang terdiri dari *Lookaheads* serta *Lookbehinds*. Dengan assertions, pengembang dapat memastikan suatu pola muncul di posisi awal atau akhir string, pada batas kata, maupun sebelum atau sesudah teks tertentu[cite: 15].
+
+## Attribute
+Berikut adalah daftar sintaks, nama, dan fungsi *JavaScript Regex Assertions* (revisi Juli 2025):
+- `^` (*String boundary*): Mencocokkan posisi awal dari sebuah string.
+- `$` (*String boundary*): Mencocokkan posisi akhir dari sebuah string.
+- `\b` (*Word boundary*): Mencocokkan awal atau akhir dari sebuah kata.
+- `\B` (*Word boundary*): Mencocokkan posisi yang **bukan** awal atau akhir dari sebuah kata.
+- `(?=...)` (*Lookahead*): Mencocokkan string jika diikuti oleh pola berikutnya (`x(?=y)`).
+- `(?!...)` (*Negative Lookahead*): Mencocokkan string jika **tidak** diikuti oleh pola berikutnya (`x(?!y)`).
+- `(?<=...)` (*Lookbehind*): Mencocokkan string jika didahului oleh pola sebelumnya (`(?<=y)x`).
+- `(?<!...)` (*Negative Lookbehind*): Mencocokkan string jika **tidak** didahului oleh pola sebelumnya (`(?<!y)x`)[cite: 15].
+
+## Example
+
+### code snipet 1
+**Mencocokkan Awal String dengan `^`**
+```javascript
+const pattern = /^Admin/;
+let user1 = "Admin_Budi";
+let user2 = "Super Admin";
+
+console.log(pattern.test(user1)); // true
+console.log(pattern.test(user2)); // false
+```
+
+### code snipet 2
+**Mencocokkan Akhir String dengan `$`**
+```javascript
+const pattern = /\.pdf$/;
+let file1 = "laporan_tahunan.pdf";
+let file2 = "laporan_tahunan.pdf.bak";
+
+console.log(pattern.test(file1)); // true
+console.log(pattern.test(file2)); // false
+```
+
+### code snipet 3
+**Pencarian Batas Kata dengan `\b`**
+```javascript
+let sentence = "Belajar JavaScript itu seru, bukan Java biasa.";
+let indexStart = sentence.search(/\bJava\b/);
+
+console.log(indexStart); // 35 (hanya cocok dengan kata utuh "Java")
+```
+
+### code snipet 4
+**Positive Lookahead `x(?=y)` untuk Mengambil Harga Mata Uang**
+```javascript
+let text = "Total belanja: 50000 IDR, diskon: 10%";
+let pattern = /\d+(?= IDR)/;
+
+console.log(text.match(pattern)[0]); // "50000"
+```
+
+### code snipet 5
+**Negative Lookahead `x(?!y)` untuk Memfilter Kata Tanpa Akhiran Tertentu**
+```javascript
+let item1 = "Kopi Susu";
+let item2 = "Kopi Hitam";
+let pattern = /Kopi(?! Susu)/;
+
+console.log(pattern.test(item1)); // false
+console.log(pattern.test(item2)); // true
+```
+
+### code snipet 6
+**Positive dan Negative Lookbehind (`(?<=y)x` & `(?<!y)x`)**
+```javascript
+let priceText = "Harga: $120 dan 500";
+let usdPrice = priceText.match(/(?<=\$)\d+/);
+let nonUsdPrice = priceText.match(/(?<!\$)\b\d+/);
+
+console.log(usdPrice[0]);    // "120"
+console.log(nonUsdPrice[0]); // "500"
+```
+
+## Security and Privacy
+- **Validasi Format Input yang Ketat**: Menggunakan boundary `^` dan `$` bersama-sama sangat penting dalam validasi formulir (seperti email, nomor telepon, atau ekstensi file) agar penyerang tidak dapat menyisipkan teks atau skrip berbahaya di depan maupun di belakang pola yang valid. - **Pencegahan ReDoS**: Pola *lookahead* dan *lookbehind* yang bersarang secara kompleks pada input panjang dapat menyebabkan *catastrophic backtracking*, sehingga perlu diuji performanya sebelum digunakan pada aplikasi produksi. - **Privasi Data**: Evaluasi assertions berjalan secara lokal di memori mesin JavaScript dan tidak mengirimkan teks input ke server eksternal.  
+
+## Technical Summary 
+Secara teknis, semua *RegExp Assertions* bersifat **zero-width**, artinya mesin *regex* hanya memeriksa apakah posisi atau kondisi di sekitar karakter terpenuhi tanpa mengonsumsi karakter yang menjadi syarat *boundary* atau *lookaround*. Hal ini memungkinkan pencocokan yang presisi tanpa mengubah hasil akhir *match* selain bagian `x` yang ditargetkan. Sintaks `^` dan `$` bekerja terhadap batas awal/akhir string (atau per baris jika *flag* `m` aktif), sedangkan `\b` memeriksa transisi antara karakter kata (`\w`) dan non-kata (`\W`).
+
+## Spesifications
+- **Bahasa Pemrograman**: JavaScript (ECMAScript)
+- **Revisi Referensi**: Juli 2025
+- **Kategori Assertions**:
+   - *Boundaries*: `^`, `$`, `\b`, `\B` - *Lookaheads*: `x(?=y)`, `x(?!y)` - *Lookbehinds*: `(?<=y)x`, `(?<!y)x` - **Sifat Pencocokan**: *Zero-width assertions* (tidak mengonsumsi karakter kondisi)[cite: 15]  
+
+## Compability  
+\vert{} Teknologi / Standar \vert{} Tingkat Kompatibilitas \vert{} Keterangan \vert{} \vert{} :--- \vert{} :--- \vert{} :--- \vert{} \vert{} **ECMAScript 5 (ES5) ke Atas** \vert{} Parsial \vert{} Mendukung `^`, `$`, `\b`, `\B`, serta *lookahead* (`(?=...)` dan `(?!...)`), namun belum mendukung *lookbehind*. |
+| **ECMAScript 2018 (ES9) ke Atas** | Penuh (100%) | Mendukung seluruh *assertions* termasuk *positive* dan *negative lookbehind* (`(?<=...)` dan `(?<!...)`). |
+| **Browser Modern (Chrome, Edge, Firefox, Safari)** | Penuh (100%) | Mendukung penuh seluruh sintaks *boundary*, *lookahead*, dan *lookbehind*. |
+| **Node.js (v10 ke Atas)** | Penuh (100%) | Mendukung seluruh fitur *RegExp Assertions* sesuai spesifikasi ECMAScript modern. |
+
+## Reference
+- Mozilla Developer Network (MDN). (n.d.). *Assertions - JavaScript*. MDN Web Docs. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions
+- W3Schools. (2025). *JavaScript RegExp Assertions*. W3Schools Online Web Tutorials. https://www.w3schools.com/js/js_regexp_assertions.asp
