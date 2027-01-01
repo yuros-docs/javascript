@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 22:00:00+07:00
+date: 2026-12-25T22:00:00+07:00
 title: "JavaScript To-Do List Project"
 group: "JavaScript"
 sorts: 130
