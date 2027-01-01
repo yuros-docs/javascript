@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 10:00:00 +0700
+date: 2026-12-27T10:00:00+0700
 title: JavaScript Function Intro
 group: JS Tutorial
 sorts: 45
@@ -9,7 +9,7 @@ description: About function in JS, start from how to make function, using parame
 ---
 ## General
 JavaScript Function adalah sekumpulan kode yang dibuat untuk menjalankan tugas tertentu. Function dapat digunakan berulang kali sehingga kita tidak perlu menulis kode yang sama terus-menerus.
-## Attributes
+## Attribute
 ### 1. Membuat Function
 Function dibuat menggunakan kata kunci function, kemudian diikuti nama fungsi dan tanda kurung.
 
@@ -123,7 +123,7 @@ JavaScript Function tidak secara langsung menyediakan mekanisme keamanan atau pe
 - Error Handling: Gunakan penanganan kesalahan agar masalah dalam function tidak mengganggu jalannya program.
 ## Technical Summary
 JavaScript Function merupakan sekumpulan kode untuk menjalankan tugas tertentu dan dapat digunakan berulang kali. Function dibuat menggunakan kata kunci function, dapat menerima data melalui parameter, serta mengembalikan hasil menggunakan return.
-## Specifications
+## Spesifications
 - Programming Language: JavaScript.
 - Function Declaration: Menggunakan kata kunci `function`.
 - Function Name: Digunakan untuk mengidentifikasi dan memanggil function.
@@ -132,7 +132,7 @@ JavaScript Function merupakan sekumpulan kode untuk menjalankan tugas tertentu d
 - Return Statement: Mengembalikan nilai dari function.
 - Function Invocation: Function dijalankan melalui pemanggilan nama function.
 - Standard: ECMAScript (ECMA-262).
-## Compatibility
+## Compability
 | Component | Compatibility |
 |:---|:---|
 | JavaScript | Mendukung deklarasi dan pemanggilan function. |
