@@ -1,11 +1,11 @@
 ---
-Date: 2026-12-27T09:00:00+07:00
-Title: "JavaScript Const"
-Group: JavaScript
-Sorts: 172
-Terms: "programing"
-Owner: Nur Adelia Sispa
-Description: "Explanation of const in JavaScript along with sample code."
+date: 2026-12-27T09:00:00+07:00
+title: "JavaScript Const"
+group: JavaScript
+sorts: 172
+terms: "programing"
+owner: Nur Adelia Sispa
+description: "Explanation of const in JavaScript along with sample code."
 ---
 
 ## General
@@ -14,7 +14,7 @@ Description: "Explanation of const in JavaScript along with sample code."
 
 `const` memiliki block scope, artinya variabel hanya bisa digunakan di dalam blok `{}` tempat variabel tersebut dibuat. Jika isinya berupa array atau object, elemen dan propertinya masih bisa diubah. Namun, variabel tersebut tidak bisa diarahkan ke array atau object yang baru.
 
-## Atribute
+## Attribute
 
 | Istilah | Penjelasan |
 |---|---|
@@ -133,7 +133,7 @@ Di luar blok: Nasi goreng
 - Variabel `const` tidak bisa digunakan sebelum deklarasinya dijalankan.
 - Gunakan `const` jika variabel tidak perlu diarahkan ke nilai baru, dan gunakan `let` jika variabel perlu diisi ulang.
 
-## Spesification
+## Spesifications
 
 | Item | Keterangan |
 |---|---|
