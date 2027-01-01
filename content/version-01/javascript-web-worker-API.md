@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T11:37:00+0700
+date: 2026-12-27T11:37:00+07:00
 title: JavaScript Web Worker API
 group: JS Web API
 sorts: 2
