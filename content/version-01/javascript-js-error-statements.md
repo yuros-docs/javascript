@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 19:00:00+07:00
+date: 2026-12-25T19:00:00+07:00
 title: "JavaScript Error Statements"
 group: "JavaScript"
 sorts: 38
