@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 12:00:00 +0700
+date: 2026-12-27T12:00:00+0700
 title: JavaScript Mistakes
 group: JS Tutorial
 sorts: 1
@@ -7,10 +7,9 @@ terms: Programming, javascript, common mistakes, assignment operator, comparison
 owner: Shofi Naqiyya Zahida
 description: About 10 common mistakes while writing JS code including the examples
 ---
-
 ## General
 JavaScript Common Mistakes adalah kumpulan kesalahan umum yang sering terjadi saat menulis kode JavaScript. Kesalahan tersebut dapat menyebabkan program menghasilkan output yang tidak sesuai atau mengalami error.
-## Attributes
+## Attribute
 ### 1. Assignment Operator (= dan ==)
 `=` digunakan untuk memberikan nilai, sedangkan `==` digunakan untuk membandingkan nilai.
 ```
