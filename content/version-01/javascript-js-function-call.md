@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 09:00:00+07:00
+date: 2026-12-26T09:00:00+07:00
 title: "JavaScript Function call"
 group: "JavaScript"
 sorts: 248
