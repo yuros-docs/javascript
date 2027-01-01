@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29T20:24:00+07:00
+date: 2027-01-01T13:06:00+07:00
 title: "JSON.parse() di JavaScript (JavaScript JSON Parse)"
 group: "JavaScript"
 sorts: 2
@@ -219,7 +219,7 @@ string
 
 `JSON.parse()` menghasilkan objek JavaScript, sedangkan `JSON.stringify()` menghasilkan teks JSON dalam bentuk string.
 
-## Attributes
+## Attribute
 
 | Parameter / Properti | Fungsi |
 |---|---|
@@ -370,7 +370,7 @@ Kesalahan terjadi karena JSON menggunakan tanda kutip ganda untuk nama properti 
 | try...catch | Menangani kesalahan proses parsing. |
 | JSON.stringify() | Mengubah nilai JavaScript menjadi teks JSON. |
 
-## Specifications
+## Spesifications
 
 | Spesifikasi | Keterangan |
 |---|---|
@@ -384,7 +384,7 @@ Kesalahan terjadi karena JSON menggunakan tanda kutip ganda untuk nama properti 
 | Standar | ECMAScript |
 | Tujuan | Mengubah teks JSON menjadi nilai JavaScript. |
 
-## Compatibility
+## Compability
 
 | Teknologi | Kompatibilitas |
 |---|---|
