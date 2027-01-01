@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27T11:47:00+0700
+date: 2026-12-27T11:47:00+07:00
 title: JavaScript Syntax - JavaScript Statements
 group: JS Tutorial
 sorts: 1
