@@ -1,5 +1,5 @@
 ---
-date: 2026-12-26 07:00:00+07:00
+date: 2026-12-26T07:00:00+07:00
 title: "JavaScript Temporal Formats"
 group: "JavaScript"
 sorts: 290
