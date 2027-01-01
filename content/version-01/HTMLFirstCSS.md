@@ -3,8 +3,8 @@ date: 2026-12-27T10:00:00+07:00
 title: "HTML First: CSS sebagai Pengganti JavaScript"
 group: "JavaScript"
 sorts: 72
-terms: "programing"
-owner: your name
+terms: "programming"
+owner: "nayla-farah-nursetyowati"
 description: "Memakai CSS untuk efek visual, tata letak, dan interaksi sederhana tanpa JavaScript."
 ---
 
@@ -27,7 +27,7 @@ Dalam pendekatan **HTML-first**, CSS sering menjadi langkah kedua setelah HTML. 
 
 Output diperoleh dengan menjalankan setiap contoh di Chromium (headless) lalu membaca nilai CSS yang diterapkan browser.
 
-###  code snipet 1
+### code snippet 1
 
 **Hover Effects**
 
@@ -49,7 +49,7 @@ Sebelum hover : rgb(221, 221, 221)
 Saat hover    : rgb(5, 152, 98)
 ```
 
-###  code snipet 2
+### code snippet 2
 
 **Transitions**
 
@@ -77,7 +77,7 @@ Hover 0,25 detik: di antara 100px dan 200px = true
 Setelah selesai : 200px
 ```
 
-###  code snipet 3
+### code snippet 3
 
 **Show and Hide Content**
 
@@ -106,7 +106,7 @@ Sebelum hover : display = none
 Saat hover    : display = block
 ```
 
-###  code snipet 4
+### code snippet 4
 
 **Responsive Layouts**
 
@@ -139,7 +139,7 @@ Lebar 900px : 3 kolom
 Lebar 400px : 1 kolom
 ```
 
-###  code snipet 5
+### code snippet 5
 
 **CSS Animations**
 
@@ -172,7 +172,7 @@ Pengulangan       : infinite
 Posisi berubah    : true
 ```
 
-###  code snipet 6
+### code snippet 6
 
 **When CSS Is Enough**
 
