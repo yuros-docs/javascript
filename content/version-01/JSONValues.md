@@ -3,7 +3,7 @@ date: 2026-12-29T09:00:00+07:00
 title: "JavaScript JSON Values: Tipe Nilai dalam JSON"
 group: "JavaScript"
 sorts: 205
-terms: "progaming"
+terms: "programing"
 owner: Mutiara Rengganis
 description: "Penjelasan fitur JSON Values beserta contoh kode dan outputnya"
 ---
