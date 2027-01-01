@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 06:23:00 +07:00
+date: 2026-12-29T06:23:00+07:00
 title: "JS Async Callbacks"
 group: "JavaScript"
 sorts: 224
