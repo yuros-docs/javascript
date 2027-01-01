@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 00:01:00 +0700
+date: 2026-12-27T00:01:00+07:00
 title: "JavaScript Advanced Object this"
 group: "JavaScript"
 sorts: 284
@@ -183,10 +183,10 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 ## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
-## Specifications
+## Spesifications
 Bagian Specifications tidak disertakan karena pada halaman tidak tersedia.
 
-## Compatibility 
+## Compability 
 Bagian Compatibility tidak disertakan karena pada halaman tidak tersedia.
 
 ## Reference
