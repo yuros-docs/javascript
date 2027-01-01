@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 11:47:00 +0700
+date: 2026-12-27T11:47:00+0700
 title: JavaScript Syntax - JavaScript Statements
 group: JS Tutorial
 sorts: 1
@@ -9,7 +9,7 @@ description: About JavaScript Statements, imperative sentences, semicolon, space
 ---
 ## General
 JavaScript Statements adalah perintah atau instruksi yang digunakan untuk menjalankan suatu program. Setiap perintah biasanya ditulis dalam satu baris dan dijalankan sesuai urutannya.
-## Attributes
+## Attribute
 ### 1. Contoh Statement Sederhana
 JavaScript menggunakan variabel untuk menyimpan data dan perintah untuk menampilkan hasilnya.
 
