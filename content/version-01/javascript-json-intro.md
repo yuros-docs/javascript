@@ -1,5 +1,5 @@
 ---
-date: 2026-12-27 00:04:00 +0700
+date: 2026-12-27T00:04:00+07:00
 title: "JavaScript JSON Intro"
 group: "JavaScript"
 sorts: 201
@@ -198,7 +198,7 @@ Bagian Security and Privacy tidak disertakan karena pada halaman tidak tersedia.
 ## Technical Summary
 Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 
-## Specifications
+## Spesifications
 | Spesifikasi | Keterangan | 
 | ----------- | ---------- |
 | Format file	| JSON |
@@ -207,7 +207,7 @@ Bagian Technical Summary tidak disertakan karena pada halaman tidak tersedia.
 | Bentuk data |	Teks |
 | Pengolahan dalam JavaScript |	JSON.parse() dan JSON.stringify() |
 
-## Compatibility 
+## Compability 
 JSON tidak hanya bisa digunakan oleh JavaScript. Namun, bisa digunakan oleh bahasa pemrograman lainnya karena berbentuk teks dan sederhana. Berbagai bahasa pemrograman mampu membaca dan membuat data JSON, sehingga pertukaran data tetap bisa dilakukan meskipun aplikasi dan komputernya memakai teknologi yang berbeda.
 
 ## Reference 
