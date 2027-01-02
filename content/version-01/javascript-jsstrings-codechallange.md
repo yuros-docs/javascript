@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 08:19:00 +0700
+date: 2026-12-29T08:19:00+07:00
 title: JavaScript Strings Code Challenge
 group: JS Strings
 sorts: 159
