@@ -1,5 +1,5 @@
 ---
-date: 2026-12-29 09:33:00 +0700
+date: 2026-12-29T09:33:00+07:00
 title: JavaScript RegExp
 group: JS RegExp
 sorts: 137
